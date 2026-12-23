@@ -36,31 +36,32 @@ updated: 2026-12-23
 
 **回到标准生理学机制**：如去甲肾上腺素（NE）虽升高平均动脉压，却同步触发减压反射诱发**呼吸暂停**并强力收缩肾入球小动脉，使有效滤过压反而下降导致尿量减少；而静脉推注 `20% 葡萄糖` 提高血浆渗透压扩充血容量的同时，超滤过肾糖阈引起小管液溶质浓度飙升，产生典型渗透性利尿使尿量骤增！
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 220" width="100%" role="img" aria-label="D-951 通用四道仪三系统同步连接框图示意">
-  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">家兔循环 · 呼吸 · 泌尿综合实验 D-951 四道仪通道连接示意</text>
+  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">家兔循环 · 呼吸 · 泌尿综合实验 D-951 四道仪通道连接示意</text>
   <!-- Rabbit central block -->
-  <rect x="34" y="54" width="166" height="140" rx="14" fill="#fcfbf8" stroke="#5e5a52" stroke-width="1.8"/>
-  <text x="117" y="78" text-anchor="middle" font-size="12.5" font-weight="600" fill="#242320">麻醉家兔</text>
-  <text x="117" y="96" text-anchor="middle" font-size="9.5" fill="#5e5a52">20% 乌拉坦 5ml/kg</text>
-  <text x="117" y="114" text-anchor="middle" font-size="10" fill="#1967d2">① 膀胱 / 输尿管插管</text>
-  <text x="117" y="135" text-anchor="middle" font-size="10" fill="#137333">② 剑突两侧膈肌条</text>
-  <text x="117" y="156" text-anchor="middle" font-size="10" fill="#b3261e">③ 左颈总动脉插管</text>
-  <text x="117" y="177" text-anchor="middle" font-size="10" fill="#9a4d00">④ 迷走 / 减压神经干</text>
+  <rect x="34" y="54" width="166" height="140" rx="14" fill="var(--surface)" stroke="var(--text-muted)" stroke-width="1.8"/>
+  <text x="117" y="78" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--text)">麻醉家兔</text>
+  <text x="117" y="96" text-anchor="middle" font-size="9.5" fill="var(--text-muted)">20% 乌拉坦 5ml/kg</text>
+  <text x="117" y="114" text-anchor="middle" font-size="10" fill="var(--blue-text)">① 膀胱 / 输尿管插管</text>
+  <text x="117" y="135" text-anchor="middle" font-size="10" fill="var(--green-text)">② 剑突两侧膈肌条</text>
+  <text x="117" y="156" text-anchor="middle" font-size="10" fill="var(--red-text)">③ 左颈总动脉插管</text>
+  <text x="117" y="177" text-anchor="middle" font-size="10" fill="var(--amber-text)">④ 迷走 / 减压神经干</text>
   <!-- Transducers -->
   <g font-size="10.5" text-anchor="middle">
-    <rect x="256" y="48" width="136" height="32" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.4"/>
-    <text x="324" y="68" fill="#1967d2" font-weight="600">受滴电极（尿滴）</text>
-    <rect x="256" y="90" width="136" height="32" rx="6" fill="#e6f4ea" stroke="#188038" stroke-width="1.4"/>
-    <text x="324" y="110" fill="#137333" font-weight="600">机械换能器（呼吸）</text>
-    <rect x="256" y="132" width="136" height="32" rx="6" fill="#fce8e6" stroke="#d93025" stroke-width="1.4"/>
-    <text x="324" y="152" fill="#b3261e" font-weight="600">压力换能器（血压）</text>
-    <rect x="256" y="174" width="136" height="30" rx="6" fill="#fef7e0" stroke="#e37400" stroke-width="1.4"/>
-    <text x="324" y="193" fill="#9a4d00" font-weight="600">保护刺激电极（0.2ms）</text>
+    <rect x="256" y="48" width="136" height="32" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.4"/>
+    <text x="324" y="68" fill="var(--blue-text)" font-weight="600">受滴电极（尿滴）</text>
+    <rect x="256" y="90" width="136" height="32" rx="6" fill="var(--green-soft)" stroke="var(--green)" stroke-width="1.4"/>
+    <text x="324" y="110" fill="var(--green-text)" font-weight="600">机械换能器（呼吸）</text>
+    <rect x="256" y="132" width="136" height="32" rx="6" fill="var(--red-soft)" stroke="var(--red)" stroke-width="1.4"/>
+    <text x="324" y="152" fill="var(--red-text)" font-weight="600">压力换能器（血压）</text>
+    <rect x="256" y="174" width="136" height="30" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.4"/>
+    <text x="324" y="193" fill="var(--amber-text)" font-weight="600">保护刺激电极（0.2ms）</text>
   </g>
   <!-- Arrows -->
-  <g stroke="#5e5a52" stroke-width="1.5" fill="none">
+  <g stroke="var(--text-muted)" stroke-width="1.5" fill="none">
     <line x1="200" y1="110" x2="256" y2="64"/>
     <line x1="200" y1="131" x2="256" y2="106"/>
     <line x1="200" y1="152" x2="256" y2="148"/>
@@ -71,15 +72,16 @@ updated: 2026-12-23
     <line x1="452" y1="189" x2="392" y2="189"/>
   </g>
   <!-- D-951 Block -->
-  <rect x="452" y="46" width="196" height="160" rx="10" fill="#fcfbf8" stroke="#1a73e8" stroke-width="1.8"/>
-  <text x="550" y="67" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1967d2">D-951 通用四道仪</text>
-  <text x="550" y="88" text-anchor="middle" font-size="10" fill="#242320">1 通道：尿量滴数</text>
-  <text x="550" y="110" text-anchor="middle" font-size="10" fill="#242320">3 通道：膈肌呼吸曲线</text>
-  <text x="550" y="132" text-anchor="middle" font-size="10" fill="#242320">4 通道：颈动脉血压曲线</text>
-  <text x="550" y="154" text-anchor="middle" font-size="10" fill="#9a4d00">5 通道：电刺激输出 (2～5V)</text>
-  <text x="550" y="177" text-anchor="middle" font-size="9" fill="#5e5a52">采样周期：10～50ms</text>
-  <text x="550" y="191" text-anchor="middle" font-size="9" fill="#5e5a52">压缩：1:4 · 灵敏度：0.5～1</text>
+  <rect x="452" y="46" width="196" height="160" rx="10" fill="var(--surface)" stroke="var(--blue)" stroke-width="1.8"/>
+  <text x="550" y="67" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--blue-text)">D-951 通用四道仪</text>
+  <text x="550" y="88" text-anchor="middle" font-size="10" fill="var(--text)">1 通道：尿量滴数</text>
+  <text x="550" y="110" text-anchor="middle" font-size="10" fill="var(--text)">3 通道：膈肌呼吸曲线</text>
+  <text x="550" y="132" text-anchor="middle" font-size="10" fill="var(--text)">4 通道：颈动脉血压曲线</text>
+  <text x="550" y="154" text-anchor="middle" font-size="10" fill="var(--amber-text)">5 通道：电刺激输出 (2～5V)</text>
+  <text x="550" y="177" text-anchor="middle" font-size="9" fill="var(--text-muted)">采样周期：10～50ms</text>
+  <text x="550" y="191" text-anchor="middle" font-size="9" fill="var(--text-muted)">压缩：1:4 · 灵敏度：0.5～1</text>
 </svg>
+</div>
 <figcaption>教学示意结构图：依据原书 P.133 仪器连接说明绘制（注意第 2 通道空留未接）。</figcaption>
 </figure>
 

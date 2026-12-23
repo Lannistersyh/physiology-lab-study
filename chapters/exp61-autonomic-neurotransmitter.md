@@ -45,56 +45,58 @@ A 心与 B 心之间**没有任何神经纤维相连，也没有电导线跨越*
 - **中等频率与中等电压**：往往出现**先迷走后交感效应**；
 - **左右差异**：通常**左侧**神经干的迷走作用较强，**右侧**交感作用较强；且随季节、温度和动物个体差异变化较大。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 235" width="100%" role="img" aria-label="双蛙心灌流串联装置示意与药理验证流程">
-  <rect x="0" y="0" width="680" height="235" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">Loewi 双蟾蜍心 T 形管串联灌流系统与递质流动示意</text>
+  <rect x="0" y="0" width="680" height="235" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">Loewi 双蟾蜍心 T 形管串联灌流系统与递质流动示意</text>
   <!-- Reservoir -->
-  <rect x="34" y="54" width="84" height="68" rx="8" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.6"/>
-  <text x="76" y="83" text-anchor="middle" font-size="11" font-weight="600" fill="#1967d2">任氏液</text>
-  <text x="76" y="99" text-anchor="middle" font-size="9.5" fill="#1967d2">恒压灌流瓶</text>
-  <text x="76" y="113" text-anchor="middle" font-size="9" fill="#5e5a52">含药时换液</text>
+  <rect x="34" y="54" width="84" height="68" rx="8" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="76" y="83" text-anchor="middle" font-size="11" font-weight="600" fill="var(--blue-text)">任氏液</text>
+  <text x="76" y="99" text-anchor="middle" font-size="9.5" fill="var(--blue-text)">恒压灌流瓶</text>
+  <text x="76" y="113" text-anchor="middle" font-size="9" fill="var(--text-muted)">含药时换液</text>
   <!-- Pipe from reservoir to A -->
-  <path d="M118,88 L178,88 L178,128" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-  <polygon points="178,132 174,124 182,124" fill="#1a73e8"/>
+  <path d="M118,88 L178,88 L178,128" fill="none" stroke="var(--blue)" stroke-width="2.5"/>
+  <polygon points="178,132 174,124 182,124" fill="var(--blue)"/>
   <!-- Heart A -->
-  <ellipse cx="195" cy="158" rx="34" ry="30" fill="#fce8e6" stroke="#d93025" stroke-width="2"/>
-  <text x="195" y="155" text-anchor="middle" font-size="12" font-weight="600" fill="#b3261e">A 心</text>
-  <text x="195" y="170" text-anchor="middle" font-size="9.5" fill="#b3261e">供递质心</text>
+  <ellipse cx="195" cy="158" rx="34" ry="30" fill="var(--red-soft)" stroke="var(--red)" stroke-width="2"/>
+  <text x="195" y="155" text-anchor="middle" font-size="12" font-weight="600" fill="var(--red-text)">A 心</text>
+  <text x="195" y="170" text-anchor="middle" font-size="9.5" fill="var(--red-text)">供递质心</text>
   <!-- Nerve stimulator A -->
-  <path d="M140,152 L162,152" stroke="#e37400" stroke-width="2.2"/>
-  <rect x="44" y="138" width="96" height="30" rx="6" fill="#fef7e0" stroke="#e37400" stroke-width="1.4"/>
-  <text x="92" y="157" text-anchor="middle" font-size="10" font-weight="600" fill="#9a4d00">刺激迷走-交感干</text>
+  <path d="M140,152 L162,152" stroke="var(--amber)" stroke-width="2.2"/>
+  <rect x="44" y="138" width="96" height="30" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.4"/>
+  <text x="92" y="157" text-anchor="middle" font-size="10" font-weight="600" fill="var(--amber-text)">刺激迷走-交感干</text>
   <!-- Transducer A -->
-  <line x1="195" y1="188" x2="195" y2="212" stroke="#188038" stroke-width="1.8"/>
-  <text x="195" y="224" text-anchor="middle" font-size="9.5" fill="#137333">机械换能器 → 1 通道</text>
+  <line x1="195" y1="188" x2="195" y2="212" stroke="var(--green)" stroke-width="1.8"/>
+  <text x="195" y="224" text-anchor="middle" font-size="9.5" fill="var(--green-text)">机械换能器 → 1 通道</text>
   <!-- Short T-tube siphon between A and B -->
-  <path d="M229,144 L296,144 L296,74 L308,74 L308,144 L388,144" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-  <rect x="292" y="54" width="20" height="22" rx="3" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.2"/>
-  <text x="302" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="#1967d2">特制 T 形管（调压防溢）</text>
-  <polygon points="342,144 334,140 334,148" fill="#d93025"/>
-  <text x="348" y="161" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b3261e">ACh 随液流扩散</text>
-  <text x="348" y="134" text-anchor="middle" font-size="9" fill="#5e5a52">胶管尽量短</text>
+  <path d="M229,144 L296,144 L296,74 L308,74 L308,144 L388,144" fill="none" stroke="var(--blue)" stroke-width="2.5"/>
+  <rect x="292" y="54" width="20" height="22" rx="3" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.2"/>
+  <text x="302" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="var(--blue-text)">特制 T 形管（调压防溢）</text>
+  <polygon points="342,144 334,140 334,148" fill="var(--red)"/>
+  <text x="348" y="161" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--red-text)">ACh 随液流扩散</text>
+  <text x="348" y="134" text-anchor="middle" font-size="9" fill="var(--text-muted)">胶管尽量短</text>
   <!-- Heart B -->
-  <ellipse cx="422" cy="158" rx="34" ry="30" fill="#e6f4ea" stroke="#188038" stroke-width="2"/>
-  <text x="422" y="155" text-anchor="middle" font-size="12" font-weight="600" fill="#137333">B 心</text>
-  <text x="422" y="170" text-anchor="middle" font-size="9.5" fill="#137333">受递质心</text>
+  <ellipse cx="422" cy="158" rx="34" ry="30" fill="var(--green-soft)" stroke="var(--green)" stroke-width="2"/>
+  <text x="422" y="155" text-anchor="middle" font-size="12" font-weight="600" fill="var(--green-text)">B 心</text>
+  <text x="422" y="170" text-anchor="middle" font-size="9.5" fill="var(--green-text)">受递质心</text>
   <!-- Transducer B -->
-  <line x1="422" y1="188" x2="422" y2="212" stroke="#188038" stroke-width="1.8"/>
-  <text x="422" y="224" text-anchor="middle" font-size="9.5" fill="#137333">机械换能器 → 2 通道</text>
+  <line x1="422" y1="188" x2="422" y2="212" stroke="var(--green)" stroke-width="1.8"/>
+  <text x="422" y="224" text-anchor="middle" font-size="9.5" fill="var(--green-text)">机械换能器 → 2 通道</text>
   <!-- Outflow B -->
-  <path d="M456,144 L492,144 L492,190" fill="none" stroke="#5e5a52" stroke-width="2"/>
-  <text x="492" y="205" text-anchor="middle" font-size="9" fill="#5e5a52">排出</text>
+  <path d="M456,144 L492,144 L492,190" fill="none" stroke="var(--text-muted)" stroke-width="2"/>
+  <text x="492" y="205" text-anchor="middle" font-size="9" fill="var(--text-muted)">排出</text>
   <!-- Right summary card -->
-  <rect x="524" y="48" width="134" height="156" rx="8" fill="#fcfbf8" stroke="#e4dfd5"/>
-  <text x="591" y="69" text-anchor="middle" font-size="11" font-weight="600" fill="#242320">三步对照预期</text>
-  <text x="534" y="92" font-size="9.5" fill="#1967d2">1. 纯任氏液 + 刺激 A：</text>
-  <text x="538" y="107" font-size="9.5" fill="#5e5a52">A 抑制 → 延迟后 B 抑制</text>
-  <text x="534" y="131" font-size="9.5" fill="#9a4d00">2. 毒扁豆碱 + 刺激 A：</text>
-  <text x="538" y="146" font-size="9.5" fill="#5e5a52">ACh 免水解 → B 抑制更强</text>
-  <text x="534" y="170" font-size="9.5" fill="#b3261e">3. 阿托品 + 刺激 A：</text>
-  <text x="538" y="185" font-size="9.5" fill="#5e5a52">M 受体被阻 → 抑制消失</text>
+  <rect x="524" y="48" width="134" height="156" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+  <text x="591" y="69" text-anchor="middle" font-size="11" font-weight="600" fill="var(--text)">三步对照预期</text>
+  <text x="534" y="92" font-size="9.5" fill="var(--blue-text)">1. 纯任氏液 + 刺激 A：</text>
+  <text x="538" y="107" font-size="9.5" fill="var(--text-muted)">A 抑制 → 延迟后 B 抑制</text>
+  <text x="534" y="131" font-size="9.5" fill="var(--amber-text)">2. 毒扁豆碱 + 刺激 A：</text>
+  <text x="538" y="146" font-size="9.5" fill="var(--text-muted)">ACh 免水解 → B 抑制更强</text>
+  <text x="534" y="170" font-size="9.5" fill="var(--red-text)">3. 阿托品 + 刺激 A：</text>
+  <text x="538" y="185" font-size="9.5" fill="var(--text-muted)">M 受体被阻 → 抑制消失</text>
 </svg>
+</div>
 <figcaption>教学示意结构图：展示双蟾蜍心经特制 T 形管与短胶管串联灌流的实验装置及三步药理验证预期，具体灌流液高度与参数以原书及实验室实测为准。</figcaption>
 </figure>
 

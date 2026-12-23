@@ -44,53 +44,55 @@ updated: 2026-12-23
 
 小白鼠颅骨较薄，尚未完全骨化的幼龄或成年鼠顶骨与枕骨之间界线清晰，人字缝（顶骨与枕骨交界）肉眼即可辨认，无需电动颅骨钻便能用大头针或注射针头精确穿刺小脑半球。同时，啮齿类小脑体积相对较大且位于大脑枕叶后方、枕骨大孔之前，经矢状缝旁开 `1～2mm` 进针即可直接进入一侧小脑实质，显著降低误伤延髓生命中枢（呼吸、心血管中枢）的风险。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 230" width="100%" role="img" aria-label="小白鼠颅骨表面定位与一侧小脑进针示意">
-  <rect x="0" y="0" width="680" height="230" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="26" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">小白鼠颅顶骨缝标志与一侧小脑破坏进针点示意图</text>
+  <rect x="0" y="0" width="680" height="230" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="26" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">小白鼠颅顶骨缝标志与一侧小脑破坏进针点示意图</text>
   <!-- Skull dorsal outline -->
   <g transform="translate(170,122)">
-    <path d="M-110,0 C-95,-48 -40,-62 20,-58 C78,-54 118,-28 122,0 C118,28 78,54 20,58 C-40,62 -95,48 -110,0 Z" fill="#fcfbf8" stroke="#5e5a52" stroke-width="2"/>
+    <path d="M-110,0 C-95,-48 -40,-62 20,-58 C78,-54 118,-28 122,0 C118,28 78,54 20,58 C-40,62 -95,48 -110,0 Z" fill="var(--surface)" stroke="var(--text-muted)" stroke-width="2"/>
     <!-- Brain regions soft fill -->
-    <ellipse cx="-20" cy="0" rx="68" ry="42" fill="#e8f0fe" opacity="0.6"/>
-    <ellipse cx="78" cy="0" rx="34" ry="36" fill="#fef7e0" opacity="0.9" stroke="#e37400" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <ellipse cx="-20" cy="0" rx="68" ry="42" fill="var(--blue-soft)" opacity="0.6"/>
+    <ellipse cx="78" cy="0" rx="34" ry="36" fill="var(--amber-soft)" opacity="0.9" stroke="var(--amber)" stroke-width="1.2" stroke-dasharray="4,3"/>
     <!-- Sagittal suture -->
-    <line x1="-88" y1="0" x2="62" y2="0" stroke="#242320" stroke-width="1.6"/>
+    <line x1="-88" y1="0" x2="62" y2="0" stroke="var(--text)" stroke-width="1.6"/>
     <!-- Coronal suture -->
-    <path d="M-28,-46 Q-36,0 -28,46" fill="none" stroke="#5e5a52" stroke-width="1.4"/>
+    <path d="M-28,-46 Q-36,0 -28,46" fill="none" stroke="var(--text-muted)" stroke-width="1.4"/>
     <!-- Lambdoid suture -->
-    <path d="M62,0 Q42,-28 32,-48 M62,0 Q42,28 32,48" fill="none" stroke="#1a73e8" stroke-width="2"/>
+    <path d="M62,0 Q42,-28 32,-48 M62,0 Q42,28 32,48" fill="none" stroke="var(--blue)" stroke-width="2"/>
     <!-- Target puncture point -->
-    <circle cx="78" cy="-16" r="5" fill="#d93025" stroke="#ffffff" stroke-width="1.5"/>
-    <line x1="78" y1="-16" x2="112" y2="-54" stroke="#d93025" stroke-width="1.4"/>
-    <text x="116" y="-56" font-size="11" font-weight="600" fill="#b3261e">进针点：旁开 1～2mm</text>
-    <text x="116" y="-41" font-size="10.5" fill="#b3261e">人字缝后方 · 深约 3mm</text>
-    <text x="-34" y="-54" text-anchor="middle" font-size="11" fill="#5e5a52">冠状缝</text>
-    <text x="-20" y="6" text-anchor="middle" font-size="11" fill="#1967d2">矢状缝（中线）</text>
-    <text x="45" y="54" text-anchor="middle" font-size="11" fill="#1967d2">人字缝</text>
-    <text x="78" y="20" text-anchor="middle" font-size="11" fill="#9a4d00">小脑</text>
-    <text x="-118" y="4" text-anchor="end" font-size="11" fill="#5e5a52">前</text>
-    <text x="132" y="4" text-anchor="start" font-size="11" fill="#5e5a52">后</text>
+    <circle cx="78" cy="-16" r="5" fill="var(--red)" stroke="#ffffff" stroke-width="1.5"/>
+    <line x1="78" y1="-16" x2="112" y2="-54" stroke="var(--red)" stroke-width="1.4"/>
+    <text x="116" y="-56" font-size="11" font-weight="600" fill="var(--red-text)">进针点：旁开 1～2mm</text>
+    <text x="116" y="-41" font-size="10.5" fill="var(--red-text)">人字缝后方 · 深约 3mm</text>
+    <text x="-34" y="-54" text-anchor="middle" font-size="11" fill="var(--text-muted)">冠状缝</text>
+    <text x="-20" y="6" text-anchor="middle" font-size="11" fill="var(--blue-text)">矢状缝（中线）</text>
+    <text x="45" y="54" text-anchor="middle" font-size="11" fill="var(--blue-text)">人字缝</text>
+    <text x="78" y="20" text-anchor="middle" font-size="11" fill="var(--amber-text)">小脑</text>
+    <text x="-118" y="4" text-anchor="end" font-size="11" fill="var(--text-muted)">前</text>
+    <text x="132" y="4" text-anchor="start" font-size="11" fill="var(--text-muted)">后</text>
   </g>
   <!-- Right panel: lateral depth -->
   <g transform="translate(500,126)">
-    <rect x="-118" y="-68" width="236" height="136" rx="10" fill="#fcfbf8" stroke="#e4dfd5" stroke-width="1.5"/>
-    <text x="0" y="-46" text-anchor="middle" font-size="12" font-weight="600" fill="#242320">侧面穿刺深度控制</text>
+    <rect x="-118" y="-68" width="236" height="136" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+    <text x="0" y="-46" text-anchor="middle" font-size="12" font-weight="600" fill="var(--text)">侧面穿刺深度控制</text>
     <!-- Skull arc -->
-    <path d="M-92,16 Q-25,-26 48,-12 Q84,-4 96,26" fill="none" stroke="#5e5a52" stroke-width="2.5"/>
+    <path d="M-92,16 Q-25,-26 48,-12 Q84,-4 96,26" fill="none" stroke="var(--text-muted)" stroke-width="2.5"/>
     <!-- Cerebellum lobe -->
-    <path d="M22,-8 Q52,-2 68,26 L22,26 Z" fill="#fef7e0" stroke="#e37400" stroke-width="1.5"/>
+    <path d="M22,-8 Q52,-2 68,26 L22,26 Z" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.5"/>
     <!-- Brainstem safety zone -->
-    <rect x="-22" y="26" width="108" height="24" rx="8" fill="#fce8e6" stroke="#d93025" stroke-width="1.2" stroke-dasharray="4,3"/>
-    <text x="32" y="42" text-anchor="middle" font-size="10.5" fill="#b3261e">延髓呼吸/循环中枢（禁误伤）</text>
+    <rect x="-22" y="26" width="108" height="24" rx="8" fill="var(--red-soft)" stroke="var(--red)" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="32" y="42" text-anchor="middle" font-size="10.5" fill="var(--red-text)">延髓呼吸/循环中枢（禁误伤）</text>
     <!-- Needle -->
-    <line x1="46" y1="-38" x2="46" y2="12" stroke="#d93025" stroke-width="2.2"/>
-    <polygon points="46,16 42,8 50,8" fill="#d93025"/>
-    <text x="58" y="-18" font-size="10.5" fill="#b3261e">深约 3mm</text>
-    <text x="-48" y="8" font-size="10.5" fill="#1967d2">大脑半球</text>
-    <text x="8" y="-26" font-size="10" fill="#5e5a52">前后轻摆破坏</text>
+    <line x1="46" y1="-38" x2="46" y2="12" stroke="var(--red)" stroke-width="2.2"/>
+    <polygon points="46,16 42,8 50,8" fill="var(--red)"/>
+    <text x="58" y="-18" font-size="10.5" fill="var(--red-text)">深约 3mm</text>
+    <text x="-48" y="8" font-size="10.5" fill="var(--blue-text)">大脑半球</text>
+    <text x="8" y="-26" font-size="10" fill="var(--text-muted)">前后轻摆破坏</text>
   </g>
 </svg>
+</div>
 <figcaption>教学示意结构图：依据原书图 12-9（P.120）重绘，展示小白鼠人字缝后方旁开 1～2mm 进针位点及防止误穿腹侧延髓的深度示意，具体骨骼尺度以实验动物实测为准。</figcaption>
 </figure>
 

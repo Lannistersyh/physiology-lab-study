@@ -38,48 +38,50 @@ updated: 2026-12-23
 
 **回到标准内分泌生理学机制**：盐皮质激素缺失引起远曲小管与集合管重吸收 `Na⁺` 障碍和 `K⁺` 排泄减少，导致低钠血症、高钾血症、血容量锐减与循环衰竭，这正是去肾上腺清水组死亡率高、体重骤降与肌紧张减退的主因。补充钠盐可部分弥补肾脏丢钠并暂缓血容量枯竭；遇到严寒、禁食或游泳等急性全身性==应激反应==[^8]时，缺乏==糖皮质激素==的==允许作用==[^3]（维持血管平滑肌对儿茶酚胺的正常反应性、促进糖异生稳定血糖并稳定溶酶体膜抑制炎症渗出），加之实验前停供盐水并禁食，去肾上腺鼠会迅速出现低血糖、循环崩溃与体温骤降，游泳耐受时间显著缩短。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 220" width="100%" role="img" aria-label="肾上腺摘除三组生存对照与冰水应激实验设计流程示意">
-  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">双侧肾上腺摘除分组对照与 4℃ 以下冰水应激设计示意</text>
+  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">双侧肾上腺摘除分组对照与 4℃ 以下冰水应激设计示意</text>
   <!-- Part 1 -->
-  <rect x="24" y="42" width="388" height="162" rx="10" fill="#fcfbf8" stroke="#e4dfd5"/>
-  <text x="218" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="#242320">模块一：对生命维持的影响（雄鼠 15～24 只，观察 1 周）</text>
+  <rect x="24" y="42" width="388" height="162" rx="10" fill="var(--surface)" stroke="var(--border)"/>
+  <text x="218" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="var(--text)">模块一：对生命维持的影响（雄鼠 15～24 只，观察 1 周）</text>
   <g font-size="10.5">
-    <rect x="40" y="76" width="108" height="84" rx="8" fill="#e6f4ea" stroke="#188038" stroke-width="1.5"/>
-    <text x="94" y="96" text-anchor="middle" font-weight="600" fill="#137333">第一组（假手术）</text>
-    <text x="94" y="114" text-anchor="middle" fill="#137333">保留双侧肾上腺</text>
-    <text x="94" y="131" text-anchor="middle" fill="#5e5a52">饮水：清水</text>
-    <text x="94" y="149" text-anchor="middle" font-size="9.5" fill="#137333">存活率高 · 生长正常</text>
+    <rect x="40" y="76" width="108" height="84" rx="8" fill="var(--green-soft)" stroke="var(--green)" stroke-width="1.5"/>
+    <text x="94" y="96" text-anchor="middle" font-weight="600" fill="var(--green-text)">第一组（假手术）</text>
+    <text x="94" y="114" text-anchor="middle" fill="var(--green-text)">保留双侧肾上腺</text>
+    <text x="94" y="131" text-anchor="middle" fill="var(--text-muted)">饮水：清水</text>
+    <text x="94" y="149" text-anchor="middle" font-size="9.5" fill="var(--green-text)">存活率高 · 生长正常</text>
 
-    <rect x="164" y="76" width="108" height="84" rx="8" fill="#fce8e6" stroke="#d93025" stroke-width="1.5"/>
-    <text x="218" y="96" text-anchor="middle" font-weight="600" fill="#b3261e">第二组（摘除）</text>
-    <text x="218" y="114" text-anchor="middle" fill="#b3261e">摘除双侧肾上腺</text>
-    <text x="218" y="131" text-anchor="middle" fill="#5e5a52">饮水：清水</text>
-    <text x="218" y="149" text-anchor="middle" font-size="9.5" fill="#b3261e">消瘦无力 · 死亡率高</text>
+    <rect x="164" y="76" width="108" height="84" rx="8" fill="var(--red-soft)" stroke="var(--red)" stroke-width="1.5"/>
+    <text x="218" y="96" text-anchor="middle" font-weight="600" fill="var(--red-text)">第二组（摘除）</text>
+    <text x="218" y="114" text-anchor="middle" fill="var(--red-text)">摘除双侧肾上腺</text>
+    <text x="218" y="131" text-anchor="middle" fill="var(--text-muted)">饮水：清水</text>
+    <text x="218" y="149" text-anchor="middle" font-size="9.5" fill="var(--red-text)">消瘦无力 · 死亡率高</text>
 
-    <rect x="288" y="76" width="108" height="84" rx="8" fill="#fef7e0" stroke="#e37400" stroke-width="1.5"/>
-    <text x="342" y="96" text-anchor="middle" font-weight="600" fill="#9a4d00">第三组（摘除+盐）</text>
-    <text x="342" y="114" text-anchor="middle" fill="#9a4d00">摘除双侧肾上腺</text>
-    <text x="342" y="131" text-anchor="middle" fill="#5e5a52">饮水：10% NaCl*</text>
-    <text x="342" y="149" text-anchor="middle" font-size="9.5" fill="#9a4d00">症状缓解 · 存活改善</text>
+    <rect x="288" y="76" width="108" height="84" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.5"/>
+    <text x="342" y="96" text-anchor="middle" font-weight="600" fill="var(--amber-text)">第三组（摘除+盐）</text>
+    <text x="342" y="114" text-anchor="middle" fill="var(--amber-text)">摘除双侧肾上腺</text>
+    <text x="342" y="131" text-anchor="middle" fill="var(--text-muted)">饮水：10% NaCl*</text>
+    <text x="342" y="149" text-anchor="middle" font-size="9.5" fill="var(--amber-text)">症状缓解 · 存活改善</text>
   </g>
-  <text x="218" y="185" text-anchor="middle" font-size="9.5" fill="#5e5a52">每日等量饲料、注意保温；监测体重、死亡率、肌紧张度与食欲</text>
+  <text x="218" y="185" text-anchor="middle" font-size="9.5" fill="var(--text-muted)">每日等量饲料、注意保温；监测体重、死亡率、肌紧张度与食欲</text>
   <!-- Part 2 -->
-  <rect x="428" y="42" width="228" height="162" rx="10" fill="#fcfbf8" stroke="#1a73e8" stroke-width="1.5"/>
-  <text x="542" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="#1967d2">模块二：冰水应激（10～16 只）</text>
+  <rect x="428" y="42" width="228" height="162" rx="10" fill="var(--surface)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="542" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="var(--blue-text)">模块二：冰水应激（10～16 只）</text>
   <!-- Water tank graphic -->
-  <rect x="454" y="78" width="176" height="68" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.4"/>
-  <path d="M454,96 Q478,90 502,96 T550,96 T598,96 L630,96 L630,146 L454,146 Z" fill="#1a73e8" opacity="0.22"/>
-  <text x="542" y="91" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1967d2">水温 &lt; 4℃ 大玻璃缸</text>
-  <text x="498" y="122" text-anchor="middle" font-size="10" fill="#137333" font-weight="600">假手术组</text>
-  <text x="498" y="137" text-anchor="middle" font-size="9" fill="#137333">耐受更久 · 易恢复</text>
-  <line x1="542" y1="104" x2="542" y2="142" stroke="#1a73e8" stroke-dasharray="3,3"/>
-  <text x="586" y="122" text-anchor="middle" font-size="10" fill="#b3261e" font-weight="600">摘除组</text>
-  <text x="586" y="137" text-anchor="middle" font-size="9" fill="#b3261e">很快溺水下沉</text>
-  <text x="542" y="166" text-anchor="middle" font-size="9.5" fill="#5e5a52">课前将摘除组改清水并禁食</text>
-  <text x="542" y="182" text-anchor="middle" font-size="9.5" fill="#b3261e">一组全沉即计时取出观察恢复</text>
+  <rect x="454" y="78" width="176" height="68" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.4"/>
+  <path d="M454,96 Q478,90 502,96 T550,96 T598,96 L630,96 L630,146 L454,146 Z" fill="var(--blue)" opacity="0.22"/>
+  <text x="542" y="91" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--blue-text)">水温 &lt; 4℃ 大玻璃缸</text>
+  <text x="498" y="122" text-anchor="middle" font-size="10" fill="var(--green-text)" font-weight="600">假手术组</text>
+  <text x="498" y="137" text-anchor="middle" font-size="9" fill="var(--green-text)">耐受更久 · 易恢复</text>
+  <line x1="542" y1="104" x2="542" y2="142" stroke="var(--blue)" stroke-dasharray="3,3"/>
+  <text x="586" y="122" text-anchor="middle" font-size="10" fill="var(--red-text)" font-weight="600">摘除组</text>
+  <text x="586" y="137" text-anchor="middle" font-size="9" fill="var(--red-text)">很快溺水下沉</text>
+  <text x="542" y="166" text-anchor="middle" font-size="9.5" fill="var(--text-muted)">课前将摘除组改清水并禁食</text>
+  <text x="542" y="182" text-anchor="middle" font-size="9.5" fill="var(--red-text)">一组全沉即计时取出观察恢复</text>
 </svg>
+</div>
 <figcaption>教学示意结构图：依据原书实验六十三（P.128–129）设计，*原书饮水配方印为 10% NaCl（常规生理实验多用 1% NaCl，须核对原书）。</figcaption>
 </figure>
 

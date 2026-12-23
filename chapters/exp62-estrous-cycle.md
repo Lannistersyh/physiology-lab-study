@@ -39,34 +39,35 @@ updated: 2026-12-23
 
 **回到标准内分泌与生殖生理学机制**：下丘脑周期性脉冲分泌促性腺激素释放激素（GnRH），调控腺垂体释放促卵泡激素（FSH）与黄体生成素（LH），驱动卵巢内卵泡发育、排卵与黄体形成；卵巢激素经体循环到达靶器官阴道黏膜上皮，通过细胞内雌/孕激素受体调控基因转录，导致复层鳞状上皮经历规则的增生→角化→脱落→白细胞吞噬清除循环。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 225" width="100%" role="img" aria-label="小白鼠动情周期四个阶段阴道涂片典型细胞形态示意">
-  <rect x="0" y="0" width="680" height="225" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">小白鼠动情周期四阶段阴道涂片镜下特征示意图</text>
+  <rect x="0" y="0" width="680" height="225" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">小白鼠动情周期四阶段阴道涂片镜下特征示意图</text>
   <!-- 4 circular microscope fields -->
   <!-- 1: Proestrus -->
   <g transform="translate(95,112)">
-    <circle cx="0" cy="0" r="64" fill="#fcfbf8" stroke="#1a73e8" stroke-width="2.2"/>
-    <text x="0" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#1967d2">动情前期（18h）</text>
-    <text x="0" y="100" text-anchor="middle" font-size="9.5" fill="#5e5a52">有核上皮细胞为主</text>
+    <circle cx="0" cy="0" r="64" fill="var(--surface)" stroke="var(--blue)" stroke-width="2.2"/>
+    <text x="0" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="var(--blue-text)">动情前期（18h）</text>
+    <text x="0" y="100" text-anchor="middle" font-size="9.5" fill="var(--text-muted)">有核上皮细胞为主</text>
     <!-- Nucleated epithelial cells -->
-    <g fill="#e8f0fe" stroke="#1967d2" stroke-width="1.2">
-      <ellipse cx="-26" cy="-16" rx="12" ry="9"/><circle cx="-26" cy="-16" r="3" fill="#1967d2"/>
-      <ellipse cx="4" cy="-24" rx="11" ry="9"/><circle cx="4" cy="-24" r="3" fill="#1967d2"/>
-      <ellipse cx="28" cy="-4" rx="12" ry="8"/><circle cx="28" cy="-4" r="3" fill="#1967d2"/>
-      <ellipse cx="-14" cy="14" rx="11" ry="10"/><circle cx="-14" cy="14" r="3" fill="#1967d2"/>
-      <ellipse cx="16" cy="24" rx="12" ry="9"/><circle cx="16" cy="24" r="3" fill="#1967d2"/>
-      <ellipse cx="-38" cy="12" rx="9" ry="7"/><circle cx="-38" cy="12" r="2.5" fill="#1967d2"/>
-      <ellipse cx="4" cy="0" rx="10" ry="8"/><circle cx="4" cy="0" r="3" fill="#1967d2"/>
+    <g fill="var(--blue-soft)" stroke="var(--blue-text)" stroke-width="1.2">
+      <ellipse cx="-26" cy="-16" rx="12" ry="9"/><circle cx="-26" cy="-16" r="3" fill="var(--blue-text)"/>
+      <ellipse cx="4" cy="-24" rx="11" ry="9"/><circle cx="4" cy="-24" r="3" fill="var(--blue-text)"/>
+      <ellipse cx="28" cy="-4" rx="12" ry="8"/><circle cx="28" cy="-4" r="3" fill="var(--blue-text)"/>
+      <ellipse cx="-14" cy="14" rx="11" ry="10"/><circle cx="-14" cy="14" r="3" fill="var(--blue-text)"/>
+      <ellipse cx="16" cy="24" rx="12" ry="9"/><circle cx="16" cy="24" r="3" fill="var(--blue-text)"/>
+      <ellipse cx="-38" cy="12" rx="9" ry="7"/><circle cx="-38" cy="12" r="2.5" fill="var(--blue-text)"/>
+      <ellipse cx="4" cy="0" rx="10" ry="8"/><circle cx="4" cy="0" r="3" fill="var(--blue-text)"/>
     </g>
   </g>
   <!-- 2: Estrus -->
   <g transform="translate(258,112)">
-    <circle cx="0" cy="0" r="64" fill="#fcfbf8" stroke="#e37400" stroke-width="2.2"/>
-    <text x="0" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#9a4d00">动情期（42h）</text>
-    <text x="0" y="100" text-anchor="middle" font-size="9.5" fill="#5e5a52">无核角化细胞成片</text>
+    <circle cx="0" cy="0" r="64" fill="var(--surface)" stroke="var(--amber)" stroke-width="2.2"/>
+    <text x="0" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="var(--amber-text)">动情期（42h）</text>
+    <text x="0" y="100" text-anchor="middle" font-size="9.5" fill="var(--text-muted)">无核角化细胞成片</text>
     <!-- Cornified polygonal anucleated cells -->
-    <g fill="#fef7e0" stroke="#e37400" stroke-width="1.2">
+    <g fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.2">
       <polygon points="-40,-18 -24,-28 -8,-14 -14,2 -34,-2"/>
       <polygon points="-10,-32 14,-36 26,-20 12,-6 -8,-14"/>
       <polygon points="10,-12 34,-14 42,6 22,16 6,4"/>
@@ -77,18 +78,18 @@ updated: 2026-12-23
   </g>
   <!-- 3: Metestrus -->
   <g transform="translate(421,112)">
-    <circle cx="0" cy="0" r="64" fill="#fcfbf8" stroke="#188038" stroke-width="2.2"/>
-    <text x="0" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#137333">动情后期（12h）</text>
-    <text x="0" y="100" text-anchor="middle" font-size="9.5" fill="#5e5a52">三种细胞均有</text>
+    <circle cx="0" cy="0" r="64" fill="var(--surface)" stroke="var(--green)" stroke-width="2.2"/>
+    <text x="0" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="var(--green-text)">动情后期（12h）</text>
+    <text x="0" y="100" text-anchor="middle" font-size="9.5" fill="var(--text-muted)">三种细胞均有</text>
     <!-- Mixed -->
-    <polygon points="-36,-22 -14,-28 -6,-10 -24,-2" fill="#fef7e0" stroke="#e37400" stroke-width="1.1"/>
-    <polygon points="14,10 38,8 42,26 18,32" fill="#fef7e0" stroke="#e37400" stroke-width="1.1"/>
-    <ellipse cx="18" cy="-22" rx="11" ry="8" fill="#e8f0fe" stroke="#1967d2" stroke-width="1.1"/>
-    <circle cx="18" cy="-22" r="2.8" fill="#1967d2"/>
-    <ellipse cx="-22" cy="18" rx="10" ry="8" fill="#e8f0fe" stroke="#1967d2" stroke-width="1.1"/>
-    <circle cx="-22" cy="18" r="2.8" fill="#1967d2"/>
+    <polygon points="-36,-22 -14,-28 -6,-10 -24,-2" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.1"/>
+    <polygon points="14,10 38,8 42,26 18,32" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.1"/>
+    <ellipse cx="18" cy="-22" rx="11" ry="8" fill="var(--blue-soft)" stroke="var(--blue-text)" stroke-width="1.1"/>
+    <circle cx="18" cy="-22" r="2.8" fill="var(--blue-text)"/>
+    <ellipse cx="-22" cy="18" rx="10" ry="8" fill="var(--blue-soft)" stroke="var(--blue-text)" stroke-width="1.1"/>
+    <circle cx="-22" cy="18" r="2.8" fill="var(--blue-text)"/>
     <!-- Leukocytes -->
-    <g fill="#188038">
+    <g fill="var(--green)">
       <circle cx="-6" cy="2" r="3.2"/><circle cx="2" cy="-6" r="3"/><circle cx="6" cy="8" r="3.2"/>
       <circle cx="-2" cy="22" r="3"/><circle cx="-12" cy="36" r="3.2"/><circle cx="34" cy="-8" r="3"/>
       <circle cx="-38" cy="2" r="3"/><circle cx="6" cy="34" r="3"/>
@@ -96,11 +97,11 @@ updated: 2026-12-23
   </g>
   <!-- 4: Diestrus -->
   <g transform="translate(584,112)">
-    <circle cx="0" cy="0" r="64" fill="#fcfbf8" stroke="#d93025" stroke-width="2.2"/>
-    <text x="0" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#b3261e">动情间期（见图13-1）</text>
-    <text x="0" y="100" text-anchor="middle" font-size="9.5" fill="#5e5a52">大量白细胞占主导</text>
+    <circle cx="0" cy="0" r="64" fill="var(--surface)" stroke="var(--red)" stroke-width="2.2"/>
+    <text x="0" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="var(--red-text)">动情间期（见图13-1）</text>
+    <text x="0" y="100" text-anchor="middle" font-size="9.5" fill="var(--text-muted)">大量白细胞占主导</text>
     <!-- Dense leukocytes -->
-    <g fill="#d93025" opacity="0.82">
+    <g fill="var(--red)" opacity="0.82">
       <circle cx="-28" cy="-24" r="3.2"/><circle cx="-16" cy="-32" r="3"/><circle cx="-4" cy="-22" r="3.2"/><circle cx="10" cy="-30" r="3"/>
       <circle cx="24" cy="-22" r="3.2"/><circle cx="34" cy="-10" r="3"/><circle cx="-36" cy="-6" r="3"/><circle cx="-22" cy="-8" r="3.2"/>
       <circle cx="-8" cy="-4" r="3"/><circle cx="6" cy="-12" r="3.2"/><circle cx="20" cy="-4" r="3"/><circle cx="-38" cy="10" r="3.2"/>
@@ -108,10 +109,11 @@ updated: 2026-12-23
       <circle cx="32" cy="10" r="3"/><circle cx="-28" cy="26" r="3"/><circle cx="-14" cy="28" r="3.2"/><circle cx="0" cy="24" r="3"/>
       <circle cx="14" cy="28" r="3.2"/><circle cx="26" cy="24" r="3"/><circle cx="-6" cy="40" r="3"/><circle cx="10" cy="40" r="3.2"/>
     </g>
-    <ellipse cx="0" cy="-14" rx="8" ry="6" fill="#e8f0fe" stroke="#1967d2" stroke-width="1"/>
-    <circle cx="0" cy="-14" r="2" fill="#1967d2"/>
+    <ellipse cx="0" cy="-14" rx="8" ry="6" fill="var(--blue-soft)" stroke="var(--blue-text)" stroke-width="1"/>
+    <circle cx="0" cy="-14" r="2" fill="var(--blue-text)"/>
   </g>
 </svg>
+</div>
 <figcaption>教学示意结构图：依据原书表 13-1（P.127）及图 13-1（P.128）重绘，展示有核上皮细胞、无核角化细胞与白细胞在各期的相对比例，具体形态以显微镜实测为准。</figcaption>
 </figure>
 

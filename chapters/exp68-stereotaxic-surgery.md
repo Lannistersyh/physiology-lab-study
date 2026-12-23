@@ -44,63 +44,65 @@ updated: 2026-12-23
 | **冠状零面（`AP₀`/`A₀`）** | 过**前囟中心**且垂直 `H₀`、`L₀`；前 `1mm` 为 **`A₁`**，后 `1mm` 为 **`P₁`** | 过**外耳道**且垂直 `H₀`、`L₀` 的平面（`A₀` 或 **`VZP`**） |
 | 标志点坐标示例 | **前囟中心坐标 = `AP₀, L₀, H₊₁₂`**（向下为负 `H₋`） | 移动架常装在 **`12.5cm`** 处（由前读），门齿槽上缘为 `H₀` |
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 235" width="100%" role="img" aria-label="兔脑 Sawyer 标准平面与大鼠脑 De Groot 标准平面几何示意">
-  <rect x="0" y="0" width="680" height="235" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">兔头（Sawyer）与大鼠头（De Groot）立体定位标准零平面示意图</text>
+  <rect x="0" y="0" width="680" height="235" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">兔头（Sawyer）与大鼠头（De Groot）立体定位标准零平面示意图</text>
   <!-- Left: Rabbit Sawyer -->
   <g transform="translate(172,126)">
-    <rect x="-148" y="-88" width="296" height="176" rx="10" fill="#fcfbf8" stroke="#e4dfd5"/>
-    <text x="0" y="-68" text-anchor="middle" font-size="12" font-weight="600" fill="#1967d2">兔头：Sawyer 规定（H₊₁₂ = 前囟中心）</text>
+    <rect x="-148" y="-88" width="296" height="176" rx="10" fill="var(--surface)" stroke="var(--border)"/>
+    <text x="0" y="-68" text-anchor="middle" font-size="12" font-weight="600" fill="var(--blue-text)">兔头：Sawyer 规定（H₊₁₂ = 前囟中心）</text>
     <!-- Schematic skull arc -->
-    <path d="M-112,32 C-98,8 -42,-28 24,-22 C74,-16 102,8 108,38" fill="#fef7e0" opacity="0.55" stroke="#5e5a52" stroke-width="2"/>
+    <path d="M-112,32 C-98,8 -42,-28 24,-22 C74,-16 102,8 108,38" fill="var(--amber-soft)" opacity="0.55" stroke="var(--text-muted)" stroke-width="2"/>
     <!-- Bregma & Lambda -->
-    <circle cx="14" cy="-22" r="4.5" fill="#d93025"/>
-    <text x="14" y="-32" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b3261e">前囟中心 (AP₀, H₊₁₂)</text>
-    <circle cx="78" cy="-4" r="4" fill="#e37400"/>
-    <text x="90" y="-14" font-size="9" fill="#9a4d00">人字缝尖</text>
+    <circle cx="14" cy="-22" r="4.5" fill="var(--red)"/>
+    <text x="14" y="-32" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--red-text)">前囟中心 (AP₀, H₊₁₂)</text>
+    <circle cx="78" cy="-4" r="4" fill="var(--amber)"/>
+    <text x="90" y="-14" font-size="9" fill="var(--amber-text)">人字缝尖</text>
     <!-- 1.5mm mark above lambda -->
-    <line x1="78" y1="-4" x2="78" y2="-22" stroke="#e37400" stroke-width="1.2"/>
-    <text x="84" y="-2" font-size="8.5" fill="#9a4d00">低 1.5mm</text>
+    <line x1="78" y1="-4" x2="78" y2="-22" stroke="var(--amber)" stroke-width="1.2"/>
+    <text x="84" y="-2" font-size="8.5" fill="var(--amber-text)">低 1.5mm</text>
     <!-- H+12 calibration horizontal plane -->
-    <line x1="-110" y1="-22" x2="112" y2="-22" stroke="#1a73e8" stroke-width="1.5" stroke-dasharray="4,3"/>
-    <text x="-108" y="-28" font-size="9" fill="#1967d2">H₊₁₂ 标定面</text>
+    <line x1="-110" y1="-22" x2="112" y2="-22" stroke="var(--blue)" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="-108" y="-28" font-size="9" fill="var(--blue-text)">H₊₁₂ 标定面</text>
     <!-- H0 plane 12mm below -->
-    <line x1="-110" y1="36" x2="112" y2="36" stroke="#188038" stroke-width="2"/>
-    <text x="-108" y="50" font-size="9.5" font-weight="600" fill="#137333">H₀ 水平零面（向下 12mm）</text>
+    <line x1="-110" y1="36" x2="112" y2="36" stroke="var(--green)" stroke-width="2"/>
+    <text x="-108" y="50" font-size="9.5" font-weight="600" fill="var(--green-text)">H₀ 水平零面（向下 12mm）</text>
     <!-- 12mm arrow -->
-    <line x1="-60" y1="-22" x2="-60" y2="36" stroke="#242320" stroke-width="1.2"/>
-    <text x="-54" y="12" font-size="9.5" font-weight="600" fill="#242320">12mm</text>
+    <line x1="-60" y1="-22" x2="-60" y2="36" stroke="var(--text)" stroke-width="1.2"/>
+    <text x="-54" y="12" font-size="9.5" font-weight="600" fill="var(--text)">12mm</text>
     <!-- AP0 vertical plane -->
-    <line x1="14" y1="-50" x2="14" y2="66" stroke="#d93025" stroke-width="1.6" stroke-dasharray="5,3"/>
-    <text x="14" y="76" text-anchor="middle" font-size="9.5" fill="#b3261e">AP₀（前 A₁ · 后 P₁）</text>
+    <line x1="14" y1="-50" x2="14" y2="66" stroke="var(--red)" stroke-width="1.6" stroke-dasharray="5,3"/>
+    <text x="14" y="76" text-anchor="middle" font-size="9.5" fill="var(--red-text)">AP₀（前 A₁ · 后 P₁）</text>
   </g>
   <!-- Right: Rat De Groot -->
   <g transform="translate(508,126)">
-    <rect x="-148" y="-88" width="296" height="176" rx="10" fill="#fcfbf8" stroke="#e4dfd5"/>
-    <text x="0" y="-68" text-anchor="middle" font-size="12" font-weight="600" fill="#137333">大鼠头：De Groot 规定（UIB 高 5mm）</text>
+    <rect x="-148" y="-88" width="296" height="176" rx="10" fill="var(--surface)" stroke="var(--border)"/>
+    <text x="0" y="-68" text-anchor="middle" font-size="12" font-weight="600" fill="var(--green-text)">大鼠头：De Groot 规定（UIB 高 5mm）</text>
     <!-- Schematic rat skull -->
-    <path d="M-118,22 L-48,-18 L48,-24 L106,12 L106,46 L-118,46 Z" fill="#e8f0fe" opacity="0.55" stroke="#5e5a52" stroke-width="1.8"/>
+    <path d="M-118,22 L-48,-18 L48,-24 L106,12 L106,46 L-118,46 Z" fill="var(--blue-soft)" opacity="0.55" stroke="var(--text-muted)" stroke-width="1.8"/>
     <!-- Ear bar center -->
-    <circle cx="58" cy="34" r="4.5" fill="#1a73e8"/>
-    <text x="58" y="54" text-anchor="middle" font-size="9" fill="#1967d2">外耳道耳杆尖</text>
+    <circle cx="58" cy="34" r="4.5" fill="var(--blue)"/>
+    <text x="58" y="54" text-anchor="middle" font-size="9" fill="var(--blue-text)">外耳道耳杆尖</text>
     <!-- UIB incisor bar -->
-    <circle cx="-108" cy="6" r="4.5" fill="#d93025"/>
-    <text x="-96" y="-4" font-size="9" font-weight="600" fill="#b3261e">门齿槽上缘 (UIB)</text>
+    <circle cx="-108" cy="6" r="4.5" fill="var(--red)"/>
+    <text x="-96" y="-4" font-size="9" font-weight="600" fill="var(--red-text)">门齿槽上缘 (UIB)</text>
     <!-- H0 / HZP line through UIB -->
-    <line x1="-128" y1="6" x2="124" y2="6" stroke="#188038" stroke-width="2"/>
-    <text x="-126" y="21" font-size="9" font-weight="600" fill="#137333">H₀ / HZP 零面（过 CA–CP）</text>
+    <line x1="-128" y1="6" x2="124" y2="6" stroke="var(--green)" stroke-width="2"/>
+    <text x="-126" y="21" font-size="9" font-weight="600" fill="var(--green-text)">H₀ / HZP 零面（过 CA–CP）</text>
     <!-- 5mm height diff -->
-    <line x1="88" y1="6" x2="88" y2="34" stroke="#242320" stroke-width="1.2"/>
-    <text x="93" y="24" font-size="9.5" font-weight="600" fill="#242320">5mm</text>
+    <line x1="88" y1="6" x2="88" y2="34" stroke="var(--text)" stroke-width="1.2"/>
+    <text x="93" y="24" font-size="9.5" font-weight="600" fill="var(--text)">5mm</text>
     <!-- VZP / A0 through ear canal -->
-    <line x1="58" y1="-44" x2="58" y2="64" stroke="#d93025" stroke-width="1.6" stroke-dasharray="5,3"/>
-    <text x="58" y="76" text-anchor="middle" font-size="9.5" fill="#b3261e">A₀ / VZP（过外耳道）</text>
+    <line x1="58" y1="-44" x2="58" y2="64" stroke="var(--red)" stroke-width="1.6" stroke-dasharray="5,3"/>
+    <text x="58" y="76" text-anchor="middle" font-size="9.5" fill="var(--red-text)">A₀ / VZP（过外耳道）</text>
     <!-- CA - CP hints -->
-    <circle cx="0" cy="6" r="2.8" fill="#9a4d00"/><circle cx="32" cy="6" r="2.8" fill="#9a4d00"/>
-    <text x="16" y="-4" text-anchor="middle" font-size="8.5" fill="#9a4d00">CA — CP</text>
+    <circle cx="0" cy="6" r="2.8" fill="var(--amber-text)"/><circle cx="32" cy="6" r="2.8" fill="var(--amber-text)"/>
+    <text x="16" y="-4" text-anchor="middle" font-size="8.5" fill="var(--amber-text)">CA — CP</text>
   </g>
 </svg>
+</div>
 <figcaption>教学示意结构图：依据原书图 14-2（P.137）与图 14-4（P.138）重绘，直观对照兔与大鼠两套立体定位零平面几何定义，具体标尺以实测仪器为准。</figcaption>
 </figure>
 

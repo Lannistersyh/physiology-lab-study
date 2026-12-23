@@ -41,56 +41,58 @@ updated: 2026-12-23
 
 **回到标准生理学编码规律**：在适度的生理负荷范围内，随着悬挂砝码质量增加，一方面**每根传入纤维的动作电位频率升高**（频率编码），另一方面**同时被牵拉兴奋的传入纤维数目增多**（群募集编码），最终放电总频率与**负荷对数值（`log W`）**呈显著线性正比关系（符合感受器刺激强度的对数编码规律）。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 225" width="100%" role="img" aria-label="肌梭并联结构与神经屏蔽盒悬垂砝码测定放电频率对数曲线示意">
-  <rect x="0" y="0" width="680" height="225" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">肌梭牵拉实验装置及“放电频率 — 负荷对数值”预期关系示意</text>
+  <rect x="0" y="0" width="680" height="225" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">肌梭牵拉实验装置及“放电频率 — 负荷对数值”预期关系示意</text>
   <!-- Left: shielded box + hanging weight -->
   <g transform="translate(182,126)">
-    <rect x="-148" y="-82" width="296" height="164" rx="10" fill="#fcfbf8" stroke="#5e5a52" stroke-width="1.6"/>
-    <text x="0" y="-62" text-anchor="middle" font-size="11.5" font-weight="600" fill="#242320">双孔神经屏蔽盒（保持任氏液湿润）</text>
+    <rect x="-148" y="-82" width="296" height="164" rx="10" fill="var(--surface)" stroke="var(--text-muted)" stroke-width="1.6"/>
+    <text x="0" y="-62" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">双孔神经屏蔽盒（保持任氏液湿润）</text>
     <!-- Muscle -->
-    <ellipse cx="-24" cy="14" rx="68" ry="20" fill="#fce8e6" stroke="#d93025" stroke-width="1.8"/>
-    <text x="-24" y="18" text-anchor="middle" font-size="10.5" fill="#b3261e" font-weight="600">缝匠肌 / 小块肌腹</text>
+    <ellipse cx="-24" cy="14" rx="68" ry="20" fill="var(--red-soft)" stroke="var(--red)" stroke-width="1.8"/>
+    <text x="-24" y="18" text-anchor="middle" font-size="10.5" fill="var(--red-text)" font-weight="600">缝匠肌 / 小块肌腹</text>
     <!-- Left anchor thread -->
-    <line x1="-130" y1="14" x2="-92" y2="14" stroke="#5e5a52" stroke-width="2"/>
-    <circle cx="-132" cy="14" r="4" fill="#5e5a52"/>
+    <line x1="-130" y1="14" x2="-92" y2="14" stroke="var(--text-muted)" stroke-width="2"/>
+    <circle cx="-132" cy="14" r="4" fill="var(--text-muted)"/>
     <!-- Right thread out of hole to hanging weight -->
-    <path d="M44,14 L148,14 L164,14 L164,46" fill="none" stroke="#5e5a52" stroke-width="2"/>
-    <rect x="150" y="46" width="28" height="28" rx="4" fill="#fef7e0" stroke="#e37400" stroke-width="1.6"/>
-    <text x="164" y="64" text-anchor="middle" font-size="9.5" font-weight="600" fill="#9a4d00">砝码</text>
+    <path d="M44,14 L148,14 L164,14 L164,46" fill="none" stroke="var(--text-muted)" stroke-width="2"/>
+    <rect x="150" y="46" width="28" height="28" rx="4" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.6"/>
+    <text x="164" y="64" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--amber-text)">砝码</text>
     <!-- Nerve trunk upward to bipolar electrodes -->
-    <path d="M-12,-6 C-4,-28 28,-38 66,-34" fill="none" stroke="#1a73e8" stroke-width="2.6"/>
-    <circle cx="38" cy="-34" r="3.5" fill="#188038"/>
-    <circle cx="56" cy="-34" r="3.5" fill="#188038"/>
-    <text x="47" y="-44" text-anchor="middle" font-size="9.5" fill="#137333" font-weight="600">双极记录电极 → 1/2 通道</text>
+    <path d="M-12,-6 C-4,-28 28,-38 66,-34" fill="none" stroke="var(--blue)" stroke-width="2.6"/>
+    <circle cx="38" cy="-34" r="3.5" fill="var(--green)"/>
+    <circle cx="56" cy="-34" r="3.5" fill="var(--green)"/>
+    <text x="47" y="-44" text-anchor="middle" font-size="9.5" fill="var(--green-text)" font-weight="600">双极记录电极 → 1/2 通道</text>
     <!-- Mini spindle zoom hint -->
-    <ellipse cx="-24" cy="-6" rx="18" ry="5" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1"/>
-    <text x="-76" y="-26" font-size="9" fill="#1967d2">Ⅰ/Ⅱ 类传入神经</text>
-    <text x="-24" y="54" text-anchor="middle" font-size="9.5" fill="#5e5a52">单侧屏蔽盒边孔穿线悬砝码</text>
+    <ellipse cx="-24" cy="-6" rx="18" ry="5" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1"/>
+    <text x="-76" y="-26" font-size="9" fill="var(--blue-text)">Ⅰ/Ⅱ 类传入神经</text>
+    <text x="-24" y="54" text-anchor="middle" font-size="9.5" fill="var(--text-muted)">单侧屏蔽盒边孔穿线悬砝码</text>
   </g>
   <!-- Right: log-linear plot -->
   <g transform="translate(495,126)">
-    <rect x="-142" y="-82" width="284" height="164" rx="10" fill="#fcfbf8" stroke="#e4dfd5"/>
-    <text x="0" y="-62" text-anchor="middle" font-size="11.5" font-weight="600" fill="#242320">典型半对数编码曲线</text>
+    <rect x="-142" y="-82" width="284" height="164" rx="10" fill="var(--surface)" stroke="var(--border)"/>
+    <text x="0" y="-62" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">典型半对数编码曲线</text>
     <!-- Axes -->
-    <line x1="-102" y1="48" x2="112" y2="48" stroke="#5e5a52" stroke-width="1.5"/>
-    <line x1="-102" y1="48" x2="-102" y2="-40" stroke="#5e5a52" stroke-width="1.5"/>
-    <text x="114" y="64" text-anchor="end" font-size="9.5" fill="#5e5a52">负荷对数值 log(W)</text>
-    <text x="-96" y="-38" font-size="9.5" fill="#5e5a52">放电频率 (Hz)</text>
+    <line x1="-102" y1="48" x2="112" y2="48" stroke="var(--text-muted)" stroke-width="1.5"/>
+    <line x1="-102" y1="48" x2="-102" y2="-40" stroke="var(--text-muted)" stroke-width="1.5"/>
+    <text x="114" y="64" text-anchor="end" font-size="9.5" fill="var(--text-muted)">负荷对数值 log(W)</text>
+    <text x="-96" y="-38" font-size="9.5" fill="var(--text-muted)">放电频率 (Hz)</text>
     <!-- Linear rising curve -->
-    <path d="M-84,38 L-42,20 L0,0 L42,-16 L84,-26" fill="none" stroke="#1a73e8" stroke-width="2.4"/>
-    <g fill="#d93025">
+    <path d="M-84,38 L-42,20 L0,0 L42,-16 L84,-26" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
+    <g fill="var(--red)">
       <circle cx="-84" cy="38" r="3.5"/>
       <circle cx="-42" cy="20" r="3.5"/>
       <circle cx="0" cy="0" r="3.5"/>
       <circle cx="42" cy="-16" r="3.5"/>
       <circle cx="84" cy="-26" r="3.5"/>
     </g>
-    <text x="-10" y="-28" font-size="9" fill="#1967d2">适宜范围内近似线性正比</text>
-    <text x="72" y="28" text-anchor="end" font-size="8.5" fill="#9a4d00">过载则可能趋平/损伤</text>
+    <text x="-10" y="-28" font-size="9" fill="var(--blue-text)">适宜范围内近似线性正比</text>
+    <text x="72" y="28" text-anchor="end" font-size="8.5" fill="var(--amber-text)">过载则可能趋平/损伤</text>
   </g>
 </svg>
+</div>
 <figcaption>教学示意结构与曲线图：展示双孔神经屏蔽盒牵拉肌梭标本方式及放电频率与负荷对数值的预期半对数关系，具体数值以实测为准。</figcaption>
 </figure>
 

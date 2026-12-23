@@ -38,56 +38,58 @@ updated: 2026-12-23
 - **顺向诱发场电位**（刺激 CA2 区辐射层的==Schaffer 侧支==[^3]并在 CA1 锥体细胞层记录）依次包括三种电位：① **突触前纤维放电（PV，presynaptic volley）**：紧跟==刺激伪迹==[^4]出现的双相或三相小波，反映传入有髓/无髓纤维动作电位沿轴突齐步到达；② **场兴奋性突触后电位（f-EPSP）**：位于刺激伪迹后约 `2ms` 处，原书明确记为“**一个缓慢的正向波**”（因为微电极置于锥体细胞层记录，而兴奋性突触内流汇位于下方的辐射层树突，故胞体层成为被动外流源而记录到正向偏转；若改为在树突辐射层记录则呈经典负向坡！），本质是众多 CA1 锥体细胞树突突触后去极化的电场总和；③ **群体后电位（PS）**（原书中文称“群体后电位 (PS)”，现代神经生理学标准译名为“**群体峰电位 / population spike**”）：重叠在正向 f-EPSP 之上的较尖锐**负波**，代表大量锥体细胞胞体达到阈值后同步产生 `Na⁺` 内流==动作电位==[^8]。
 - **逆向诱发场电位**（刺激室床近下角处激活 CA1 锥体细胞轴突）：绕过了化学突触传递环节，动作电位直接沿轴突逆向传导至胞体，因此记录到一个**极短潜伏期、无 PV 与 f-EPSP 前驱**的锐利群体峰电位（PS）。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 245" width="100%" role="img" aria-label="海马脑片 CA1 记录示意图及顺向与逆向诱发场电位对比">
-  <rect x="0" y="0" width="680" height="245" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">海马脑片浴槽记录回路与顺向 / 逆向诱发场电位特征示意</text>
+  <rect x="0" y="0" width="680" height="245" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">海马脑片浴槽记录回路与顺向 / 逆向诱发场电位特征示意</text>
   <!-- Left: hippocampus schematic -->
   <g transform="translate(175,132)">
-    <rect x="-148" y="-92" width="296" height="184" rx="10" fill="#fcfbf8" stroke="#e4dfd5"/>
-    <text x="0" y="-72" text-anchor="middle" font-size="11.5" font-weight="600" fill="#242320">离体海马脑片层状回路（500μm）</text>
+    <rect x="-148" y="-92" width="296" height="184" rx="10" fill="var(--surface)" stroke="var(--border)"/>
+    <text x="0" y="-72" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">离体海马脑片层状回路（500μm）</text>
     <!-- Arc representing CA3 -> CA2 -> CA1 -->
-    <path d="M-92,38 C-112,-28 -48,-52 38,-40 C86,-34 106,0 92,48" fill="none" stroke="#1a73e8" stroke-width="5" opacity="0.25"/>
-    <path d="M-78,24 C-88,-16 -38,-32 30,-22 C66,-16 80,6 70,38" fill="none" stroke="#1a73e8" stroke-width="2" stroke-dasharray="4,3"/>
-    <text x="-82" y="54" font-size="10.5" fill="#5e5a52">CA3</text>
-    <text x="-18" y="-42" font-size="10.5" fill="#1967d2">Schaffer 侧支（CA2 辐射层）</text>
-    <text x="86" y="-8" font-size="11" font-weight="600" fill="#1967d2">CA1</text>
-    <text x="16" y="42" font-size="10" fill="#5e5a52">齿状回（原书图标 AD）</text>
-    <path d="M-24,48 Q8,18 42,46" fill="none" stroke="#5e5a52" stroke-width="1.6" stroke-dasharray="2,3"/>
+    <path d="M-92,38 C-112,-28 -48,-52 38,-40 C86,-34 106,0 92,48" fill="none" stroke="var(--blue)" stroke-width="5" opacity="0.25"/>
+    <path d="M-78,24 C-88,-16 -38,-32 30,-22 C66,-16 80,6 70,38" fill="none" stroke="var(--blue)" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="-82" y="54" font-size="10.5" fill="var(--text-muted)">CA3</text>
+    <text x="-18" y="-42" font-size="10.5" fill="var(--blue-text)">Schaffer 侧支（CA2 辐射层）</text>
+    <text x="86" y="-8" font-size="11" font-weight="600" fill="var(--blue-text)">CA1</text>
+    <text x="16" y="42" font-size="10" fill="var(--text-muted)">齿状回（原书图标 AD）</text>
+    <path d="M-24,48 Q8,18 42,46" fill="none" stroke="var(--text-muted)" stroke-width="1.6" stroke-dasharray="2,3"/>
     <!-- Stim electrode (orthodromic) -->
-    <line x1="-22" y1="-64" x2="-12" y2="-28" stroke="#e37400" stroke-width="2.2"/>
-    <circle cx="-12" cy="-28" r="3" fill="#e37400"/>
-    <text x="-76" y="-58" font-size="9.5" fill="#9a4d00">顺向刺激 (&lt;50μA)</text>
+    <line x1="-22" y1="-64" x2="-12" y2="-28" stroke="var(--amber)" stroke-width="2.2"/>
+    <circle cx="-12" cy="-28" r="3" fill="var(--amber)"/>
+    <text x="-76" y="-58" font-size="9.5" fill="var(--amber-text)">顺向刺激 (&lt;50μA)</text>
     <!-- Stim electrode (antidromic alveus) -->
-    <line x1="112" y1="-52" x2="86" y2="-22" stroke="#d93025" stroke-width="2.2"/>
-    <circle cx="86" cy="-22" r="3" fill="#d93025"/>
-    <text x="98" y="-56" font-size="9.5" fill="#b3261e">逆向(室床)</text>
+    <line x1="112" y1="-52" x2="86" y2="-22" stroke="var(--red)" stroke-width="2.2"/>
+    <circle cx="86" cy="-22" r="3" fill="var(--red)"/>
+    <text x="98" y="-56" font-size="9.5" fill="var(--red-text)">逆向(室床)</text>
     <!-- Recording electrode in CA1 pyramidal layer -->
-    <line x1="42" y1="78" x2="62" y2="-4" stroke="#188038" stroke-width="2.2"/>
-    <circle cx="62" cy="-4" r="3.5" fill="#188038"/>
-    <text x="0" y="78" text-anchor="middle" font-size="10" font-weight="600" fill="#137333">记录玻璃微电极（CA1 锥体细胞层）</text>
+    <line x1="42" y1="78" x2="62" y2="-4" stroke="var(--green)" stroke-width="2.2"/>
+    <circle cx="62" cy="-4" r="3.5" fill="var(--green)"/>
+    <text x="0" y="78" text-anchor="middle" font-size="10" font-weight="600" fill="var(--green-text)">记录玻璃微电极（CA1 锥体细胞层）</text>
   </g>
   <!-- Right: traces -->
   <g transform="translate(500,132)">
-    <rect x="-152" y="-92" width="304" height="184" rx="10" fill="#fcfbf8" stroke="#e4dfd5"/>
+    <rect x="-152" y="-92" width="304" height="184" rx="10" fill="var(--surface)" stroke="var(--border)"/>
     <!-- Orthodromic -->
-    <text x="-136" y="-68" font-size="11" font-weight="600" fill="#9a4d00">顺向诱发场电位（经突触传递）</text>
-    <path d="M-134,-30 L-108,-30 L-105,-54 L-102,-22 L-98,-30 L-88,-30 L-84,-38 L-80,-22 L-76,-30 L-62,-30 Q-48,-52 -32,-44 L-20,-10 L-8,-45 Q18,-36 52,-30 L132,-30" fill="none" stroke="#1a73e8" stroke-width="1.9"/>
-    <text x="-104" y="-6" font-size="9" text-anchor="middle" fill="#5e5a52">伪迹</text>
-    <text x="-82" y="-12" font-size="9" text-anchor="middle" fill="#5e5a52">PV</text>
-    <text x="-50" y="-54" font-size="9.5" text-anchor="middle" fill="#1967d2">f-EPSP (+)</text>
-    <text x="-20" y="2" font-size="9.5" text-anchor="middle" font-weight="600" fill="#b3261e">PS (-)</text>
-    <text x="64" y="-44" font-size="9" fill="#5e5a52">≈2ms 突触延搁</text>
+    <text x="-136" y="-68" font-size="11" font-weight="600" fill="var(--amber-text)">顺向诱发场电位（经突触传递）</text>
+    <path d="M-134,-30 L-108,-30 L-105,-54 L-102,-22 L-98,-30 L-88,-30 L-84,-38 L-80,-22 L-76,-30 L-62,-30 Q-48,-52 -32,-44 L-20,-10 L-8,-45 Q18,-36 52,-30 L132,-30" fill="none" stroke="var(--blue)" stroke-width="1.9"/>
+    <text x="-104" y="-6" font-size="9" text-anchor="middle" fill="var(--text-muted)">伪迹</text>
+    <text x="-82" y="-12" font-size="9" text-anchor="middle" fill="var(--text-muted)">PV</text>
+    <text x="-50" y="-54" font-size="9.5" text-anchor="middle" fill="var(--blue-text)">f-EPSP (+)</text>
+    <text x="-20" y="2" font-size="9.5" text-anchor="middle" font-weight="600" fill="var(--red-text)">PS (-)</text>
+    <text x="64" y="-44" font-size="9" fill="var(--text-muted)">≈2ms 突触延搁</text>
     <!-- Divider -->
-    <line x1="-136" y1="14" x2="136" y2="14" stroke="#e4dfd5" stroke-dasharray="3,3"/>
+    <line x1="-136" y1="14" x2="136" y2="14" stroke="var(--border)" stroke-dasharray="3,3"/>
     <!-- Antidromic -->
-    <text x="-136" y="34" font-size="11" font-weight="600" fill="#b3261e">逆向诱发场电位（轴突直传，短潜伏期）</text>
-    <path d="M-134,62 L-108,62 L-105,38 L-102,70 L-98,62 L-82,62 L-72,82 L-61,60 L-22,62 L132,62" fill="none" stroke="#d93025" stroke-width="1.9"/>
-    <text x="-104" y="80" font-size="9" text-anchor="middle" fill="#5e5a52">伪迹</text>
-    <text x="-71" y="89" font-size="9.5" text-anchor="middle" font-weight="600" fill="#b3261e">短潜伏期 PS (-)</text>
-    <text x="38" y="54" font-size="9.5" fill="#5e5a52">无 PV / f-EPSP 前驱慢波</text>
+    <text x="-136" y="34" font-size="11" font-weight="600" fill="var(--red-text)">逆向诱发场电位（轴突直传，短潜伏期）</text>
+    <path d="M-134,62 L-108,62 L-105,38 L-102,70 L-98,62 L-82,62 L-72,82 L-61,60 L-22,62 L132,62" fill="none" stroke="var(--red)" stroke-width="1.9"/>
+    <text x="-104" y="80" font-size="9" text-anchor="middle" fill="var(--text-muted)">伪迹</text>
+    <text x="-71" y="89" font-size="9.5" text-anchor="middle" font-weight="600" fill="var(--red-text)">短潜伏期 PS (-)</text>
+    <text x="38" y="54" font-size="9.5" fill="var(--text-muted)">无 PV / f-EPSP 前驱慢波</text>
   </g>
 </svg>
+</div>
 <figcaption>教学示意结构与波形图：依据原书图 12-13（P.125）重绘，示意 CA1 锥体细胞层记录顺向与逆向场电位形态差异；具体幅值与时间轴以原书实测为准。</figcaption>
 </figure>
 

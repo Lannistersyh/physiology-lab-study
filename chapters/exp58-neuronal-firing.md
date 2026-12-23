@@ -42,46 +42,48 @@ updated: 2026-12-23
 
 外周轻触（触毛）、本体感觉（移动关节）与有害刺激（有齿镊夹下肢皮肤或尾部、电刺激坐骨神经）会激活不同核团的神经元群。原书明确给出定量判据：**伤害性刺激引起神经元放电频率变化（兴奋增加或抑制减少）超过 `±20%` 时，可认定为伤害性神经元**。实验结束后，因玻璃微电极极细、拔出后肉眼根本找不到轨迹，必须利用电极内液中的负电荷染料——原书印作 `2% 膀胺天蓝`（标准译名：**磅胺天蓝/滂胺天蓝**，Pontamine Sky Blue，待核对原书）——通过记录电极通**负电流 `20μA`、持续 `20min`**，借电泳斥力将带负电的染料分子“推出”电极尖端，精准沉积在记录点细胞间隙内，随后用 `10% 福尔马林` 固定 5～7 天切片鉴定核团位置。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 220" width="100%" role="img" aria-label="神经元细胞外记录系统框图与自发/伤害性诱发放电示意">
-  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">玻璃微电极信号链与自发放电 / 伤害性刺激诱发反应示意</text>
+  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">玻璃微电极信号链与自发放电 / 伤害性刺激诱发反应示意</text>
   <!-- Signal chain -->
   <g font-size="11" text-anchor="middle">
-    <rect x="24" y="42" width="108" height="38" rx="6" fill="#fcfbf8" stroke="#1a73e8" stroke-width="1.5"/>
-    <text x="78" y="59" fill="#1967d2" font-weight="600">玻璃微电极</text>
-    <text x="78" y="73" font-size="9.5" fill="#5e5a52">1～2μm · 10～20MΩ</text>
-    <path d="M132,61 L156,61" stroke="#5e5a52" stroke-width="1.5"/>
-    <rect x="156" y="42" width="110" height="38" rx="6" fill="#fcfbf8" stroke="#5e5a52" stroke-width="1.4"/>
-    <text x="211" y="59" fill="#242320" font-weight="600">微电极放大器</text>
-    <text x="211" y="73" font-size="9.5" fill="#5e5a52">高阻输入</text>
-    <path d="M266,61 L290,61" stroke="#5e5a52" stroke-width="1.5"/>
-    <rect x="290" y="42" width="102" height="38" rx="6" fill="#fcfbf8" stroke="#5e5a52" stroke-width="1.4"/>
-    <text x="341" y="65" fill="#242320" font-weight="600">前置放大器</text>
-    <path d="M392,61 L416,61" stroke="#5e5a52" stroke-width="1.5"/>
-    <rect x="416" y="42" width="122" height="38" rx="6" fill="#fef7e0" stroke="#e37400" stroke-width="1.4"/>
-    <text x="477" y="59" fill="#9a4d00" font-weight="600">示波器 / 微机系统</text>
-    <text x="477" y="73" font-size="9.5" fill="#9a4d00">0.2～1mV 脉冲</text>
-    <path d="M538,61 L562,61" stroke="#5e5a52" stroke-width="1.5"/>
-    <rect x="562" y="42" width="96" height="38" rx="6" fill="#e6f4ea" stroke="#188038" stroke-width="1.4"/>
-    <text x="610" y="59" fill="#137333" font-weight="600">监听器/记录</text>
-    <text x="610" y="73" font-size="9.5" fill="#137333">“啪啪”声</text>
+    <rect x="24" y="42" width="108" height="38" rx="6" fill="var(--surface)" stroke="var(--blue)" stroke-width="1.5"/>
+    <text x="78" y="59" fill="var(--blue-text)" font-weight="600">玻璃微电极</text>
+    <text x="78" y="73" font-size="9.5" fill="var(--text-muted)">1～2μm · 10～20MΩ</text>
+    <path d="M132,61 L156,61" stroke="var(--text-muted)" stroke-width="1.5"/>
+    <rect x="156" y="42" width="110" height="38" rx="6" fill="var(--surface)" stroke="var(--text-muted)" stroke-width="1.4"/>
+    <text x="211" y="59" fill="var(--text)" font-weight="600">微电极放大器</text>
+    <text x="211" y="73" font-size="9.5" fill="var(--text-muted)">高阻输入</text>
+    <path d="M266,61 L290,61" stroke="var(--text-muted)" stroke-width="1.5"/>
+    <rect x="290" y="42" width="102" height="38" rx="6" fill="var(--surface)" stroke="var(--text-muted)" stroke-width="1.4"/>
+    <text x="341" y="65" fill="var(--text)" font-weight="600">前置放大器</text>
+    <path d="M392,61 L416,61" stroke="var(--text-muted)" stroke-width="1.5"/>
+    <rect x="416" y="42" width="122" height="38" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.4"/>
+    <text x="477" y="59" fill="var(--amber-text)" font-weight="600">示波器 / 微机系统</text>
+    <text x="477" y="73" font-size="9.5" fill="var(--amber-text)">0.2～1mV 脉冲</text>
+    <path d="M538,61 L562,61" stroke="var(--text-muted)" stroke-width="1.5"/>
+    <rect x="562" y="42" width="96" height="38" rx="6" fill="var(--green-soft)" stroke="var(--green)" stroke-width="1.4"/>
+    <text x="610" y="59" fill="var(--green-text)" font-weight="600">监听器/记录</text>
+    <text x="610" y="73" font-size="9.5" fill="var(--green-text)">“啪啪”声</text>
   </g>
   <!-- Firing trace -->
-  <rect x="28" y="96" width="624" height="106" rx="8" fill="#fcfbf8" stroke="#e4dfd5" stroke-width="1.2"/>
+  <rect x="28" y="96" width="624" height="106" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="1.2"/>
   <!-- Baseline & spikes -->
   <path d="M46,154 L70,154 L71,122 L73,172 L75,154 L110,154 L111,124 L113,171 L115,154 L152,154 L153,125 L155,170 L157,154 L196,154 L197,124 L199,172 L201,154 L232,154
            L233,120 L235,174 L237,154 L249,154 L250,118 L252,175 L254,154 L264,154 L265,121 L267,173 L269,154 L280,154 L281,119 L283,174 L285,154 L296,154 L297,120 L299,174 L301,154
            L312,154 L313,118 L315,175 L317,154 L328,154 L329,121 L331,173 L333,154 L344,154 L345,119 L347,174 L349,154 L360,154 L361,120 L363,173 L365,154 L376,154 L377,118 L379,175 L381,154
            L392,154 L393,122 L395,172 L397,154 L416,154 L417,124 L419,171 L421,154 L448,154 L449,125 L451,170 L453,154 L486,154 L487,124 L489,171 L491,154 L530,154 L531,125 L533,170 L535,154 L575,154 L576,126 L578,170 L580,154 L630,154"
-        fill="none" stroke="#1a73e8" stroke-width="1.6"/>
+        fill="none" stroke="var(--blue)" stroke-width="1.6"/>
   <!-- Stimulus bar -->
-  <rect x="228" y="182" width="174" height="10" rx="3" fill="#fce8e6" stroke="#d93025" stroke-width="1"/>
-  <text x="315" y="191" text-anchor="middle" font-size="9" font-weight="600" fill="#b3261e">伤害性刺激（夹肤 / 坐骨神经刺激）</text>
-  <text x="128" y="113" text-anchor="middle" font-size="11" fill="#5e5a52">安静期：基线自发放电</text>
-  <text x="315" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#b3261e">放电频率变化 &gt; ±20%（兴奋型例）</text>
-  <text x="530" y="113" text-anchor="middle" font-size="11" fill="#137333">刺激撤除后逐步恢复基线</text>
+  <rect x="228" y="182" width="174" height="10" rx="3" fill="var(--red-soft)" stroke="var(--red)" stroke-width="1"/>
+  <text x="315" y="191" text-anchor="middle" font-size="9" font-weight="600" fill="var(--red-text)">伤害性刺激（夹肤 / 坐骨神经刺激）</text>
+  <text x="128" y="113" text-anchor="middle" font-size="11" fill="var(--text-muted)">安静期：基线自发放电</text>
+  <text x="315" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="var(--red-text)">放电频率变化 &gt; ±20%（兴奋型例）</text>
+  <text x="530" y="113" text-anchor="middle" font-size="11" fill="var(--green-text)">刺激撤除后逐步恢复基线</text>
 </svg>
+</div>
 <figcaption>教学示意曲线：展示微电极记录链路及伤害性兴奋型神经元放电频率变化示意（实际亦有抑制型神经元频率下降 &gt; 20%），具体幅值与时间轴以原书实测为准。</figcaption>
 </figure>
 

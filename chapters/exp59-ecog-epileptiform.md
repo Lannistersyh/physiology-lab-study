@@ -38,17 +38,18 @@ updated: 2026-12-23
 
 每只大鼠的麻醉深度、体温与个体皮层基线电位都不相同，因此务必在同一骨窗、同一电极位置先录一段正常皮层脑电作为“自身阴性对照”，才能准确分辨致痫后的潜伏期（`2～3min`）、幅值跃升（`0.2～2.0mV`）和波形演变。选用**明胶海绵**吸附青霉素钠盐而非直接大滴倾倒药液，则是为了把高浓度药物精确“锁”在感觉运动皮层表面特定区域，避免液体沿脑沟四处弥漫导致全脑广泛异常或迅速冲入硬膜下间隙引起大出血。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 235" width="100%" role="img" aria-label="正常皮层脑电与青霉素致痫后尖波棘波棘慢波对比示意">
-  <rect x="0" y="0" width="680" height="235" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">正常大鼠皮层脑电 vs 青霉素致痫后典型痫样放电示意</text>
+  <rect x="0" y="0" width="680" height="235" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">正常大鼠皮层脑电 vs 青霉素致痫后典型痫样放电示意</text>
   <!-- Top panel: normal ECoG -->
-  <rect x="30" y="42" width="620" height="62" rx="8" fill="#fcfbf8" stroke="#e4dfd5"/>
-  <text x="46" y="60" font-size="11.5" font-weight="600" fill="#137333">① 对照：正常皮层脑电（低幅、相对无规律异步波动）</text>
-  <path d="M46,82 Q60,74 72,83 T98,80 T124,84 T150,78 T176,85 T202,81 T228,76 T254,84 T280,82 T306,77 T332,83 T358,80 T384,84 T410,78 T436,83 T462,80 T488,82 T514,79 T540,84 T566,81 T592,78 T630,82" fill="none" stroke="#188038" stroke-width="1.6"/>
+  <rect x="30" y="42" width="620" height="62" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+  <text x="46" y="60" font-size="11.5" font-weight="600" fill="var(--green-text)">① 对照：正常皮层脑电（低幅、相对无规律异步波动）</text>
+  <path d="M46,82 Q60,74 72,83 T98,80 T124,84 T150,78 T176,85 T202,81 T228,76 T254,84 T280,82 T306,77 T332,83 T358,80 T384,84 T410,78 T436,83 T462,80 T488,82 T514,79 T540,84 T566,81 T592,78 T630,82" fill="none" stroke="var(--green)" stroke-width="1.6"/>
   <!-- Bottom panel: epileptiform discharges -->
-  <rect x="30" y="118" width="620" height="100" rx="8" fill="#fcfbf8" stroke="#d93025" stroke-width="1.2"/>
-  <text x="46" y="137" font-size="11.5" font-weight="600" fill="#b3261e">② 青霉素明胶海绵后 30min 趋稳（幅度 0.2～2.0mV，可持续 4～5h）</text>
+  <rect x="30" y="118" width="620" height="100" rx="8" fill="var(--surface)" stroke="var(--red)" stroke-width="1.2"/>
+  <text x="46" y="137" font-size="11.5" font-weight="600" fill="var(--red-text)">② 青霉素明胶海绵后 30min 趋稳（幅度 0.2～2.0mV，可持续 4～5h）</text>
   <!-- Trace with spike, sharp wave, spike-and-wave -->
   <path d="M46,184 L76,184 L81,148 L86,192 L92,184 L126,184
            L131,145 L136,194 L142,184 L178,184
@@ -58,15 +59,16 @@ updated: 2026-12-23
            L409,141 L414,193 Q436,156 458,184 L495,184
            L499,143 L504,192 Q524,157 546,184 L580,184
            L584,142 L589,192 Q610,158 632,184"
-        fill="none" stroke="#d93025" stroke-width="1.8"/>
+        fill="none" stroke="var(--red)" stroke-width="1.8"/>
   <!-- Bracket labels -->
-  <text x="110" y="209" text-anchor="middle" font-size="10.5" font-weight="600" fill="#b3261e">棘波（陡峭窄尖）</text>
-  <text x="234" y="209" text-anchor="middle" font-size="10.5" font-weight="600" fill="#9a4d00">尖波（较宽三角峰）</text>
-  <text x="480" y="209" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1967d2">棘慢波复合体（棘波后紧跟圆钝慢波）</text>
+  <text x="110" y="209" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--red-text)">棘波（陡峭窄尖）</text>
+  <text x="234" y="209" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--amber-text)">尖波（较宽三角峰）</text>
+  <text x="480" y="209" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--blue-text)">棘慢波复合体（棘波后紧跟圆钝慢波）</text>
   <!-- Small legend divider -->
-  <line x1="162" y1="145" x2="162" y2="198" stroke="#e4dfd5" stroke-dasharray="3,3"/>
-  <line x1="302" y1="145" x2="302" y2="198" stroke="#e4dfd5" stroke-dasharray="3,3"/>
+  <line x1="162" y1="145" x2="162" y2="198" stroke="var(--border)" stroke-dasharray="3,3"/>
+  <line x1="302" y1="145" x2="302" y2="198" stroke="var(--border)" stroke-dasharray="3,3"/>
 </svg>
+</div>
 <figcaption>教学示意曲线：依据原书图 12-11（P.123）特征重绘，分别标示正常皮层脑电与青霉素致痫后典型棘波、尖波及棘慢波形态，具体幅值与时间轴以原书实测为准。</figcaption>
 </figure>
 

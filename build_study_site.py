@@ -186,7 +186,10 @@ class MdRenderer:
         for idx in range(len(html_tokens) - 1, -1, -1):
             s = s.replace(f"\x00HTML{idx}\x00", html_tokens[idx])
         for idx in range(len(code_tokens) - 1, -1, -1):
-            s = s.replace(f"\x00CODE{idx}\x00", code_tokens[idx])
+            tok = code_tokens[idx]
+            if tok == "<code>待核对原书</code>":
+                tok = '<span class="tbd-badge">待核对原书</span>'
+            s = s.replace(f"\x00CODE{idx}\x00", tok)
         return s
 
     def render_blocks(self, text: str) -> str:
@@ -315,9 +318,11 @@ class MdRenderer:
                     q_lines.append(re.sub(r"^\s*>\s?", "", lines[i]))
                     i += 1
                 first = q_lines[0].strip() if q_lines else ""
-                m_call = re.match(r"^\[!(SAFETY|TIP|INFO|EXPECTED)\]\s*(.*)$", first, re.I)
+                m_call = re.match(r"^\[!(SAFETY|WARNING|CAUTION|TIP|INFO|NOTE|EXPECTED)\]\s*(.*)$", first, re.I)
                 if m_call:
-                    kind = m_call.group(1).lower()
+                    raw_kind = m_call.group(1).lower()
+                    kind_alias = {"warning": "safety", "caution": "safety", "note": "info"}
+                    kind = kind_alias.get(raw_kind, raw_kind)
                     default_titles = {
                         "safety": "⚠ 安全与避坑红线",
                         "tip": "★ 操作秘籍与考点提示",

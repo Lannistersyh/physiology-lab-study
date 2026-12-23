@@ -43,34 +43,36 @@ updated: 2026-12-23
 - **高渗 `50% 葡萄糖` 解救**：绕开所有激素代谢中间步骤，直接入血瞬时提升血浆葡萄糖浓度，迅速经血脑屏障转运入神经元恢复有氧氧化与 ATP 供应，故数分钟内即可让痉挛平息、动物恢复正常站立与警觉。
 - **`0.1% 肾上腺素` 解救**：激动肝细胞膜 β₂/α₁ 受体，激活 cAMP—蛋白激酶 A 级联反应，促进磷酸化酶活化从而加速**肝糖原分解**并促进脂肪分解与糖异生，同时抑制胰岛素进一步分泌并减少外周组织摄糖；但一方面经皮下注射吸收需时间，另一方面 `24h` 禁食已耗竭大部分肝糖原储备，故升糖幅度与解救速度明显受限（通常慢于高渗葡萄糖，有时甚至只能短暂减轻或无法完全终止痉挛！）。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 220" width="100%" role="img" aria-label="胰岛素低血糖痉挛发生机制与葡萄糖/肾上腺素双轨解救对比示意">
-  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">过量胰岛素诱发低血糖痉挛及双轨解救血糖变化趋势示意</text>
+  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">过量胰岛素诱发低血糖痉挛及双轨解救血糖变化趋势示意</text>
   <!-- Axes -->
   <g transform="translate(64,174)">
-    <line x1="0" y1="0" x2="575" y2="0" stroke="#5e5a52" stroke-width="1.6"/>
-    <line x1="0" y1="0" x2="0" y2="-130" stroke="#5e5a52" stroke-width="1.6"/>
-    <text x="-10" y="-122" text-anchor="end" font-size="10.5" fill="#5e5a52">血糖浓度</text>
-    <text x="572" y="18" text-anchor="end" font-size="10.5" fill="#5e5a52">时间（min）</text>
+    <line x1="0" y1="0" x2="575" y2="0" stroke="var(--text-muted)" stroke-width="1.6"/>
+    <line x1="0" y1="0" x2="0" y2="-130" stroke="var(--text-muted)" stroke-width="1.6"/>
+    <text x="-10" y="-122" text-anchor="end" font-size="10.5" fill="var(--text-muted)">血糖浓度</text>
+    <text x="572" y="18" text-anchor="end" font-size="10.5" fill="var(--text-muted)">时间（min）</text>
     <!-- Threshold dashed line -->
-    <line x1="0" y1="-44" x2="560" y2="-44" stroke="#d93025" stroke-width="1.2" stroke-dasharray="5,4"/>
-    <text x="560" y="-49" text-anchor="end" font-size="9.5" fill="#b3261e">痉挛临界低血糖阈值</text>
+    <line x1="0" y1="-44" x2="560" y2="-44" stroke="var(--red)" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <text x="560" y="-49" text-anchor="end" font-size="9.5" fill="var(--red-text)">痉挛临界低血糖阈值</text>
     <!-- Common insulin drop -->
-    <path d="M10,-96 C70,-92 120,-80 175,-50 C205,-34 235,-24 265,-22" fill="none" stroke="#242320" stroke-width="2.4"/>
-    <circle cx="10" cy="-96" r="4" fill="#242320"/>
-    <text x="16" y="-105" font-size="10" font-weight="600" fill="#242320">iv 胰岛素 8U/kg</text>
+    <path d="M10,-96 C70,-92 120,-80 175,-50 C205,-34 235,-24 265,-22" fill="none" stroke="var(--text)" stroke-width="2.4"/>
+    <circle cx="10" cy="-96" r="4" fill="var(--text)"/>
+    <text x="16" y="-105" font-size="10" font-weight="600" fill="var(--text)">iv 胰岛素 8U/kg</text>
     <!-- Convulsion start marker -->
-    <circle cx="265" cy="-22" r="5" fill="#d93025"/>
-    <text x="265" y="16" text-anchor="middle" font-size="10" font-weight="600" fill="#b3261e">痉挛发作（常 30～60min，或拍打诱发）</text>
+    <circle cx="265" cy="-22" r="5" fill="var(--red)"/>
+    <text x="265" y="16" text-anchor="middle" font-size="10" font-weight="600" fill="var(--red-text)">痉挛发作（常 30～60min，或拍打诱发）</text>
     <!-- Rescue A: 50% glucose -->
-    <path d="M265,-22 C290,-30 308,-112 345,-118 C400,-122 465,-106 545,-96" fill="none" stroke="#188038" stroke-width="2.5"/>
-    <text x="382" y="-124" font-size="10.5" font-weight="600" fill="#137333">50% 葡萄糖 20ml（直接补糖 → 迅速彻底缓解）</text>
+    <path d="M265,-22 C290,-30 308,-112 345,-118 C400,-122 465,-106 545,-96" fill="none" stroke="var(--green)" stroke-width="2.5"/>
+    <text x="382" y="-124" font-size="10.5" font-weight="600" fill="var(--green-text)">50% 葡萄糖 20ml（直接补糖 → 迅速彻底缓解）</text>
     <!-- Rescue B: 0.1% adrenaline -->
-    <path d="M265,-22 C315,-22 365,-38 425,-56 C475,-68 515,-68 545,-64" fill="none" stroke="#e37400" stroke-width="2.5" stroke-dasharray="6,3"/>
-    <text x="415" y="-73" font-size="10.5" font-weight="600" fill="#9a4d00">0.1% 肾上腺素 0.5ml 皮下（动员残余肝糖原 → 较慢受限）</text>
+    <path d="M265,-22 C315,-22 365,-38 425,-56 C475,-68 515,-68 545,-64" fill="none" stroke="var(--amber)" stroke-width="2.5" stroke-dasharray="6,3"/>
+    <text x="415" y="-73" font-size="10.5" font-weight="600" fill="var(--amber-text)">0.1% 肾上腺素 0.5ml 皮下（动员残余肝糖原 → 较慢受限）</text>
   </g>
 </svg>
+</div>
 <figcaption>教学示意曲线：定性展示胰岛素诱发低血糖跌破阈值及双轨解救血糖趋势差异，具体数值与发作时间以原书及动物实测为准。</figcaption>
 </figure>
 

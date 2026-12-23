@@ -41,67 +41,68 @@ updated: 2026-12-23
 
 **回到标准免疫学机制**：该实验利用二价/多价抗体与抗原的**特异性结合及交叉凝集反应**，通过“先中和、后指示”的两步法实现可溶性蛋白激素（HCG）的半定量与定性肉眼判读。在黑色底板高对比衬托下，微米级白色聚苯乙烯胶乳颗粒一旦发生交叉凝集，浊度与颗粒感会在 `2min` 内发生肉眼可辨的质变。
 
-<figure class="figure-svg">
+<figure class="svg-figure">
+<div class="svg-stage">
 <svg viewBox="0 0 680 230" width="100%" role="img" aria-label="HCG 胶乳凝集抑制妊娠试验阳性与阴性反应原理对比示意">
-  <rect x="0" y="0" width="680" height="230" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
-  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">胶乳凝集抑制妊娠试验：阳性（不凝集）vs 阴性（凝集）原理示意</text>
+  <rect x="0" y="0" width="680" height="230" rx="12" fill="var(--surface-2)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text)">胶乳凝集抑制妊娠试验：阳性（不凝集）vs 阴性（凝集）原理示意</text>
   <!-- Top row: Positive (Pregnant) -->
   <g transform="translate(28,44)">
-    <rect x="0" y="0" width="624" height="80" rx="10" fill="#fcfbf8" stroke="#188038" stroke-width="1.5"/>
-    <text x="16" y="22" font-size="12" font-weight="600" fill="#137333">① 妊娠尿（阳性 · 5min 后仍不凝集）</text>
+    <rect x="0" y="0" width="624" height="80" rx="10" fill="var(--surface)" stroke="var(--green)" stroke-width="1.5"/>
+    <text x="16" y="22" font-size="12" font-weight="600" fill="var(--green-text)">① 妊娠尿（阳性 · 5min 后仍不凝集）</text>
     <!-- Step 1: Urine HCG + Ab -->
     <g transform="translate(68,50)">
-      <circle cx="-18" cy="-4" r="5" fill="#188038"/>
-      <circle cx="8" cy="-6" r="5" fill="#188038"/>
-      <circle cx="24" cy="8" r="5" fill="#188038"/>
-      <text x="0" y="23" text-anchor="middle" font-size="9" fill="#5e5a52">尿含游离 HCG</text>
+      <circle cx="-18" cy="-4" r="5" fill="var(--green)"/>
+      <circle cx="8" cy="-6" r="5" fill="var(--green)"/>
+      <circle cx="24" cy="8" r="5" fill="var(--green)"/>
+      <text x="0" y="23" text-anchor="middle" font-size="9" fill="var(--text-muted)">尿含游离 HCG</text>
     </g>
-    <text x="132" y="54" font-size="14" fill="#5e5a52">+</text>
+    <text x="132" y="54" font-size="14" fill="var(--text-muted)">+</text>
     <g transform="translate(184,50)">
-      <path d="M-8,-10 L0,0 L8,-10 M0,0 L0,10" stroke="#1a73e8" stroke-width="2.2" fill="none"/>
-      <text x="0" y="23" text-anchor="middle" font-size="9" fill="#5e5a52">抗 HCG 血清</text>
+      <path d="M-8,-10 L0,0 L8,-10 M0,0 L0,10" stroke="var(--blue)" stroke-width="2.2" fill="none"/>
+      <text x="0" y="23" text-anchor="middle" font-size="9" fill="var(--text-muted)">抗 HCG 血清</text>
     </g>
-    <path d="M228,48 L260,48" stroke="#5e5a52" stroke-width="1.5"/>
-    <text x="244" y="42" text-anchor="middle" font-size="8.5" fill="#5e5a52">30s～1min</text>
+    <path d="M228,48 L260,48" stroke="var(--text-muted)" stroke-width="1.5"/>
+    <text x="244" y="42" text-anchor="middle" font-size="8.5" fill="var(--text-muted)">30s～1min</text>
     <!-- Neutralized -->
     <g transform="translate(308,48)">
-      <path d="M-8,-8 L0,2 L8,-8 M0,2 L0,11" stroke="#1a73e8" stroke-width="2" fill="none"/>
-      <circle cx="-9" cy="-10" r="4.5" fill="#188038"/>
-      <circle cx="9" cy="-10" r="4.5" fill="#188038"/>
-      <text x="0" y="25" text-anchor="middle" font-size="9" fill="#137333">抗体位点被耗尽</text>
+      <path d="M-8,-8 L0,2 L8,-8 M0,2 L0,11" stroke="var(--blue)" stroke-width="2" fill="none"/>
+      <circle cx="-9" cy="-10" r="4.5" fill="var(--green)"/>
+      <circle cx="9" cy="-10" r="4.5" fill="var(--green)"/>
+      <text x="0" y="25" text-anchor="middle" font-size="9" fill="var(--green-text)">抗体位点被耗尽</text>
     </g>
-    <text x="364" y="54" font-size="14" fill="#5e5a52">+</text>
-    <text x="412" y="52" text-anchor="middle" font-size="9.5" fill="#9a4d00">HCG 胶乳</text>
-    <path d="M446,48 L478,48" stroke="#5e5a52" stroke-width="1.5"/>
+    <text x="364" y="54" font-size="14" fill="var(--text-muted)">+</text>
+    <text x="412" y="52" text-anchor="middle" font-size="9.5" fill="var(--amber-text)">HCG 胶乳</text>
+    <path d="M446,48 L478,48" stroke="var(--text-muted)" stroke-width="1.5"/>
     <!-- Black slide: smooth milky -->
-    <rect x="490" y="16" width="118" height="50" rx="8" fill="#242320"/>
+    <rect x="490" y="16" width="118" height="50" rx="8" fill="#1c1f24" stroke="var(--border-strong)" stroke-width="1"/>
     <ellipse cx="549" cy="41" rx="40" ry="17" fill="#e8eaed" opacity="0.88"/>
-    <text x="549" y="45" text-anchor="middle" font-size="10" font-weight="600" fill="#242320">均匀胶液 · 阳性</text>
+    <text x="549" y="45" text-anchor="middle" font-size="10" font-weight="600" fill="#1c1f24">均匀胶液 · 阳性</text>
   </g>
   <!-- Bottom row: Negative (Non-pregnant) -->
   <g transform="translate(28,136)">
-    <rect x="0" y="0" width="624" height="80" rx="10" fill="#fcfbf8" stroke="#d93025" stroke-width="1.5"/>
-    <text x="16" y="22" font-size="12" font-weight="600" fill="#b3261e">② 非妊娠对照尿（阴性 · 2min 内明显凝集）</text>
+    <rect x="0" y="0" width="624" height="80" rx="10" fill="var(--surface)" stroke="var(--red)" stroke-width="1.5"/>
+    <text x="16" y="22" font-size="12" font-weight="600" fill="var(--red-text)">② 非妊娠对照尿（阴性 · 2min 内明显凝集）</text>
     <g transform="translate(68,50)">
-      <text x="0" y="3" text-anchor="middle" font-size="10" fill="#5e5a52">几乎无 HCG</text>
-      <text x="0" y="23" text-anchor="middle" font-size="9" fill="#5e5a52">对照尿</text>
+      <text x="0" y="3" text-anchor="middle" font-size="10" fill="var(--text-muted)">几乎无 HCG</text>
+      <text x="0" y="23" text-anchor="middle" font-size="9" fill="var(--text-muted)">对照尿</text>
     </g>
-    <text x="132" y="54" font-size="14" fill="#5e5a52">+</text>
+    <text x="132" y="54" font-size="14" fill="var(--text-muted)">+</text>
     <g transform="translate(184,50)">
-      <path d="M-8,-10 L0,0 L8,-10 M0,0 L0,10" stroke="#1a73e8" stroke-width="2.2" fill="none"/>
-      <text x="0" y="23" text-anchor="middle" font-size="9" fill="#5e5a52">抗 HCG 血清</text>
+      <path d="M-8,-10 L0,0 L8,-10 M0,0 L0,10" stroke="var(--blue)" stroke-width="2.2" fill="none"/>
+      <text x="0" y="23" text-anchor="middle" font-size="9" fill="var(--text-muted)">抗 HCG 血清</text>
     </g>
-    <path d="M228,48 L260,48" stroke="#5e5a52" stroke-width="1.5"/>
-    <text x="244" y="42" text-anchor="middle" font-size="8.5" fill="#5e5a52">30s～1min</text>
+    <path d="M228,48 L260,48" stroke="var(--text-muted)" stroke-width="1.5"/>
+    <text x="244" y="42" text-anchor="middle" font-size="8.5" fill="var(--text-muted)">30s～1min</text>
     <g transform="translate(308,48)">
-      <path d="M-8,-8 L0,2 L8,-8 M0,2 L0,11" stroke="#1a73e8" stroke-width="2" fill="none"/>
-      <text x="0" y="25" text-anchor="middle" font-size="9" fill="#b3261e">游离抗体保留活性</text>
+      <path d="M-8,-8 L0,2 L8,-8 M0,2 L0,11" stroke="var(--blue)" stroke-width="2" fill="none"/>
+      <text x="0" y="25" text-anchor="middle" font-size="9" fill="var(--red-text)">游离抗体保留活性</text>
     </g>
-    <text x="364" y="54" font-size="14" fill="#5e5a52">+</text>
-    <text x="412" y="52" text-anchor="middle" font-size="9.5" fill="#9a4d00">HCG 胶乳</text>
-    <path d="M446,48 L478,48" stroke="#5e5a52" stroke-width="1.5"/>
+    <text x="364" y="54" font-size="14" fill="var(--text-muted)">+</text>
+    <text x="412" y="52" text-anchor="middle" font-size="9.5" fill="var(--amber-text)">HCG 胶乳</text>
+    <path d="M446,48 L478,48" stroke="var(--text-muted)" stroke-width="1.5"/>
     <!-- Black slide: visible agglutinated granules -->
-    <rect x="490" y="16" width="118" height="50" rx="8" fill="#242320"/>
+    <rect x="490" y="16" width="118" height="50" rx="8" fill="#1c1f24" stroke="var(--border-strong)" stroke-width="1"/>
     <ellipse cx="549" cy="41" rx="40" ry="17" fill="#323741"/>
     <g fill="#f7f5f0">
       <circle cx="526" cy="36" r="3.4"/><circle cx="536" cy="46" r="3.8"/><circle cx="548" cy="34" r="3.2"/>
@@ -111,6 +112,7 @@ updated: 2026-12-23
     <text x="549" y="62" text-anchor="middle" font-size="8.5" fill="#f7f5f0">明显凝集颗粒 · 阴性</text>
   </g>
 </svg>
+</div>
 <figcaption>教学示意结构图：展示胶乳凝集抑制两步竞争原理与黑色背景玻片肉眼判读标准（非真实临床报告结果）。</figcaption>
 </figure>
 
