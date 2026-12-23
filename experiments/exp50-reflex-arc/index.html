@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-font="16">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>实验五十 反射弧的分析 · 《生理学实验指导》精读</title>
+  <meta name="description" content="原书第十二章 · 实验五十 · P.111 · 反射弧的分析 深度精读讲义，含核心原理、交互式操作清单、预期曲线与主动回忆思考题。">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../subsite.css">
+</head>
+<body>
+  <div class="read-progress-track" aria-hidden="true"><div id="read-progress-fill" class="read-progress-fill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#exp-50">
+        <span class="brand-mark">生</span>
+        <span>
+          实验五十 · 精读页
+          <span class="brand-sub">原书第十二章 · 实验五十 · P.111</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="子站导航">
+        <a href="../../index.html#exp-50">← 返回主站原位置</a>
+        <a href="../../index.html#quick-ref-section">配方速查</a>
+        <a href="../../index.html#glossary-section">术语词典</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="seg-btn" data-focus-toggle style="border:1px solid var(--border);background:var(--surface-2);">专注模式</button>
+        <div class="seg-group" role="group" aria-label="护眼主题切换">
+          <button type="button" class="seg-btn active" data-theme-btn="paper">纸感</button>
+          <button type="button" class="seg-btn" data-theme-btn="light">纯白</button>
+          <button type="button" class="seg-btn" data-theme-btn="dark">暗色</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="字号切换">
+          <button type="button" class="seg-btn active" data-font-btn="16">16</button>
+          <button type="button" class="seg-btn" data-font-btn="18">18</button>
+          <button type="button" class="seg-btn" data-font-btn="20">20</button>
+        </div>
+        <div class="progress-pill">
+          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="subsite-shell">
+    <aside class="subsite-toc" aria-label="本页目录">
+      <div class="toc-title"><span>本页目录</span></div>
+      <ul class="toc-list">
+        <li><a class="toc-h2" href="#sec-1-实验核心导读">实验核心导读</a></li>
+<li><a class="toc-h2" href="#sec-2-引言-把临床-神经内科定位诊断-微缩在一只脊蛙腿上">引言：把临床“神经内科定位诊断”微缩在一只脊蛙腿上</a></li>
+<li><a class="toc-h2" href="#sec-3-一-核心生理学原理">一、核心生理学原理</a></li>
+<li><a class="toc-h2" href="#sec-4-二-实验前准备-脊蛙制备-硫酸刺激与电刺激参数">二、实验前准备：脊蛙制备、硫酸刺激与电刺激参数</a></li>
+<li><a class="toc-h2" href="#sec-5-三-十步验证全流程拆解-交互式预习清单">三、十步验证全流程拆解（交互式预习清单）</a></li>
+<li><a class="toc-h2" href="#sec-6-四-十步预期结果汇总矩阵">四、十步预期结果汇总矩阵</a></li>
+<li><a class="toc-h2" href="#sec-7-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</a></li>
+<li><a class="toc-h2" href="#sec-8-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</a></li>
+<li><a class="toc-h2" href="#sec-9-延伸精读-经典-缺一不可-对照思想与中枢-外周端刺激鉴别">延伸精读：经典“缺一不可”对照思想与中枢/外周端刺激鉴别</a></li>
+<li><a class="toc-h2" href="#sec-10-参考来源">参考来源</a></li>
+<li><a class="toc-h2" href="#sec-footnotes">注释</a></li>
+      </ul>
+      <div class="toc-footer-actions">
+        <button type="button" class="toc-action-btn" data-focus-toggle>切换专注模式</button>
+        <button type="button" class="toc-action-btn" onclick="window.print()">打印实验预习单</button>
+        <a class="toc-action-btn" href="../../index.html#exp-50">← 返回主站目录</a>
+      </div>
+    </aside>
+
+    <main class="reader-card">
+      <div class="reader-inner">
+        <button type="button" id="mobile-toc-btn" class="toc-action-btn mobile-toc-toggle">☰ 展开本页目录</button>
+        <div id="mobile-toc-panel" class="mobile-toc-panel">
+          <ul class="toc-list"><li><a class="toc-h2" href="#sec-1-实验核心导读">实验核心导读</a></li>
+<li><a class="toc-h2" href="#sec-2-引言-把临床-神经内科定位诊断-微缩在一只脊蛙腿上">引言：把临床“神经内科定位诊断”微缩在一只脊蛙腿上</a></li>
+<li><a class="toc-h2" href="#sec-3-一-核心生理学原理">一、核心生理学原理</a></li>
+<li><a class="toc-h2" href="#sec-4-二-实验前准备-脊蛙制备-硫酸刺激与电刺激参数">二、实验前准备：脊蛙制备、硫酸刺激与电刺激参数</a></li>
+<li><a class="toc-h2" href="#sec-5-三-十步验证全流程拆解-交互式预习清单">三、十步验证全流程拆解（交互式预习清单）</a></li>
+<li><a class="toc-h2" href="#sec-6-四-十步预期结果汇总矩阵">四、十步预期结果汇总矩阵</a></li>
+<li><a class="toc-h2" href="#sec-7-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</a></li>
+<li><a class="toc-h2" href="#sec-8-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</a></li>
+<li><a class="toc-h2" href="#sec-9-延伸精读-经典-缺一不可-对照思想与中枢-外周端刺激鉴别">延伸精读：经典“缺一不可”对照思想与中枢/外周端刺激鉴别</a></li>
+<li><a class="toc-h2" href="#sec-10-参考来源">参考来源</a></li>
+<li><a class="toc-h2" href="#sec-footnotes">注释</a></li></ul>
+        </div>
+
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../../index.html">主站总览</a>
+          <span class="crumb-sep">/</span>
+          <a href="../../index.html#exp-50">神经系统与综合实验</a>
+          <span class="crumb-sep">/</span>
+          <span>实验五十</span>
+        </nav>
+
+        <div class="article-eyebrow">
+          <span class="eyebrow-chip" style="color:#3d5a99;background:color-mix(in srgb, #3d5a99 12%, transparent);">实验五十 · 神经系统与综合</span>
+          <span class="eyebrow-ref">原书第十二章 · 实验五十 · P.111</span>
+          <span class="meta-tag stars" title="难度 2/5">★★☆☆☆</span>
+        </div>
+
+        <h1 class="article-title">反射弧的分析</h1>
+
+        <dl class="meta-card">
+          <div class="meta-item"><dt>原书溯源</dt><dd>原书第十二章 · 实验五十 · P.111</dd></div>
+          <div class="meta-item"><dt>实验对象 / 标本</dt><dd>蟾蜍或蛙（毁脑留脊髓的“脊蛙”）</dd></div>
+          <div class="meta-item"><dt>麻醉与固定要点</dt><dd>经枕骨大孔仅破坏大脑、保留完整脊髓（消除脑控意识痛觉）</dd></div>
+          <div class="meta-item"><dt>核心仪器</dt><dd>蛙类手术器械一套、铁支架、双凹夹、试管夹、大头针弯钩、D-951 微机化实验教学系统、刺激电极、培养皿、烧杯、棉球、纱布、滤纸</dd></div>
+          <div class="meta-item"><dt>关键试剂与生理溶液</dt><dd>0.5% 硫酸溶液、清水</dd></div>
+          <div class="meta-item"><dt>建议预习与实验耗时</dt><dd>约 1.5 学时</dd></div>
+        </dl>
+
+        <div class="reader-status-row">
+          <span><strong>学习状态追踪</strong>（自动同步至主站进度条）：</span>
+          <div class="status-toggle" role="group" aria-label="切换本实验学习状态">
+            <button type="button" class="st-btn" data-st="todo">未学</button>
+            <button type="button" class="st-btn" data-st="reading">精读中</button>
+            <button type="button" class="st-btn" data-st="mastered">已掌握</button>
+          </div>
+        </div>
+
+        <article class="prose">
+          <h2 id="sec-1-实验核心导读">实验核心导读</h2>
+<p>“感受器 → 传入神经 → 神经中枢 → 传出神经 → 效应器”——这五个环节构成的<button type="button" class="term-chip" data-term="reflex-arc" data-def="反射弧：完成反射活动的五环节结构基础（感受器→传入→中枢→传出→效应器），缺一不可。参见主站 反射弧词卡 · 原书 P.111。">反射弧</button><sup class="fnref" id="fnref-1"><a href="#fn-1">[1]</a></sup>是医学生背得最滚瓜烂熟的生理概念之一，而本实验（原书 P.111）正是用十步干脆利落的“逐段断线排查法”在脊蛙身上逐一拆解证明！每一次剥去趾皮、剪断坐骨神经、刺激中枢端/外周端乃至捣毁脊髓，都像电路排障仪一样精确回答：“<strong>少了哪一环，反射会立刻归零？为什么直接电刺激肌肉它依然会收缩？</strong>”</p>
+<figure class="hero-figure"><img src="assets/hero.jpg" alt="实验五十 · 悬挂黄铜支架与柔和琥珀滤纸悬滴装置（教学氛围插画）" loading="lazy"><figcaption>实验五十 · 悬挂黄铜支架与柔和琥珀滤纸悬滴装置（教学氛围插画，非写实解剖图）</figcaption></figure>
+<h2 id="sec-2-引言-把临床-神经内科定位诊断-微缩在一只脊蛙腿上">引言：把临床“神经内科定位诊断”微缩在一只脊蛙腿上</h2>
+<p>临床医生面对一个“脚踩钉子却不会缩腿”的病人，必须迅速分辨病因究竟出在周围神经炎（传入/传出纤维中断）、脊髓休克或横断（神经中枢破坏）、皮肤感觉缺失（感受器受损）还是重症肌无力/肌病（效应器故障）！本实验的“剥皮、断神经、毁脊髓、直刺肌肉”十步排查法，就是人类神经学定位诊断最纯粹的逻辑雏形——每破坏一处环节就做一次阳性/阴性对照，链条闭环无懈可击。</p>
+<h2 id="sec-3-一-核心生理学原理">一、核心生理学原理</h2>
+<blockquote><p><strong>生活类比</strong>：把反射弧想象成一条五节串联的防盗警报灯线：<strong>门窗磁铁（感受器）→ 信号电线（传入神经）→ 客厅控制盒（神经中枢/脊髓）→ 电源线（传出神经）→ 警铃喇叭（效应器/腓肠肌）</strong>。只要剪断中间任意一节（哪怕只是剥掉一点皮上的磁铁传感器），门开再大警铃也不会响；但如果你直接拿电池怼在喇叭接线柱上（直刺腓肠肌或坐骨神经外周端），喇叭依然会咣当响起——这证明喇叭没坏，坏的是上游控制链！</p></blockquote>
+<p><strong>回到标准生理学表述</strong>（原书 P.111）：在中枢神经系统参与下，机体对内外环境刺激产生的规律性应答称为<strong>反射</strong>，其结构基础为完整<button type="button" class="term-chip" data-term="reflex-arc" data-def="反射弧：完成反射活动的五环节结构基础（感受器→传入→中枢→传出→效应器），缺一不可。参见主站 反射弧词卡 · 原书 P.111。">反射弧</button><sup class="fnref" id="fnref-1"><a href="#fn-1">[1]</a></sup>。</p>
+<ol><li><strong>为何先“毁脑留脊髓”</strong>：制备<strong><button type="button" class="term-chip" data-term="book-001f4f" data-def="脊蛙：经枕骨大孔仅破坏大脑、完整保留脊髓的两栖类反射实验标本。原书 P.111。">脊蛙</button><sup class="fnref" id="fnref-2"><a href="#fn-2">[2]</a></sup></strong>（破坏大脑保留完整脊髓）既消除了高位脑中枢的意识控制、随机自主运动及痛觉，又保留了完成<button type="button" class="term-chip" data-term="book-c515c8" data-def="屈腿反射：有害酸液刺激足趾诱发的脊髓单/多突触避害缩腿反射。原书 P.111。">屈腿反射</button><sup class="fnref" id="fnref-8"><a href="#fn-8">[8]</a></sup>与<button type="button" class="term-chip" data-term="book-7a9ed6" data-def="搔爬反射：以 0.5% 硫酸滤纸贴脊蛙腹部诱发的协调性后肢抓擦防御反射。原书 P.111。">搔爬反射</button><sup class="fnref" id="fnref-7"><a href="#fn-7">[7]</a></sup>所需的<strong>脊髓低级反射中枢</strong>（简单防御反射无需大脑即可完成）。</li><li><strong>十步逐环验证逻辑</strong>：</li></ol>
+<ul><li>贴 <code>0.5%</code> 硫酸滤纸于腹部 → <strong>搔爬反射</strong>（证明脊髓低级中枢协调完好）。</li><li>左趾浸 <code>0.5%</code> 硫酸 → 屈腿反射（阳性基线）；<strong>环切剥除左足趾皮肤</strong> → 缺失<button type="button" class="term-chip" data-term="book-fb6e71" data-def="感受器：此处为蛙足趾皮肤内的化学/痛觉感受末梢，剥除足趾皮肤即丧失感受环节。原书 P.111。">感受器</button><sup class="fnref" id="fnref-3"><a href="#fn-3">[3]</a></sup> → 反射消失。</li><li><strong>剪断右侧坐骨神经</strong> → 酸浸右趾（反射消失，因传入/传出均断）；电刺激右坐骨神经<strong>中枢端</strong> → 因中枢及左侧完好，<strong>对侧（左后肢）仍可出现屈腿反应</strong>，而同侧（右后肢）无反应；随后<strong>捣毁脊髓</strong> → 复刺中枢端，<strong>双侧反应全部消失</strong>！</li><li>最后电刺激右坐骨神经<strong>外周端</strong> → 仍引发右后肢收缩（证明<button type="button" class="term-chip" data-term="book-dcdd04" data-def="传出纤维：坐骨神经内将脊髓指令传向腓肠肌的运动神经纤维。原书 P.111。">传出神经</button><sup class="fnref" id="fnref-4"><a href="#fn-4">[4]</a></sup>与效应器完好）；直接电刺激右腓肠肌 → 收缩（证明<button type="button" class="term-chip" data-term="book-511965" data-def="效应器：此处指接受神经支配并收缩做功的腓肠肌。原书 P.111。">效应器</button><sup class="fnref" id="fnref-5"><a href="#fn-5">[5]</a></sup>自身完好）。</li></ul>
+<figure class="svg-figure">
+  <div class="svg-stage">
+    <svg viewBox="0 0 680 220" width="680" height="220" role="img" aria-label="反射弧五个串联环节及实验五十逐段破坏阻断位置示意">
+      <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--surface-2)"/>
+      <!-- 5 nodes -->
+      <rect x="26" y="72" width="104" height="54" rx="10" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2"/>
+      <text x="48" y="96" font-size="12.5" fill="var(--blue-text)" font-weight="700">1. 感受器</text>
+      <text x="44" y="114" font-size="10.5" fill="var(--text-muted)">足趾皮肤</text>
+
+      <path d="M 130 99 L 158 99" stroke="var(--text)" stroke-width="2.2" marker-end="url(#a50)"/>
+      <rect x="160" y="72" width="104" height="54" rx="10" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2"/>
+      <text x="176" y="96" font-size="12.5" fill="var(--amber-text)" font-weight="700">2. 传入纤维</text>
+      <text x="176" y="114" font-size="10.5" fill="var(--text-muted)">坐骨神经感觉</text>
+
+      <path d="M 264 99 L 292 99" stroke="var(--text)" stroke-width="2.2" marker-end="url(#a50)"/>
+      <rect x="294" y="64" width="104" height="70" rx="10" fill="var(--red-soft)" stroke="var(--red)" stroke-width="2.2"/>
+      <text x="310" y="94" font-size="12.5" fill="var(--red-text)" font-weight="700">3. 神经中枢</text>
+      <text x="318" y="112" font-size="11" fill="var(--text-muted)">脊髓(保留)</text>
+      <text x="312" y="128" font-size="9.5" fill="var(--red-text)">↑亦可传至对侧</text>
+
+      <path d="M 398 99 L 426 99" stroke="var(--text)" stroke-width="2.2" marker-end="url(#a50)"/>
+      <rect x="428" y="72" width="104" height="54" rx="10" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2"/>
+      <text x="444" y="96" font-size="12.5" fill="var(--amber-text)" font-weight="700">4. 传出纤维</text>
+      <text x="444" y="114" font-size="10.5" fill="var(--text-muted)">坐骨神经运动</text>
+
+      <path d="M 532 99 L 560 99" stroke="var(--text)" stroke-width="2.2" marker-end="url(#a50)"/>
+      <rect x="562" y="72" width="96" height="54" rx="10" fill="var(--green-soft)" stroke="var(--green)" stroke-width="2"/>
+      <text x="580" y="96" font-size="12.5" fill="var(--green-text)" font-weight="700">5. 效应器</text>
+      <text x="588" y="114" font-size="10.5" fill="var(--text-muted)">腓肠肌</text>
+
+      <!-- Break markers -->
+      <text x="42" y="54" font-size="10.5" fill="var(--red-text)" font-weight="700">步骤④ 剥皮× </text>
+      <text x="166" y="54" font-size="10.5" fill="var(--red-text)" font-weight="700">步骤⑥ 剪右神经×</text>
+      <text x="304" y="48" font-size="10.5" fill="var(--red-text)" font-weight="700">步骤⑧ 毁脊髓×</text>
+      <text x="426" y="152" font-size="10.5" fill="var(--green-text)" font-weight="700">步骤⑨ 刺外周端 → 仍缩</text>
+      <text x="556" y="170" font-size="10.5" fill="var(--green-text)" font-weight="700">步骤⑩ 直刺肌肉 → 仍缩</text>
+      <text x="148" y="198" font-size="11" fill="var(--text-muted)">步骤⑦ 电刺激右神经中枢端 (2V, 0.2ms, 20Hz) → 对侧左后肢屈曲（同侧断故不动）</text>
+      <defs><marker id="a50" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="var(--text)"/></marker></defs>
+    </svg>
+  </div>
+  <figcaption>图 50-1：脊蛙反射弧五环节及原书十步逐段阻断验证实验逻辑图（教学示意曲线/结构图，依据原书 P.111 流程整理）。</figcaption>
+</figure>
+<h2 id="sec-4-二-实验前准备-脊蛙制备-硫酸刺激与电刺激参数">二、实验前准备：脊蛙制备、硫酸刺激与电刺激参数</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>项目</th><th>原书规定与参数（P.111）</th><th>准备核对</th></tr></thead><tbody><tr><td>实验对象</td><td>蟾蜍或蛙 1 只（制备<strong>仅毁脑、保留脊髓</strong>的脊蛙）</td><td>避开耳后腺防毒液入眼；切忌误刺入椎管毁掉脊髓！</td></tr><tr><td>化学刺激</td><td><strong><code>0.5%</code> 硫酸溶液</strong>（浸滤纸小片贴腹部 / 盛培养皿浸趾尖）</td><td>另备大烧杯<strong>清水</strong>与干纱布，<strong>每次反应后立刻彻底洗净擦干！</strong></td></tr><tr><td>电刺激参数</td><td>D-951 <strong>第 5 通道</strong>输出：<strong><code>2V</code>、<code>0.2ms</code>、<code>20Hz</code></strong></td><td>刺激坐骨神经中枢端、外周端与直接刺激腓肠肌</td></tr><tr><td>悬挂固定</td><td>大头针弯成的小钩钩穿下颌/上颌悬挂在铁支架上</td><td>保持双后肢自然下垂松弛</td></tr></tbody></table></div>
+<div class="callout callout-safety"><div class="callout-title">酸腐蚀与防脊髓误伤红线（原书 P.111）</div><p>① <strong><code>0.5%</code> 硫酸具刺激与腐蚀性</strong>，每次产生反射后<strong>必须立即用大量清水洗净皮肤残留酸液并擦干</strong>，否则持续灼伤皮肤既破坏感受器又引发异常疼痛反射误差；② 制作脊蛙时刺蛙针从枕骨大孔仅<strong>向前斜刺入颅腔毁脑</strong>，<strong>切勿向后刺入椎管</strong>（否则提前毁掉脊髓无法做前半实验！）；③ 抓取蟾蜍防耳后腺毒液溅眼。</p></div>
+<h2 id="sec-5-三-十步验证全流程拆解-交互式预习清单">三、十步验证全流程拆解（交互式预习清单）</h2>
+<div class="checklist-box"><div class="checklist-meta"><span class="chk-count">已完成 0 / 9 步</span><button type="button" class="checklist-reset">清空勾选</button></div><ul class="chk-list"><li><label class="chk-item"><input type="checkbox" data-chk="step-1"><span class="chk-text"><strong>① 制备脊蛙并悬挂</strong>：用<button type="button" class="term-chip" data-term="book-38a2a2" data-def="刺蛙针：经枕骨大孔仅向前斜刺破坏颅腔脑组织的金属探针（步骤⑧才向后毁脊髓）。原书 P.20、P.111。">刺蛙针</button><sup class="fnref" id="fnref-6"><a href="#fn-6">[6]</a></sup>经枕骨大孔向前斜刺颅腔彻底破坏大脑（<strong>保留完整脊髓！</strong>）；用弯大头针小钩将脊蛙悬挂在铁支架上，等待数分钟若遇轻微“脊休克”待其肌紧张恢复。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-2"><span class="chk-text"><strong>② 腹部搔爬反射验证</strong>：取 <strong><code>0.5%</code> 硫酸</strong>浸湿的小片滤纸轻贴腹部皮肤，观察对侧/同侧后肢搔爬动作，<strong>出现反应立刻清水洗净擦干</strong>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-3"><span class="chk-text"><strong>③ 左后肢屈腿反射阳性基线</strong>：培养皿盛 <code>0.5%</code> 硫酸，将左后肢<strong>趾尖</strong>浸入（记住深度/范围！），记录屈腿反射，立刻洗净擦干。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-4"><span class="chk-text"><strong>④ 剥除左足趾皮肤验证感受器</strong>：在左后肢踝关节上方环切皮肤并完整剥去足部及趾尖皮肤，<strong>重复浸酸</strong>，观察屈腿反射是否彻底消失。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-5"><span class="chk-text"><strong>⑤ 右后肢屈腿反射阳性基线</strong>：用同样深度范围将<strong>右后肢趾尖</strong>浸入 <code>0.5%</code> 硫酸，观察正常屈腿反射后洗净擦干。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-6"><span class="chk-text"><strong>⑥ 剪断右侧坐骨神经验证传导路</strong>：在右大腿后侧游离并剪断<strong>右侧坐骨神经</strong>，再以 <code>0.5%</code> 硫酸浸右后肢趾尖，确认屈腿反射消失。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-7"><span class="chk-text"><strong>⑦ 电刺激右侧坐骨神经中枢端</strong>：用 D-951 第 5 通道（<strong><code>2V、0.2ms、20Hz</code></strong>）刺激右侧坐骨神经中枢端，同步观察<strong>同侧（右）和对侧（左）后肢反应</strong>（预期右不动、左屈曲！）。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-8"><span class="chk-text"><strong>⑧ 破坏脊髓后复刺中枢端</strong>：用刺蛙针向后斜刺椎管<strong>捣毁全部脊髓</strong>，再用同参数电刺激右坐骨神经中枢端，确认<strong>双侧后肢反应均消失</strong>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-9"><span class="chk-text"><strong>⑨～⑩ 电刺激右坐骨神经外周端与腓肠肌</strong>：同参数电刺激右侧坐骨神经<strong>外周端</strong>（预期同侧右腿收缩），再直接电刺激右侧<strong>腓肠肌</strong>（预期直接收缩）。</span></label></li></ul></div>
+<h2 id="sec-6-四-十步预期结果汇总矩阵">四、十步预期结果汇总矩阵</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>步骤</th><th>干预与刺激部位</th><th>破坏环节</th><th>预期反应</th><th>验证结论</th></tr></thead><tbody><tr><td>②</td><td>腹壁贴酸滤纸</td><td>完整</td><td><strong>搔爬反射 (+)</strong></td><td>脊髓整合低级防御反射正常</td></tr><tr><td>③/⑤</td><td>左/右趾尖浸酸</td><td>完整</td><td><strong>屈腿反射 (+)</strong></td><td>完整反射弧阳性对照</td></tr><tr><td>④</td><td>剥左足趾皮后浸酸</td><td><strong>感受器缺失</strong></td><td>屈腿反射 (<strong>-</strong>)</td><td>感受器是反射必要起点</td></tr><tr><td>⑥</td><td>剪右坐骨神经后浸酸</td><td><strong>传入/传出均断</strong></td><td>右屈腿反射 (<strong>-</strong>)</td><td>外周神经干完整性必要</td></tr><tr><td>⑦</td><td>刺右神经<strong>中枢端</strong></td><td>右传出断</td><td>右(<strong>-</strong>)、<strong>左(+)</strong></td><td>传入+脊髓中枢+对侧传出均通畅</td></tr><tr><td>⑧</td><td><strong>毁脊髓</strong>后刺中枢端</td><td><strong>神经中枢破坏</strong></td><td>右(<strong>-</strong>)、<strong>左(-)</strong></td><td>脊髓是该反射必须中枢</td></tr><tr><td>⑨</td><td>刺右神经<strong>外周端</strong></td><td>仅中枢已毁</td><td><strong>右腿收缩 (+)</strong></td><td>证实传出纤维与接头仍完好</td></tr><tr><td>⑩</td><td>直刺右<strong>腓肠肌</strong></td><td>—</td><td><strong>腓肠肌收缩 (+)</strong></td><td>证实效应器自身兴奋收缩完好</td></tr></tbody></table></div>
+<div class="callout callout-expected"><div class="callout-title">实验控制一致性铁律</div><p>按原书 P.111 注意事项：<strong>每次用 <code>0.5%</code> 硫酸溶液浸趾尖的深度、范围与时间应基本保持一致</strong>，且一旦发生屈腿立刻清水洗净擦干，严防残留酸液烧毁皮肤感受器！</p></div>
+<h2 id="sec-7-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>异常现象</th><th>常见原因</th><th>现场补救与预防</th></tr></thead><tbody><tr><td>刚挂好脊蛙怎么做搔爬/屈腿都没反应</td><td>① <strong>误把脊髓也一并捅毁了</strong>；② 刚毁脑发生短暂<strong>脊休克</strong>；③ 误用过淡或失效酸液</td><td>先轻捏另一侧趾或测刺激，若 <code>10min</code> 仍全无反射多半误毁脊髓须重制一只脊蛙</td></tr><tr><td>剥完左脚皮肤浸酸竟还有一点屈腿</td><td>踝关节上方残留未剥净皮肤，或浸酸过深沾到了小腿完整皮肤</td><td>严格控制浸酸仅限<strong>已剥皮趾尖</strong>范围</td></tr><tr><td>第 ⑦ 步刺激右神经中枢端时右腿居然也动了</td><td><strong>刺激电流过强漏电</strong>至周围肌肉或外周断端</td><td>核查电压为 <code>2V</code>、提起中枢端脱离湿组织与外周端保持明显间距</td></tr></tbody></table></div>
+<h2 id="sec-8-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</h2>
+<p>（注：原书 P.111 未另列思考题，以下 3 道主动回忆题紧扣神经定位与双侧反射机制。）</p>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 1：实验第 ⑦ 步电刺激右侧坐骨神经“中枢端”时，为什么同侧右后肢不动，而对侧左后肢却出现了屈腿反射？<span class="recall-hint">提示：分别跟踪刺激电信号在“脊髓内”的走向，以及它想回右腿时遇到了什么断口。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：坐骨神经是包含感觉传入和运动传出纤维的<strong>混合神经</strong>。刺激右神经<strong>中枢端</strong>时，兴奋沿完整传入纤维上行进入脊髓中枢（此时<strong>脊髓尚未破坏！</strong>），经中间神经元在脊髓内既发向同侧右腿、也交叉发向对侧左腿：由于右侧坐骨神经已在第 ⑥ 步剪断，右腿传出通路中断故不动；而<strong>左侧反射弧的脊髓中枢、左坐骨神经与左腿效应器全部完好</strong>，故诱发出<strong>对侧（左后肢）反应</strong>！</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 2：为什么做第 ⑨ 步（电刺激外周端）和第 ⑩ 步（直接刺激腓肠肌）在全套实验中并非多余，即使在第 ⑧ 步已经证明反射消失了？<span class="recall-hint">提示：从反证“肌肉或神经自己坏死了没”的严谨对照思路回答。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：在第 ⑧ 步捣毁脊髓后双侧反应归零，仅靠这一步尚不能排除“刚好是蛙疲劳死掉、肌肉失去兴奋性或神经干失活”的混淆解释。通过补充第 ⑨、⑩ 步仍见干脆有力的肌肉收缩，就铁板钉钉地证明了<strong>传出纤维、神经-肌肉接头和腓肠肌效应器全部健康完好</strong>——反射消失 100% 归因于中枢（脊髓）被破坏！</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 3：临床上腰椎骨折导致急性完全性脊髓横断损伤的患者，为什么早期出现下肢瘫痪、腱反射消失（脊休克），数周后却又可能重新出现“屈肌反射/巴宾斯基征”？<span class="recall-hint">提示：联系本实验“毁脑留脊髓”的脊蛙模型与脊髓低级中枢的独立整合能力。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：与脊蛙刚毁脑类似，脊髓突然丧失大脑高位下行易化冲动后进入暂时抑制状态（<strong>脊休克</strong>）；但正因为脊髓本身的低级反射弧结构依然完整，待脊髓神经元恢复自身兴奋性后，无需大脑参与的低级屈肌防御反射就会重新出现（甚至因失去大脑抑制而呈现亢进或异常反射）。</p></div></details>
+<h2 id="sec-9-延伸精读-经典-缺一不可-对照思想与中枢-外周端刺激鉴别">延伸精读：经典“缺一不可”对照思想与中枢/外周端刺激鉴别</h2>
+<p>反射弧分析实验之所以堪称生理学科学思维的启蒙范本，就在于它用极其精巧的<strong>逐环阻断法</strong>证明了反射弧五大环节（感受器 → 传入神经 → 神经中枢 → 传出神经 → 效应器）“<strong>缺一不可</strong>”。把左腿浸酸对照设为健康基线后，先破坏右足趾皮肤感受器（去皮剥离或麻药阻断），刺激右足无屈腿而刺激左侧照旧正常，锁定感受器不可或缺；再分别暴露剪断右侧坐骨神经并检验<button type="button" class="term-chip" data-term="book-26bcf8" data-def="坐骨神经中枢端与外周端：神经剪断后连向脊髓一侧为中枢端，连向腓肠肌一侧为外周端。原书 P.111。">坐骨神经中枢端与外周端</button><sup class="fnref" id="fnref-9"><a href="#fn-9">[9]</a></sup>的电刺激反应——刺激<strong>中枢端</strong>（沿传入纤维上传至脊髓）会经中枢跨越至对侧，诱发<strong>对侧左腿屈曲甚至双前肢动弹</strong>，证明中枢及对侧传出尚完好；而刺激<strong>外周端</strong>（沿传出纤维直抵右后肢效应器），仅引起<strong>同侧右腿肌肉直接收缩</strong>，证实传出神经与效应器本身功能正常。最后彻底捣毁脊髓中枢，一切刺激均告沉默，五环逻辑丝丝入扣！</p>
+<h2 id="sec-10-参考来源">参考来源</h2>
+<ul><li>刘少金、胡祁生 主编：《生理学实验指导》，武汉大学出版社，2001 年 9 月第 1 版第 1 次印刷：第十二章 实验五十《反射弧分析》（原书 P.111，撰稿：胡祁生、杨坦）。</li><li><strong>原书核对备注</strong>：原书 P.111 完整清晰，步骤⑦ 电刺激规定 <code>2V、0.2ms、20Hz</code>，后步⑧–⑩沿用同参数（“下同”）。</li></ul>
+          <section class="footnotes-section"><h2 id="sec-footnotes">注释</h2><ol class="footnotes-list"><li id="fn-1"><strong>反射弧</strong>：完成反射活动的五环节结构基础（感受器→传入→中枢→传出→效应器），缺一不可。参见主站 <a href="../../index.html#term-reflex-arc">反射弧词卡</a> · 原书 P.111。 <a class="fn-back" href="#fnref-1" title="返回正文">↩</a></li><li id="fn-2"><strong>脊蛙</strong>：经枕骨大孔仅破坏大脑、完整保留脊髓的两栖类反射实验标本。原书 P.111。 <a class="fn-back" href="#fnref-2" title="返回正文">↩</a></li><li id="fn-3"><strong>感受器</strong>：此处为蛙足趾皮肤内的化学/痛觉感受末梢，剥除足趾皮肤即丧失感受环节。原书 P.111。 <a class="fn-back" href="#fnref-3" title="返回正文">↩</a></li><li id="fn-4"><strong>传出纤维</strong>：坐骨神经内将脊髓指令传向腓肠肌的运动神经纤维。原书 P.111。 <a class="fn-back" href="#fnref-4" title="返回正文">↩</a></li><li id="fn-5"><strong>效应器</strong>：此处指接受神经支配并收缩做功的腓肠肌。原书 P.111。 <a class="fn-back" href="#fnref-5" title="返回正文">↩</a></li><li id="fn-6"><strong>刺蛙针</strong>：经枕骨大孔仅向前斜刺破坏颅腔脑组织的金属探针（步骤⑧才向后毁脊髓）。原书 P.20、P.111。 <a class="fn-back" href="#fnref-6" title="返回正文">↩</a></li><li id="fn-7"><strong>搔爬反射</strong>：以 <code>0.5%</code> 硫酸滤纸贴脊蛙腹部诱发的协调性后肢抓擦防御反射。原书 P.111。 <a class="fn-back" href="#fnref-7" title="返回正文">↩</a></li><li id="fn-8"><strong>屈腿反射</strong>：有害酸液刺激足趾诱发的脊髓单/多突触避害缩腿反射。原书 P.111。 <a class="fn-back" href="#fnref-8" title="返回正文">↩</a></li><li id="fn-9"><strong>坐骨神经中枢端与外周端</strong>：神经剪断后连向脊髓一侧为中枢端，连向腓肠肌一侧为外周端。原书 P.111。 <a class="fn-back" href="#fnref-9" title="返回正文">↩</a></li></ol></section>
+        </article>
+
+        <nav class="article-nav" aria-label="实验顺序导航">
+          <a class="nav-card prev" href="../exp49-human-eeg/index.html"><span class="nav-label">← 上一个实验</span><span class="nav-title">实验四十九 人体脑电观察</span></a>
+          <a class="nav-card next" href="../exp51-reflex-time/index.html"><span class="nav-label">下一个实验 →</span><span class="nav-title">实验五十一 反射时的测定</span></a>
+          <a class="nav-back-home" href="../../index.html#exp-50">← 返回主站原位置（实验五十）</a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <!-- Term Drawer -->
+  <aside id="term-drawer" class="term-drawer" role="dialog" aria-modal="false" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <div>
+        <span id="drawer-cat" class="term-cat-badge term-cat-mechanism">生理机制与反射</span>
+        <h3 id="drawer-title" class="drawer-title">术语</h3>
+      </div>
+      <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭术语卡片">×</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <span class="exp-page-ref">按 Esc 关闭</span>
+      <a id="drawer-jump" class="enter-link" href="../../index.html#glossary-section">跳转主站术语卡片 →</a>
+    </div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div id="fig-lightbox" class="fig-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="配图放大预览">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="关闭预览">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div id="lightbox-cap" class="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <script>window.EXP_PAGE = {"id": "exp-50", "slug": "exp50-reflex-arc", "zhNo": "实验五十", "title": "反射弧的分析"};</script>
+  <script src="../../data.js"></script>
+  <script src="../../subsite.js"></script>
+</body>
+</html>

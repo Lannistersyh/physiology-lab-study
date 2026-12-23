@@ -1,0 +1,66 @@
+[
+  {
+    "id": "nerve-muscle",
+    "name": "神经与肌肉生理",
+    "shortName": "神经肌肉",
+    "chapterLabel": "第四章 · 7 项",
+    "color": "#1a73e8",
+    "desc": "坐骨神经腓肠肌制备、强度/频率-收缩关系、接头传递阻滞、肌梭放电与传导速度测定。"
+  },
+  {
+    "id": "blood",
+    "name": "血液生理",
+    "shortName": "血液",
+    "chapterLabel": "第五章 · 7 项",
+    "color": "#d93025",
+    "desc": "红细胞比容、渗透脆性、沉降率、ABO 血型鉴定与交叉配血、出凝血时间与影响因素。"
+  },
+  {
+    "id": "circulation",
+    "name": "循环生理",
+    "shortName": "循环",
+    "chapterLabel": "第六章 · 14 项",
+    "color": "#b3261e",
+    "desc": "蛙心起搏点、期前收缩、心肌不应期、蛙心灌流、心电图、微循环、血压与减压神经放电。"
+  },
+  {
+    "id": "respiration",
+    "name": "呼吸生理",
+    "shortName": "呼吸",
+    "chapterLabel": "第七章 · 5 项",
+    "color": "#188038",
+    "desc": "肺通气功能、呼吸运动调节、胸膜腔负压与气胸、膈神经放电及离体肺顺应性测定。"
+  },
+  {
+    "id": "digestion",
+    "name": "消化生理",
+    "shortName": "消化",
+    "chapterLabel": "第八章 · 4 项",
+    "color": "#e37400",
+    "desc": "离体小肠平滑肌特性、在体胃肠运动、胆汁分泌调节与小肠平滑肌电活动慢波观察。"
+  },
+  {
+    "id": "metabolism-urinary-endocrine",
+    "name": "代谢、泌尿与内分泌",
+    "shortName": "代谢泌尿内分泌",
+    "chapterLabel": "第 9/10/13 章 · 7 项",
+    "color": "#8f5f00",
+    "desc": "基础代谢率、体温测量、影响尿液生成因素、动情周期、肾上腺摘除、胰岛素与妊娠试验。"
+  },
+  {
+    "id": "sensory",
+    "name": "感觉器官生理",
+    "shortName": "感觉器官",
+    "chapterLabel": "第十一章 · 8 项",
+    "color": "#2f6b8a",
+    "desc": "视敏度、视野、盲点、调节与瞳孔反射、听觉传导、迷路破坏、耳蜗微音器电位与 ERG。"
+  },
+  {
+    "id": "nervous-system",
+    "name": "神经系统与综合实验",
+    "shortName": "神经系统与综合",
+    "chapterLabel": "第 12/14 章 · 16 项",
+    "color": "#3d5a99",
+    "desc": "脑电、反射弧与脊髓反射、肌电、皮层定位、去大脑僵直、诱发电位、海马场电位与立体定位。"
+  }
+]

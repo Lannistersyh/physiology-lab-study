@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-font="16">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>《生理学实验指导》深度学习站 · 原书权威精读与复习控制台</title>
+  <meta name="description" content="基于刘少金、胡祁生主编《生理学实验指导》（武汉大学出版社 2001 年第 1 版）的纯静态护眼深度学习网站，完整覆盖全部 68 个实验、总论配方速查、术语词典与主动回忆练习。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">生</span>
+        <span>
+          生理学实验指导
+          <span class="brand-sub">刘少金 · 胡祁生主编 · 2001</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="主导航">
+        <a href="#systems-section">系统分类</a>
+        <a href="#experiments-section">实验列表</a>
+        <a href="#quick-ref-section">配方与仪器速查</a>
+        <a href="#glossary-section">生理术语卡片</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="seg-group" role="group" aria-label="护眼主题切换">
+          <button type="button" class="seg-btn active" data-theme-btn="paper" title="温润纸感护眼米白">纸感</button>
+          <button type="button" class="seg-btn" data-theme-btn="light" title="清爽纯白">纯白</button>
+          <button type="button" class="seg-btn" data-theme-btn="dark" title="深夜暖灰暗色">暗色</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="正文字号切换">
+          <button type="button" class="seg-btn active" data-font-btn="16" title="标准 16px">16</button>
+          <button type="button" class="seg-btn" data-font-btn="18" title="舒适 18px">18</button>
+          <button type="button" class="seg-btn" data-font-btn="20" title="大字 20px">20</button>
+        </div>
+        <div class="progress-pill" aria-live="polite">
+          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Dashboard -->
+    <section class="hero" aria-label="学习仪表盘">
+      <div class="hero-card">
+        <div class="hero-eyebrow">武汉大学出版社 · 2001 年 9 月第 1 版 · ISBN 7-307-03305-4/Q·72</div>
+        <h1>《生理学实验指导》深度学习站</h1>
+        <p class="hero-lead">
+          以原书第四章至第十四章全部 <strong>68 个经典实验</strong>与第二、三章仪器、生理盐溶液、动物正常值及麻醉技术总论为唯一权威底座。纯静态零构建、默认温润纸感护眼排版，支持离线双击即读、预习步骤打勾演练、悬浮术语快查与主动回忆思考题。
+        </p>
+        <div class="hero-actions">
+          <a id="btn-continue-read" class="btn-primary" href="experiments/exp01-sciatic-gastrocnemius/index.html">开始精读：实验一 坐骨神经腓肠肌标本的制备</a>
+          <a class="btn-secondary" href="#quick-ref-section">进入常用生理溶液与仪器速查</a>
+          <a class="btn-secondary" href="#glossary-section">查阅生理术语卡片</a>
+        </div>
+        <div class="metrics-strip">
+          <div class="metric-box">
+            <div class="metric-label">原书总实验数</div>
+            <div class="metric-value" id="metric-total-exp">68</div>
+            <div class="metric-sub">覆盖第 4–14 章 · 100% 就绪</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">生理系统模块</div>
+            <div class="metric-value" id="metric-total-sys">8</div>
+            <div class="metric-sub">含神经肌肉、循环、呼吸等</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">核心术语与词卡</div>
+            <div class="metric-value" id="metric-total-terms">0</div>
+            <div class="metric-sub">机制 / 解剖 / 试剂 / 仪器</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">当前掌握进度</div>
+            <div class="metric-value" id="metric-mastered">0 / 68</div>
+            <div class="metric-sub" id="metric-mastered-sub">完成度 0% · 精读中 0 个</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Classification Cards -->
+    <section class="section" id="systems-section">
+      <div class="section-head">
+        <div>
+          <h2>生理系统分类总览</h2>
+          <p>按原书章节结构映射为 8 大模块，点击卡片即可联动筛选下方实验列表（再次点击恢复全部）。</p>
+        </div>
+      </div>
+      <div class="system-grid" id="system-grid"></div>
+    </section>
+
+    <!-- Experiments List -->
+    <section class="section" id="experiments-section">
+      <div class="section-head">
+        <div>
+          <h2>全书实验精读目录</h2>
+          <p>每篇均含原书页码溯源、机制底层拆解、可勾选操作流程、预期波形解读、排错表与折叠式主动回忆思考题。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-row">
+          <div class="search-wrap">
+            <span class="search-ico" aria-hidden="true">⌕</span>
+            <input type="search" id="exp-search" placeholder="搜索实验名、动物、药物、受体、仪器或术语（按 / 聚焦）…" aria-label="搜索实验">
+          </div>
+          <div class="chip-row" role="group" aria-label="掌握状态筛选">
+            <button type="button" class="filter-chip active" data-status-filter="all">全部状态</button>
+            <button type="button" class="filter-chip" data-status-filter="todo">未学</button>
+            <button type="button" class="filter-chip" data-status-filter="reading">精读中</button>
+            <button type="button" class="filter-chip" data-status-filter="mastered">已掌握</button>
+          </div>
+          <span class="filter-summary" id="filter-summary">当前显示 68 / 68 个实验</span>
+        </div>
+        <div class="chip-row" id="system-tabs" role="group" aria-label="生理系统筛选"></div>
+      </div>
+
+      <div class="exp-grid" id="exp-grid"></div>
+    </section>
+
+    <!-- Quick Reference -->
+    <section class="section" id="quick-ref-section">
+      <div class="section-head">
+        <div>
+          <h2>总论高频速查（原书第二、三章）</h2>
+          <p>进实验室预习必备：常用生理盐溶液配方、抗凝剂肝素用量、麻醉药剂量、实验动物生理正常值与 D-951 记录参数。原书印制存疑处均已标注 <span class="tbd-badge">待核对原书</span>。</p>
+        </div>
+      </div>
+      <div class="ref-panel">
+        <div class="ref-controls">
+          <div class="search-wrap">
+            <span class="search-ico" aria-hidden="true">⌕</span>
+            <input type="search" id="quick-ref-search" placeholder="快速检索任氏液、台氏液、乌拉坦、肝素、家兔血压、采样周期…" aria-label="搜索速查表">
+          </div>
+          <div class="chip-row">
+            <button type="button" class="filter-chip" id="btn-expand-all-ref">全部展开</button>
+            <button type="button" class="filter-chip" id="btn-collapse-all-ref">全部收起</button>
+          </div>
+        </div>
+        <div id="quick-ref-list"></div>
+      </div>
+    </section>
+
+    <!-- Glossary Dictionary -->
+    <section class="section" id="glossary-section">
+      <div class="section-head">
+        <div>
+          <h2>生理术语 · 试剂 · 仪器词典</h2>
+          <p>按「生理机制与反射 / 解剖与手术操作 / 药物与生理溶液 / 仪器与指标波形」四类汇总，展开即看原书定义、直观类比、实验观察与关联实验芯片。</p>
+        </div>
+      </div>
+      <div class="filter-bar">
+        <div class="glossary-controls" style="margin-bottom:0;">
+          <div class="search-wrap">
+            <span class="search-ico" aria-hidden="true">⌕</span>
+            <input type="search" id="glossary-search" placeholder="搜索术语中文、英文或释义…" aria-label="搜索术语">
+          </div>
+          <div class="chip-row">
+            <button type="button" class="filter-chip active" data-term-cat="all">全部</button>
+            <button type="button" class="filter-chip" data-term-cat="mechanism">生理机制与反射</button>
+            <button type="button" class="filter-chip" data-term-cat="anatomy">解剖与手术操作</button>
+            <button type="button" class="filter-chip" data-term-cat="reagent">药物与生理溶液</button>
+            <button type="button" class="filter-chip" data-term-cat="instrument">仪器与指标波形</button>
+          </div>
+          <div class="chip-row">
+            <button type="button" class="filter-chip" id="btn-expand-all-terms">展开全部</button>
+            <button type="button" class="filter-chip" id="btn-collapse-all-terms">收起全部</button>
+            <span class="filter-summary" id="glossary-summary"></span>
+          </div>
+        </div>
+      </div>
+      <div class="glossary-grid" id="glossary-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>权威知识底座：</strong>刘少金、胡祁生 主编《生理学实验指导》，武汉大学出版社，2001 年 9 月第 1 版第 1 次印刷（ISBN 7-307-03305-4/Q·72，全书 139 页正文）。
+        <br>
+        所有实验参数、溶液配比、麻醉剂量与正常值严格对照原书原文整理；若原书印制疑点或扫描不清晰，均显式保留 <span class="tbd-badge">待核对原书</span> 标签。
+      </div>
+      <div>
+        <strong>实验伦理与安全提示：</strong>仅供医学教育预习与复习使用。开展实际动物实验时须遵循所在机构实验动物伦理规范（减少痛苦、合理判断麻醉深度、规范安乐死）及生物安全与电气接地要求。
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom Term Drawer -->
+  <aside id="term-drawer" class="term-drawer" role="dialog" aria-modal="false" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <div>
+        <span id="drawer-cat" class="term-cat-badge term-cat-mechanism">生理机制与反射</span>
+        <h3 id="drawer-title" class="drawer-title">术语</h3>
+      </div>
+      <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭术语卡片">×</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <span class="exp-page-ref">点击 Esc 可快速关闭</span>
+      <button type="button" id="drawer-jump" class="enter-link">跳转主站术语卡片 →</button>
+    </div>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

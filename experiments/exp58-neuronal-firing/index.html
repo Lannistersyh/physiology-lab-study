@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-font="16">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>实验五十八 神经元放电活动的观察 · 《生理学实验指导》精读</title>
+  <meta name="description" content="原书第十二章 · 实验五十八 · P.120–122 · 神经元放电活动的观察 深度精读讲义，含核心原理、交互式操作清单、预期曲线与主动回忆思考题。">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../subsite.css">
+</head>
+<body>
+  <div class="read-progress-track" aria-hidden="true"><div id="read-progress-fill" class="read-progress-fill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#exp-58">
+        <span class="brand-mark">生</span>
+        <span>
+          实验五十八 · 精读页
+          <span class="brand-sub">原书第十二章 · 实验五十八 · P.120–122</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="子站导航">
+        <a href="../../index.html#exp-58">← 返回主站原位置</a>
+        <a href="../../index.html#quick-ref-section">配方速查</a>
+        <a href="../../index.html#glossary-section">术语词典</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="seg-btn" data-focus-toggle style="border:1px solid var(--border);background:var(--surface-2);">专注模式</button>
+        <div class="seg-group" role="group" aria-label="护眼主题切换">
+          <button type="button" class="seg-btn active" data-theme-btn="paper">纸感</button>
+          <button type="button" class="seg-btn" data-theme-btn="light">纯白</button>
+          <button type="button" class="seg-btn" data-theme-btn="dark">暗色</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="字号切换">
+          <button type="button" class="seg-btn active" data-font-btn="16">16</button>
+          <button type="button" class="seg-btn" data-font-btn="18">18</button>
+          <button type="button" class="seg-btn" data-font-btn="20">20</button>
+        </div>
+        <div class="progress-pill">
+          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="subsite-shell">
+    <aside class="subsite-toc" aria-label="本页目录">
+      <div class="toc-title"><span>本页目录</span></div>
+      <ul class="toc-list">
+        <li><a class="toc-h2" href="#sec-1-实验核心导读">实验核心导读</a></li>
+<li><a class="toc-h2" href="#sec-2-引言与临床-生理意义">引言与临床/生理意义</a></li>
+<li><a class="toc-h2" href="#sec-3-一-核心生理学原理">一、核心生理学原理</a></li>
+<li><a class="toc-h3" href="#sec-4-1-细胞外单位放电为何表现为-啪啪-声脉冲">1. 细胞外单位放电为何表现为“啪啪”声脉冲</a></li>
+<li><a class="toc-h3" href="#sec-5-2-为何要注射肌松剂并开启人工呼吸">2. 为何要注射肌松剂并开启人工呼吸</a></li>
+<li><a class="toc-h3" href="#sec-6-3-伤害性神经元的判定与染料电泳标记原理">3. 伤害性神经元的判定与染料电泳标记原理</a></li>
+<li><a class="toc-h2" href="#sec-7-二-实验前准备-微电极参数-试剂与立体定位坐标">二、实验前准备：微电极参数、试剂与立体定位坐标</a></li>
+<li><a class="toc-h2" href="#sec-8-三-手术与操作全流程拆解-交互式演练清单">三、手术与操作全流程拆解（交互式演练清单）</a></li>
+<li><a class="toc-h2" href="#sec-9-四-观察项目-预期波形与机制逐项解读">四、观察项目、预期波形与机制逐项解读</a></li>
+<li><a class="toc-h2" href="#sec-10-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</a></li>
+<li><a class="toc-h2" href="#sec-11-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</a></li>
+<li><a class="toc-h2" href="#sec-12-参考来源">参考来源</a></li>
+<li><a class="toc-h2" href="#sec-footnotes">注释</a></li>
+      </ul>
+      <div class="toc-footer-actions">
+        <button type="button" class="toc-action-btn" data-focus-toggle>切换专注模式</button>
+        <button type="button" class="toc-action-btn" onclick="window.print()">打印实验预习单</button>
+        <a class="toc-action-btn" href="../../index.html#exp-58">← 返回主站目录</a>
+      </div>
+    </aside>
+
+    <main class="reader-card">
+      <div class="reader-inner">
+        <button type="button" id="mobile-toc-btn" class="toc-action-btn mobile-toc-toggle">☰ 展开本页目录</button>
+        <div id="mobile-toc-panel" class="mobile-toc-panel">
+          <ul class="toc-list"><li><a class="toc-h2" href="#sec-1-实验核心导读">实验核心导读</a></li>
+<li><a class="toc-h2" href="#sec-2-引言与临床-生理意义">引言与临床/生理意义</a></li>
+<li><a class="toc-h2" href="#sec-3-一-核心生理学原理">一、核心生理学原理</a></li>
+<li><a class="toc-h3" href="#sec-4-1-细胞外单位放电为何表现为-啪啪-声脉冲">1. 细胞外单位放电为何表现为“啪啪”声脉冲</a></li>
+<li><a class="toc-h3" href="#sec-5-2-为何要注射肌松剂并开启人工呼吸">2. 为何要注射肌松剂并开启人工呼吸</a></li>
+<li><a class="toc-h3" href="#sec-6-3-伤害性神经元的判定与染料电泳标记原理">3. 伤害性神经元的判定与染料电泳标记原理</a></li>
+<li><a class="toc-h2" href="#sec-7-二-实验前准备-微电极参数-试剂与立体定位坐标">二、实验前准备：微电极参数、试剂与立体定位坐标</a></li>
+<li><a class="toc-h2" href="#sec-8-三-手术与操作全流程拆解-交互式演练清单">三、手术与操作全流程拆解（交互式演练清单）</a></li>
+<li><a class="toc-h2" href="#sec-9-四-观察项目-预期波形与机制逐项解读">四、观察项目、预期波形与机制逐项解读</a></li>
+<li><a class="toc-h2" href="#sec-10-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</a></li>
+<li><a class="toc-h2" href="#sec-11-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</a></li>
+<li><a class="toc-h2" href="#sec-12-参考来源">参考来源</a></li>
+<li><a class="toc-h2" href="#sec-footnotes">注释</a></li></ul>
+        </div>
+
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../../index.html">主站总览</a>
+          <span class="crumb-sep">/</span>
+          <a href="../../index.html#exp-58">神经系统与综合实验</a>
+          <span class="crumb-sep">/</span>
+          <span>实验五十八</span>
+        </nav>
+
+        <div class="article-eyebrow">
+          <span class="eyebrow-chip" style="color:#3d5a99;background:color-mix(in srgb, #3d5a99 12%, transparent);">实验五十八 · 神经系统与综合</span>
+          <span class="eyebrow-ref">原书第十二章 · 实验五十八 · P.120–122</span>
+          <span class="meta-tag stars" title="难度 5/5">★★★★★</span>
+        </div>
+
+        <h1 class="article-title">神经元放电活动的观察</h1>
+
+        <dl class="meta-card">
+          <div class="meta-item"><dt>原书溯源</dt><dd>原书第十二章 · 实验五十八 · P.120–122</dd></div>
+          <div class="meta-item"><dt>实验对象 / 标本</dt><dd>兔（亦附大鼠脑图谱坐标）</dd></div>
+          <div class="meta-item"><dt>麻醉与固定要点</dt><dd>20% 氨基甲酸乙酯（兔耳缘静脉或大鼠腹腔注射，5ml/kg）＋肌松剂（箭毒 1mg/kg 或三碘季铵酚 5～6mg/kg）＋人工呼吸</dd></div>
+          <div class="meta-item"><dt>核心仪器</dt><dd>江湾 I 型 C 立体定位仪、微电极放大器、前置放大器、阴极射线示波器、监听器（或 BL-410/D-951 微机系统）、玻璃微电极（尖端 1～2μm，10～20MΩ）、人工呼吸机、颅骨钻、咬骨钳、哺乳类手术器械</dd></div>
+          <div class="meta-item"><dt>关键试剂与生理溶液</dt><dd>20% 氨基甲酸乙酯、2% 膀胺天蓝的 5% NaCl 溶液、筒箭毒（1mg/kg）或三碘季铵酚（5～6mg/kg）、37℃ 液体石蜡、10% 福尔马林、生理盐水</dd></div>
+          <div class="meta-item"><dt>建议预习与实验耗时</dt><dd>约 4 学时</dd></div>
+        </dl>
+
+        <div class="reader-status-row">
+          <span><strong>学习状态追踪</strong>（自动同步至主站进度条）：</span>
+          <div class="status-toggle" role="group" aria-label="切换本实验学习状态">
+            <button type="button" class="st-btn" data-st="todo">未学</button>
+            <button type="button" class="st-btn" data-st="reading">精读中</button>
+            <button type="button" class="st-btn" data-st="mastered">已掌握</button>
+          </div>
+        </div>
+
+        <article class="prose">
+          <h2 id="sec-1-实验核心导读">实验核心导读</h2>
+<p>本实验将神经电生理观察从“全脑皮层宏电位”推进至<strong>单个神经元细胞外单位放电</strong>水平。通过微电极拉制仪制备尖端仅 <code>1～2μm</code>、直流阻抗 <code>10～20MΩ</code> 的<button type="button" class="term-chip" data-term="microelectrode" data-def="玻璃微电极：经拉制器拉出 1～2μm 极细尖端、内充导电电解液用于记录单神经元电位的玻璃电极。主站词卡 · P.121、P.123。">玻璃微电极</button><sup class="fnref" id="fnref-1"><a href="#fn-1">[1]</a></sup>，在<button type="button" class="term-chip" data-term="stereotaxic-frame" data-def="脑立体定位仪：利用动物颅骨标志与脑图谱三维坐标将电极或导管精准送入脑深部核团的仪器。主站词卡 · P.120、P.136–139。">脑立体定位仪</button><sup class="fnref" id="fnref-2"><a href="#fn-2">[2]</a></sup>引导下精准推进至<strong>束旁核</strong>或<strong>中缝大核</strong>，监听并记录神经元规则或不规则的<button type="button" class="term-chip" data-term="spontaneous-firing" data-def="自发放电：神经元在无特定外周传入刺激下自发产生的连续单个或成簇动作电位脉冲。主站词卡 · P.120–121。">自发放电</button><sup class="fnref" id="fnref-3"><a href="#fn-3">[3]</a></sup>（幅度 <code>0.2～1mV</code>）。进一步施加触毛、关节活动与夹肤等刺激，若伤害性刺激引起放电频率变化超过 <code>±20%</code>，即可将该神经元判定为<button type="button" class="term-chip" data-term="nociceptive-neuron" data-def="伤害性神经元：对伤害性刺激（夹肤、刺激坐骨神经等）呈现放电频率改变超过 ±20% 的中枢神经元。主站词卡 · P.121–122。">伤害性神经元</button><sup class="fnref" id="fnref-4"><a href="#fn-4">[4]</a></sup>。实验结束时通以 <code>20μA</code> 负电流 <code>20min</code> 留下蓝色标记点，完成“电信号—解剖坐标”双闭环验证。</p>
+<figure class="hero-figure"><img src="assets/hero.jpg" alt="实验五十八 · 微电极玻璃拉制仪加热铂丝发出的温柔微光（教学氛围插画）" loading="lazy"><figcaption>实验五十八 · 微电极玻璃拉制仪加热铂丝发出的温柔微光（教学氛围插画），非写实解剖图</figcaption></figure>
+<h2 id="sec-2-引言与临床-生理意义">引言与临床/生理意义</h2>
+<p>神经元是中枢神经系统的基本功能单位。自 20 世纪中期玻璃微电极技术问世以来，研究者首次得以在不破坏整个脑环路的前提下，在活体动物脑深部“偷听”一颗神经元怎样编码疼痛、触觉、睡眠或呼吸节律。本实验选用的<strong>丘脑束旁核</strong>（痛觉慢痛整合的重要核团）与<strong>延髓中缝大核</strong>（下行痛觉调制系统关键枢纽），正是经典针刺镇痛、阿片类镇痛及内源性镇痛通路研究的核心阵地。掌握微电极灌注、立体定位、动物制动防肌电干扰、屏蔽接地与记录点染色鉴定五大核心技艺，便掌握了现代系统神经科学的细胞电生理基石。</p>
+<h2 id="sec-3-一-核心生理学原理">一、核心生理学原理</h2>
+<h3 id="sec-4-1-细胞外单位放电为何表现为-啪啪-声脉冲">1. 细胞外单位放电为何表现为“啪啪”声脉冲</h3>
+<p>即使在缺乏特定外周传入刺激时，许多中枢神经元仍会自发、连续地产生动作电位，即<strong>自发放电</strong>（原书图 12-10 展示大鼠中缝大核神经元自发放电，呈规则或不规则的单个发放或成簇发放）。当微电极尖端在细胞外液中贴近某个放电神经元胞体时，动作电位引起的局部跨膜离子电流在细胞外高电阻组织间产生微小电位差（<code>0.2～1mV</code>），经<button type="button" class="term-chip" data-term="microelectrode-amplifier" data-def="微电极放大器：专为高阻抗玻璃微电极设计的超高输入阻抗、低输入电容前置放大设备。主站词卡 · P.120–121。">微电极放大器</button><sup class="fnref" id="fnref-5"><a href="#fn-5">[5]</a></sup>（高输入阻抗、低电容）与前置放大器放大后，一边在示波器上显示为尖锐脉冲，一边驱动音频监听器发出清脆的“啪啪”声。</p>
+<blockquote><p><strong>生活类比</strong>：把微电极尖端在脑组织中缓慢推进，想象成在寂静夜晚拿着一只<strong>超窄波束定向麦克风</strong>慢慢贴近一间大厅——隔得远时只听见模糊环境底噪（神经毡杂波）；一旦刚好凑到某个正在发言的人嘴边，就能极其清晰地听清他独自说出的每一个音节（单个神经元单位放电），哪怕他一会儿单字停顿、一会儿连珠炮般成簇吐字。</p></blockquote>
+<p><strong>回到标准电生理学机制</strong>：细胞外记录到的动作电位是神经元兴奋时局部跨膜离子流（先是局部 <code>Na⁺</code> 内流汇，随后复极化 <code>K⁺</code> 外流源）在细胞外容积导体中建立的瞬时电场变化；因为玻璃微电极尖端细达 <code>1～2μm</code>，仅紧贴单一神经元细胞膜外表面才能在空间上压过周围细胞的噪声贡献，因此记录到的脉冲频率与簇状发放模式直接反映了该神经元当时的兴奋状态。</p>
+<h3 id="sec-5-2-为何要注射肌松剂并开启人工呼吸">2. 为何要注射肌松剂并开启人工呼吸</h3>
+<p>本实验同时记录微弱的脑深部 <code>0.2～1mV</code> 信号并施加伤害性刺激。若动物仅接受轻浅麻醉而不予制动，夹捏皮肤或刺激坐骨神经会诱发全身甩头、呼吸肌抽动以及高达毫伏级的<strong>肌电伪迹</strong>，极易折断昂贵脆弱的玻璃微电极尖端并彻底淹没单位放电。因此原书在麻醉并建立气管插管后，耳缘静脉注射非去极化肌松剂（<button type="button" class="term-chip" data-term="book-a87861" data-def="筒箭毒：经典非去极化骨骼肌松弛剂，阻断神经-肌肉接头烟碱受体以消除肌电干扰（1mg/kg），须配合人工呼吸机使用。主站词卡 · P.39、P.121。">筒箭毒</button><sup class="fnref" id="fnref-8"><a href="#fn-8">[8]</a></sup>或三碘季铵酚）以阻断骨骼肌<button type="button" class="term-chip" data-term="nmj" data-def="神经-肌肉接头：运动神经末梢与骨骼肌终板膜间的胆碱能突触，可被箭毒、三碘季铵酚等肌松剂阻滞。主站词卡 · P.39–41、P.121。">神经-肌肉接头</button><sup class="fnref" id="fnref-6"><a href="#fn-6">[6]</a></sup>传递，同时立刻连接人工呼吸机维持正常通气。</p>
+<h3 id="sec-6-3-伤害性神经元的判定与染料电泳标记原理">3. 伤害性神经元的判定与染料电泳标记原理</h3>
+<p>外周轻触（触毛）、本体感觉（移动关节）与有害刺激（有齿镊夹下肢皮肤或尾部、电刺激坐骨神经）会激活不同核团的神经元群。原书明确给出定量判据：<strong>伤害性刺激引起神经元放电频率变化（兴奋增加或抑制减少）超过 <code>±20%</code> 时，可认定为伤害性神经元</strong>。实验结束后，因玻璃微电极极细、拔出后肉眼根本找不到轨迹，必须利用电极内液中的负电荷染料——原书印作 <code>2% 膀胺天蓝</code>（标准译名：<strong>磅胺天蓝/滂胺天蓝</strong>，Pontamine Sky Blue，<span class="tbd-badge">待核对原书</span>）——通过记录电极通<strong>负电流 <code>20μA</code>、持续 <code>20min</code></strong>，借电泳斥力将带负电的染料分子“推出”电极尖端，精准沉积在记录点细胞间隙内，随后用 <code>10% 福尔马林</code> 固定 5～7 天切片鉴定核团位置。</p>
+<figure class="figure-svg">
+<svg viewBox="0 0 680 220" width="100%" role="img" aria-label="神经元细胞外记录系统框图与自发/伤害性诱发放电示意">
+  <rect x="0" y="0" width="680" height="220" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">玻璃微电极信号链与自发放电 / 伤害性刺激诱发反应示意</text>
+  <!-- Signal chain -->
+  <g font-size="11" text-anchor="middle">
+    <rect x="24" y="42" width="108" height="38" rx="6" fill="#fcfbf8" stroke="#1a73e8" stroke-width="1.5"/>
+    <text x="78" y="59" fill="#1967d2" font-weight="600">玻璃微电极</text>
+    <text x="78" y="73" font-size="9.5" fill="#5e5a52">1～2μm · 10～20MΩ</text>
+    <path d="M132,61 L156,61" stroke="#5e5a52" stroke-width="1.5"/>
+    <rect x="156" y="42" width="110" height="38" rx="6" fill="#fcfbf8" stroke="#5e5a52" stroke-width="1.4"/>
+    <text x="211" y="59" fill="#242320" font-weight="600">微电极放大器</text>
+    <text x="211" y="73" font-size="9.5" fill="#5e5a52">高阻输入</text>
+    <path d="M266,61 L290,61" stroke="#5e5a52" stroke-width="1.5"/>
+    <rect x="290" y="42" width="102" height="38" rx="6" fill="#fcfbf8" stroke="#5e5a52" stroke-width="1.4"/>
+    <text x="341" y="65" fill="#242320" font-weight="600">前置放大器</text>
+    <path d="M392,61 L416,61" stroke="#5e5a52" stroke-width="1.5"/>
+    <rect x="416" y="42" width="122" height="38" rx="6" fill="#fef7e0" stroke="#e37400" stroke-width="1.4"/>
+    <text x="477" y="59" fill="#9a4d00" font-weight="600">示波器 / 微机系统</text>
+    <text x="477" y="73" font-size="9.5" fill="#9a4d00">0.2～1mV 脉冲</text>
+    <path d="M538,61 L562,61" stroke="#5e5a52" stroke-width="1.5"/>
+    <rect x="562" y="42" width="96" height="38" rx="6" fill="#e6f4ea" stroke="#188038" stroke-width="1.4"/>
+    <text x="610" y="59" fill="#137333" font-weight="600">监听器/记录</text>
+    <text x="610" y="73" font-size="9.5" fill="#137333">“啪啪”声</text>
+  </g>
+  <!-- Firing trace -->
+  <rect x="28" y="96" width="624" height="106" rx="8" fill="#fcfbf8" stroke="#e4dfd5" stroke-width="1.2"/>
+  <!-- Baseline & spikes -->
+  <path d="M46,154 L70,154 L71,122 L73,172 L75,154 L110,154 L111,124 L113,171 L115,154 L152,154 L153,125 L155,170 L157,154 L196,154 L197,124 L199,172 L201,154 L232,154
+           L233,120 L235,174 L237,154 L249,154 L250,118 L252,175 L254,154 L264,154 L265,121 L267,173 L269,154 L280,154 L281,119 L283,174 L285,154 L296,154 L297,120 L299,174 L301,154
+           L312,154 L313,118 L315,175 L317,154 L328,154 L329,121 L331,173 L333,154 L344,154 L345,119 L347,174 L349,154 L360,154 L361,120 L363,173 L365,154 L376,154 L377,118 L379,175 L381,154
+           L392,154 L393,122 L395,172 L397,154 L416,154 L417,124 L419,171 L421,154 L448,154 L449,125 L451,170 L453,154 L486,154 L487,124 L489,171 L491,154 L530,154 L531,125 L533,170 L535,154 L575,154 L576,126 L578,170 L580,154 L630,154"
+        fill="none" stroke="#1a73e8" stroke-width="1.6"/>
+  <!-- Stimulus bar -->
+  <rect x="228" y="182" width="174" height="10" rx="3" fill="#fce8e6" stroke="#d93025" stroke-width="1"/>
+  <text x="315" y="191" text-anchor="middle" font-size="9" font-weight="600" fill="#b3261e">伤害性刺激（夹肤 / 坐骨神经刺激）</text>
+  <text x="128" y="113" text-anchor="middle" font-size="11" fill="#5e5a52">安静期：基线自发放电</text>
+  <text x="315" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#b3261e">放电频率变化 &gt; ±20%（兴奋型例）</text>
+  <text x="530" y="113" text-anchor="middle" font-size="11" fill="#137333">刺激撤除后逐步恢复基线</text>
+</svg>
+<figcaption>教学示意曲线：展示微电极记录链路及伤害性兴奋型神经元放电频率变化示意（实际亦有抑制型神经元频率下降 &gt; 20%），具体幅值与时间轴以原书实测为准。</figcaption>
+</figure>
+<h2 id="sec-7-二-实验前准备-微电极参数-试剂与立体定位坐标">二、实验前准备：微电极参数、试剂与立体定位坐标</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>参数类别</th><th>原书明确规定（P.120–122）</th><th>核对与说明</th></tr></thead><tbody><tr><td>玻璃微电极</td><td>内含同质毛细玻璃丝的硬粗玻管；尖端 <code>1～2μm</code>；直流阻抗 <code>10～20 兆欧（MΩ）</code></td><td>充灌含 <code>2% 膀胺天蓝</code> 的 <code>5% NaCl</code> 溶液（<code>膀胺天蓝</code> 原书印文，标准译名“磅胺天蓝/滂胺天蓝”，<code>待核对原书</code>）</td></tr><tr><td>麻醉药物</td><td><code>20% 氨基甲酸乙酯</code>，<code>5ml/kg</code></td><td>兔经耳缘静脉注射；大鼠经腹腔注射（参考<button type="button" class="term-chip" data-term="urethane" data-def="氨基甲酸乙酯（乌拉坦）：常用哺乳类急性实验全身麻醉药，本实验用 20% 浓度按 5ml/kg 给药。主站词卡 · P.27–28、P.121。">氨基甲酸乙酯（乌拉坦）</button><sup class="fnref" id="fnref-7"><a href="#fn-7">[7]</a></sup>）</td></tr><tr><td>肌松剂</td><td>筒箭毒 <code>1mg/kg</code> 或三碘季铵酚 <code>5～6mg/kg</code>（耳缘静脉注射）</td><td>呼吸停止后须<strong>立即接通人工呼吸机</strong></td></tr><tr><td>脑保护液</td><td><code>37℃</code> 左右液体石蜡</td><td>滴在暴露的脑组织表面防干燥散热</td></tr><tr><td>兔脑目标坐标</td><td><code>P₅</code>，<code>L 或 R₁.₂～₁.₇</code>，<code>H₊₁～₋₂</code></td><td>束旁核或中缝大核参考（原书 P.121，核对时须注意所用图谱体系）</td></tr><tr><td>大鼠脑目标坐标</td><td><code>AP₃.₀～₄.₅</code>，<code>L₀</code>，<code>H₆～₉</code></td><td>中缝大核/中线区域参考（<code>待核对原书</code>：具体对应图谱前/后零点基准须按实验所用图谱核实）</td></tr><tr><td>组织学标记</td><td>经记录电极通负电流 <code>20μA</code>、<code>20min</code></td><td>取脑置 <code>10% 福尔马林</code> 浸泡 <code>5～7</code> 天后切片鉴定</td></tr><tr><td>温度条件</td><td>动物体温 <code>37～38℃</code>；室温 <code>20～25℃</code></td><td>低温会显著改变神经元自发放电频率与动物存活时间</td></tr></tbody></table></div>
+<blockquote><p>[!WARNING] 伦理与电生理安全红线 肌松剂仅麻痹骨骼肌而不具任何镇痛或麻醉作用！务必先确认动物已进入足量稳定麻醉状态，再注射箭毒或三碘季铵酚；一旦动物自主呼吸停止，必须立即启动人工呼吸机并维持与自然呼吸一致的频率与通气量，严禁动物在清醒或窒息状态下承受伤害性刺激。另外，全套屏蔽网与动物接地须可靠连接，切勿形成地环路或漏电路径。</p></blockquote>
+<h2 id="sec-8-三-手术与操作全流程拆解-交互式演练清单">三、手术与操作全流程拆解（交互式演练清单）</h2>
+<div class="checklist-box"><div class="checklist-meta"><span class="chk-count">已完成 0 / 9 步</span><button type="button" class="checklist-reset">清空勾选</button></div><ul class="chk-list"><li><label class="chk-item"><input type="checkbox" data-chk="step-1"><span class="chk-text"><strong>1. 拉制与充灌玻璃微电极</strong>：取内含同质毛细玻璃丝的硬粗玻管，在微电极拉制器上拉制尖端 <code>1～2μm</code> 的玻璃微电极；用细塑料管注入含 <code>2% 膀胺天蓝</code>（<span class="tbd-badge">待核对原书</span>）的 <code>5% NaCl</code> 溶液，借毛细作用充盈至尖端，实测直流阻抗确认在 <code>10～20MΩ</code>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-2"><span class="chk-text"><strong>2. 连接与检查放大记录链路</strong>：按 <code>玻璃微电极 → 微电极放大器 → 前置放大器 → 阴极射线示波器 → 监听器（或磁带记录仪）</code> 顺序连接（或接至微机生理实验系统与打印机），提前测试音频监听与屏蔽接地。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-3"><span class="chk-text"><strong>3. 麻醉、气管插管与头部立体固定</strong>：按 <code>5ml/kg</code> 剂量给兔耳缘静脉（或大鼠腹腔）注射 <code>20% 氨基甲酸乙酯</code>，待麻醉稳定后背位固定手术台，剪净颈部与头顶被毛，行气管插管备用；随后转移并稳固固定在<strong>江湾 I 型 C 立体定位仪</strong>上。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-4"><span class="chk-text"><strong>4. 开颅暴露目标脑区与石蜡保护</strong>：沿矢状缝切开头顶皮肤，用刀柄刮去骨膜；按脑图谱坐标定位颅骨钻孔点，用颅骨钻钻孔（必要时以咬骨钳修整），用眼科剪极其轻柔地剪开并剥去硬脑膜，立即在暴露脑组织表面滴加 <code>37℃</code> 左右液体石蜡。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-5"><span class="chk-text"><strong>5. 给予肌松剂并启动人工呼吸</strong>：耳缘静脉注射筒箭毒（<code>1mg/kg</code>）或三碘季铵酚（<code>5～6mg/kg</code>）；观察到呼吸停止后<strong>立刻</strong>将气管插管接通人工呼吸器，调节频率与通气量与动物术前自然呼吸一致。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-6"><span class="chk-text"><strong>6. 动物屏蔽接地与微电极就位</strong>：确认动物与屏蔽网可靠接地，将微电极引导线插入电极管内，核对坐标零点后在三维推进器上缓慢将电极移至目标点正上方。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-7"><span class="chk-text"><strong>7. 慢速推进寻找自发放电神经元</strong>：兔按 <code>P₅, L 或 R₁.₂～₁.₇, H₊₁～₋₂</code>、大鼠按 <code>AP₃.₀～₄.₅, L₀, H₆～₉</code> 缓慢微调推进微电极；当尖端接近自发放电神经元时，监听器会发出“啪啪”声，示波器上呈现 <code>0.2～1mV</code> 尖脉冲，稳定记录数段基线发放形式与频率。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-8"><span class="chk-text"><strong>8. 逐项施加刺激筛选伤害性神经元</strong>：分别采用<strong>触毛</strong>、<strong>移动关节</strong>、<strong>有齿镊夹下肢皮肤或尾部</strong>（或刺激坐骨神经）等方法，每次刺激间隔留出恢复期，对比刺激前后神经元放电频率及形式变化，判断是否超出 <code>±20%</code>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-9"><span class="chk-text"><strong>9. 通电电泳标记与取脑固定</strong>：实验结束时，经记录电极通入<strong>负电流 <code>20μA</code>、持续 <code>20min</code></strong> 使染料沉积于记录点；随后处死动物，用咬骨钳咬开颅骨完整取出脑组织，置入 <code>10% 福尔马林</code> 溶液浸泡 <code>5～7</code> 天供组织学切片鉴定。</span></label></li></ul></div>
+<div class="callout callout-safety"><div class="callout-title">易错操作与防雷警示</div><ol><li><strong>电极管内严禁留存气泡</strong>：哪怕微米级气泡也会在细管中截断离子通路，导致直流阻抗飙升至开路而全无生物电信号，充灌后应在解剖镜下确认尖端透亮无气泡。</li><li><strong>剥除硬脑膜切忌划伤皮层静脉窦</strong>：硬脑膜富有韧性，玻璃微电极若未剥净硬脑膜就硬推，尖端会在瞬间折弯或碎裂；用眼科剪小心剪开时须避开矢状窦并维持脑表面 <code>37℃</code> 石蜡覆盖。</li><li><strong>微电极电泳标记务必接对极性</strong>：含阴离子染料的微电极必须接<strong>负电流</strong>（阴极排斥负离子推出尖端）；接反会把组织液离子吸入并堵塞尖端，导致切片中找不到蓝点！</li></ol></div>
+<h2 id="sec-9-四-观察项目-预期波形与机制逐项解读">四、观察项目、预期波形与机制逐项解读</h2>
+<ol><li><strong>神经元自发放电（基线记录）</strong>：当微电极尖端成功靠近束旁核或中缝大核神经元时，监听器发出清晰“啪啪”声，荧光屏可见幅度 <code>0.2～1mV</code>、形态稳定的负正双相或单相脉冲。其放电模式高度多样，既可以是节律均匀的单个发放，也可以呈阵发性的成簇发放，频率变动范围很大（参考原书图 12-10《大鼠中缝大核神经元自发放电》）。</li><li><strong>非伤害性刺激测试（触毛、移动关节）</strong>：轻触动物胡须/被毛或被动屈伸关节后，记录神经元放电频率是否明显改变，用于区分宽动力范围（WDR）神经元、非伤害性机械感受神经元与特异性伤害性神经元。</li><li><strong>伤害性刺激测试（有齿镊夹下肢皮肤/尾部或刺激坐骨神经）</strong>：若某束旁核或中缝大核神经元对伤害性刺激作出反应且<strong>放电频率变化超过 <code>±20%</code></strong>（既可能是频率急剧增加的伤害性兴奋型神经元，也可能是放电明显受抑的伤害性抑制型神经元），即可依据原书标准判定为伤害性神经元。</li><li><strong>组织学核团验证</strong>：<code>10% 福尔马林</code> 固定 <code>5～7</code> 天后制作冰冻或石蜡脑切片，显微镜下可见染料电泳形成的鲜明蓝色小圆点，证实电生理记录点是否确实落在束旁核或中缝大核边界之内。</li></ol>
+<div class="callout callout-expected"><div class="callout-title">优质单位记录特征</div><p>信噪比清晰（尖脉冲幅度稳定在 <code>0.2～1mV</code> 且显著高于基线噪声）、波形轮廓与极性高度一致（提示确系同一颗神经元）、监听声清脆无 <code>50Hz</code> 嗡嗡工频干扰、且伤害性刺激撤除后频率能可逆回到基线。</p></div>
+<h2 id="sec-10-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>异常现象</th><th>常见原因</th><th>补救与预防措施</th></tr></thead><tbody><tr><td>示波器全程呈现粗大 <code>50Hz</code> 工频嗡声</td><td>屏蔽网未接、动物/手术台接地不良或电源线靠电极过近</td><td>检查单点共地与法拉第笼屏蔽；远离交流变压器与未接地日光灯</td></tr><tr><td>推进良久全无单位脉冲，阻抗过高</td><td>玻璃微电极尖端气泡阻塞、硬脑膜未去净导致断尖或盐桥干涸</td><td>重新测量直流阻抗（需 <code>10～20MΩ</code>）；必要时换新电极并滴加 <code>37℃</code> 石蜡</td></tr><tr><td>放电脉冲忽大忽小随呼吸起伏</td><td>呼吸机潮气量过大造成脑组织搏动位移，或脑骨窗未密封防干</td><td>适度下调呼吸机通气量保持平稳节律；微调电极微距并维持体温 <code>37～38℃</code></td></tr><tr><td>注射肌松剂后动物突然缺氧发绀</td><td>气管插管脱出、气道分泌物堵塞或未及时开机人工呼吸</td><td>立即抽吸痰液、复查插管位置并迅速接通人工呼吸机</td></tr><tr><td>切片后脑内找不到蓝染标记点</td><td>标记电流极性接反、通电时间不足 <code>20min</code> 或染料浓度过低</td><td>严格用<strong>负电流 <code>20μA</code> 通电 <code>20min</code></strong>，并提前检验染料已充至电极尖端</td></tr></tbody></table></div>
+<h2 id="sec-11-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</h2>
+<p>注：原书实验五十八（P.120–122）未单列课后思考题，以下 4 道自测题紧扣实验设计关键。</p>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 1：玻璃微电极为什么必须拉制到 1～2μm 尖端并控制直流阻抗在 10～20MΩ？<span class="recall-hint">提示：从空间分辨率（区分单神经元）与电学信噪比（热噪声/信号衰减）权衡分析。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：尖端若过于粗大（如数十微米），会同时拾取周围众多细胞的复合场电位而无法分离单一神经元单位放电，且易机械刺伤组织；若尖端过细、阻抗远超 <code>20MΩ</code>，不仅极易被细胞碎片和微气泡堵塞，而且热噪声剧增、高频动作电位成分受杂散电容严重分流衰减。<code>1～2μm</code> 配合 <code>10～20MΩ</code> 恰是兼顾细胞外单单位空间选择性与优良信噪比的黄金窗口。</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 2：记录束旁核或中缝大核伤害性神经元时，为什么先用轻触和关节活动，再做夹皮/坐骨神经刺激？<span class="recall-hint">提示：思考如何排除普通触觉/本体感受传入干扰，并保持神经元基线兴奋性稳定。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：中枢很多核团存在既响应轻触又响应疼痛的宽动力范围神经元。先施加温和的触毛和关节移动等非伤害性刺激，不会引起组织持续敏化或剧烈应激变化，可先清晰刻画神经元对非痛觉传入的基线反应；最后再施加伤害性刺激，并按放电频率变化是否超过 <code>±20%</code> 进行严谨鉴别，避免反复强刺激导致外周感受器敏化与神经元疲劳。</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 3：实验结束后为何要经记录电极通“负电流 20μA、20min”，而不是直接拔电极或改用正电流？<span class="recall-hint">提示：结合染料离子的带电性质及微电极路径隐蔽性思考。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：微电极尖端仅 <code>1～2μm</code>，拔出后脑组织即刻弹性闭合，裸眼或常规染色无法寻回确切记录点。原书所用染料（印作 <code>膀胺天蓝</code>，标准译名磅胺天蓝/滂胺天蓝）在溶液中带负电荷，只有经微电极施加<strong>负电流</strong>才能借同性相斥的电泳作用将染料定量推出尖端、沉积在记录位点周围；若改用正电流则无法推出染料，反而会破坏标记结果。</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 4：为什么本实验既要维持动物体温 37～38℃，又规定室温在 20～25℃？<span class="recall-hint">提示：从神经元膜离子通道动力学与微电极放大系统稳定性两方面作答。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：哺乳类神经元膜酶活性（尤其是 <code>Na⁺-K⁺</code> 泵）和电压门控离子通道动力学高度依赖体温；当动物在长时间麻醉肌松下散热降至 <code>35℃</code> 以下时，神经元<button type="button" class="term-chip" data-term="spontaneous-firing">自发放电</button>频率骤降、突触延迟显著拉长甚至停搏，实验数据失真。同时将室温维持在 <code>20～25℃</code> 有利于减少动物过快失温或高热脱水，也便于维持电子仪器参数与液体石蜡黏度稳定。</p></div></details>
+<h2 id="sec-12-参考来源">参考来源</h2>
+<ul><li>刘少金、胡祁生 主编：《生理学实验指导》，武汉大学出版社，2001 年 9 月第 1 版第 1 次印刷：第十二章 实验五十八《神经元放电活动观察》（P.120–122，撰稿：胡祁生）。</li><li>关联章节：第十四章实验六十八《脑立体定位术》（P.136–139）、第十二章实验六十《离体海马诱发场电位》（P.123–125）。</li><li><strong><span class="tbd-badge">待核对原书</span>项</strong>：原书 P.121 染料印为 <code>2% 膀胺天蓝</code>（标准中文神经解剖/电生理译名常为“磅胺天蓝”或“滂胺天蓝”，即 Pontamine Sky Blue）；原书 P.121 兔坐标记作 <code>P₅, L 或 R₁.₂～₁.₇, H₊₁～₋₂</code>、大鼠坐标记作 <code>AP₃.₀～₄.₅, L₀, H₆～₉</code>，实操时请对照实验室所配具体立体定位图谱（如 Sawyer 或 De Groot/Paxinos）核定前/后与水平零点。</li></ul>
+          <section class="footnotes-section"><h2 id="sec-footnotes">注释</h2><ol class="footnotes-list"><li id="fn-1"><strong>玻璃微电极</strong>：经拉制器拉出 <code>1～2μm</code> 极细尖端、内充导电电解液用于记录单神经元电位的玻璃电极。<a href="../../index.html#term-glass-microelectrode">主站词卡</a> · P.121、P.123。 <a class="fn-back" href="#fnref-1" title="返回正文">↩</a></li><li id="fn-2"><strong>脑立体定位仪</strong>：利用动物颅骨标志与脑图谱三维坐标将电极或导管精准送入脑深部核团的仪器。<a href="../../index.html#term-stereotaxic-apparatus">主站词卡</a> · P.120、P.136–139。 <a class="fn-back" href="#fnref-2" title="返回正文">↩</a></li><li id="fn-3"><strong>自发放电</strong>：神经元在无特定外周传入刺激下自发产生的连续单个或成簇动作电位脉冲。<a href="../../index.html#term-spontaneous-firing">主站词卡</a> · P.120–121。 <a class="fn-back" href="#fnref-3" title="返回正文">↩</a></li><li id="fn-4"><strong>伤害性神经元</strong>：对伤害性刺激（夹肤、刺激坐骨神经等）呈现放电频率改变超过 <code>±20%</code> 的中枢神经元。<a href="../../index.html#term-nociceptive-neuron">主站词卡</a> · P.121–122。 <a class="fn-back" href="#fnref-4" title="返回正文">↩</a></li><li id="fn-5"><strong>微电极放大器</strong>：专为高阻抗玻璃微电极设计的超高输入阻抗、低输入电容前置放大设备。<a href="../../index.html#term-microelectrode-amplifier">主站词卡</a> · P.120–121。 <a class="fn-back" href="#fnref-5" title="返回正文">↩</a></li><li id="fn-6"><strong>神经-肌肉接头</strong>：运动神经末梢与骨骼肌终板膜间的胆碱能突触，可被箭毒、三碘季铵酚等肌松剂阻滞。<a href="../../index.html#term-nmj">主站词卡</a> · P.39–41、P.121。 <a class="fn-back" href="#fnref-6" title="返回正文">↩</a></li><li id="fn-7"><strong>氨基甲酸乙酯（乌拉坦）</strong>：常用哺乳类急性实验全身麻醉药，本实验用 <code>20%</code> 浓度按 <code>5ml/kg</code> 给药。<a href="../../index.html#term-urethane">主站词卡</a> · P.27–28、P.121。 <a class="fn-back" href="#fnref-7" title="返回正文">↩</a></li><li id="fn-8"><strong>筒箭毒</strong>：经典非去极化骨骼肌松弛剂，阻断神经-肌肉接头烟碱受体以消除肌电干扰（<code>1mg/kg</code>），须配合人工呼吸机使用。<a href="../../index.html#term-tubocurarine">主站词卡</a> · P.39、P.121。 <a class="fn-back" href="#fnref-8" title="返回正文">↩</a></li></ol></section>
+        </article>
+
+        <nav class="article-nav" aria-label="实验顺序导航">
+          <a class="nav-card prev" href="../exp57-cerebellectomy/index.html"><span class="nav-label">← 上一个实验</span><span class="nav-title">实验五十七 去小脑动物的观察</span></a>
+          <a class="nav-card next" href="../exp59-ecog-epileptiform/index.html"><span class="nav-label">下一个实验 →</span><span class="nav-title">实验五十九 皮层脑电及痫样放电的动物模型</span></a>
+          <a class="nav-back-home" href="../../index.html#exp-58">← 返回主站原位置（实验五十八）</a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <!-- Term Drawer -->
+  <aside id="term-drawer" class="term-drawer" role="dialog" aria-modal="false" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <div>
+        <span id="drawer-cat" class="term-cat-badge term-cat-mechanism">生理机制与反射</span>
+        <h3 id="drawer-title" class="drawer-title">术语</h3>
+      </div>
+      <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭术语卡片">×</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <span class="exp-page-ref">按 Esc 关闭</span>
+      <a id="drawer-jump" class="enter-link" href="../../index.html#glossary-section">跳转主站术语卡片 →</a>
+    </div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div id="fig-lightbox" class="fig-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="配图放大预览">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="关闭预览">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div id="lightbox-cap" class="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <script>window.EXP_PAGE = {"id": "exp-58", "slug": "exp58-neuronal-firing", "zhNo": "实验五十八", "title": "神经元放电活动的观察"};</script>
+  <script src="../../data.js"></script>
+  <script src="../../subsite.js"></script>
+</body>
+</html>

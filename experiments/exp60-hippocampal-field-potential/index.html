@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-font="16">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>实验六十 离体海马诱发场电位 · 《生理学实验指导》精读</title>
+  <meta name="description" content="原书第十二章 · 实验六十 · P.123–125 · 离体海马诱发场电位 深度精读讲义，含核心原理、交互式操作清单、预期曲线与主动回忆思考题。">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../subsite.css">
+</head>
+<body>
+  <div class="read-progress-track" aria-hidden="true"><div id="read-progress-fill" class="read-progress-fill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#exp-60">
+        <span class="brand-mark">生</span>
+        <span>
+          实验六十 · 精读页
+          <span class="brand-sub">原书第十二章 · 实验六十 · P.123–125</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="子站导航">
+        <a href="../../index.html#exp-60">← 返回主站原位置</a>
+        <a href="../../index.html#quick-ref-section">配方速查</a>
+        <a href="../../index.html#glossary-section">术语词典</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="seg-btn" data-focus-toggle style="border:1px solid var(--border);background:var(--surface-2);">专注模式</button>
+        <div class="seg-group" role="group" aria-label="护眼主题切换">
+          <button type="button" class="seg-btn active" data-theme-btn="paper">纸感</button>
+          <button type="button" class="seg-btn" data-theme-btn="light">纯白</button>
+          <button type="button" class="seg-btn" data-theme-btn="dark">暗色</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="字号切换">
+          <button type="button" class="seg-btn active" data-font-btn="16">16</button>
+          <button type="button" class="seg-btn" data-font-btn="18">18</button>
+          <button type="button" class="seg-btn" data-font-btn="20">20</button>
+        </div>
+        <div class="progress-pill">
+          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="subsite-shell">
+    <aside class="subsite-toc" aria-label="本页目录">
+      <div class="toc-title"><span>本页目录</span></div>
+      <ul class="toc-list">
+        <li><a class="toc-h2" href="#sec-1-实验核心导读">实验核心导读</a></li>
+<li><a class="toc-h2" href="#sec-2-引言与临床-生理意义">引言与临床/生理意义</a></li>
+<li><a class="toc-h2" href="#sec-3-一-核心生理学原理">一、核心生理学原理</a></li>
+<li><a class="toc-h3" href="#sec-4-1-离体脑片技术的独特优势与-厚度悖论">1. 离体脑片技术的独特优势与“厚度悖论”</a></li>
+<li><a class="toc-h3" href="#sec-5-2-顺向诱发场电位三成分与逆向诱发场电位">2. 顺向诱发场电位三成分与逆向诱发场电位</a></li>
+<li><a class="toc-h2" href="#sec-6-二-实验前准备-浴槽系统-溶液与电刺激参数">二、实验前准备：浴槽系统、溶液与电刺激参数</a></li>
+<li><a class="toc-h2" href="#sec-7-三-脑片制备与场电位记录全流程-交互式演练清单">三、脑片制备与场电位记录全流程（交互式演练清单）</a></li>
+<li><a class="toc-h2" href="#sec-8-四-观察项目-预期波形与机制逐项解读">四、观察项目、预期波形与机制逐项解读</a></li>
+<li><a class="toc-h2" href="#sec-9-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</a></li>
+<li><a class="toc-h2" href="#sec-10-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</a></li>
+<li><a class="toc-h2" href="#sec-11-参考来源">参考来源</a></li>
+<li><a class="toc-h2" href="#sec-footnotes">注释</a></li>
+      </ul>
+      <div class="toc-footer-actions">
+        <button type="button" class="toc-action-btn" data-focus-toggle>切换专注模式</button>
+        <button type="button" class="toc-action-btn" onclick="window.print()">打印实验预习单</button>
+        <a class="toc-action-btn" href="../../index.html#exp-60">← 返回主站目录</a>
+      </div>
+    </aside>
+
+    <main class="reader-card">
+      <div class="reader-inner">
+        <button type="button" id="mobile-toc-btn" class="toc-action-btn mobile-toc-toggle">☰ 展开本页目录</button>
+        <div id="mobile-toc-panel" class="mobile-toc-panel">
+          <ul class="toc-list"><li><a class="toc-h2" href="#sec-1-实验核心导读">实验核心导读</a></li>
+<li><a class="toc-h2" href="#sec-2-引言与临床-生理意义">引言与临床/生理意义</a></li>
+<li><a class="toc-h2" href="#sec-3-一-核心生理学原理">一、核心生理学原理</a></li>
+<li><a class="toc-h3" href="#sec-4-1-离体脑片技术的独特优势与-厚度悖论">1. 离体脑片技术的独特优势与“厚度悖论”</a></li>
+<li><a class="toc-h3" href="#sec-5-2-顺向诱发场电位三成分与逆向诱发场电位">2. 顺向诱发场电位三成分与逆向诱发场电位</a></li>
+<li><a class="toc-h2" href="#sec-6-二-实验前准备-浴槽系统-溶液与电刺激参数">二、实验前准备：浴槽系统、溶液与电刺激参数</a></li>
+<li><a class="toc-h2" href="#sec-7-三-脑片制备与场电位记录全流程-交互式演练清单">三、脑片制备与场电位记录全流程（交互式演练清单）</a></li>
+<li><a class="toc-h2" href="#sec-8-四-观察项目-预期波形与机制逐项解读">四、观察项目、预期波形与机制逐项解读</a></li>
+<li><a class="toc-h2" href="#sec-9-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</a></li>
+<li><a class="toc-h2" href="#sec-10-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</a></li>
+<li><a class="toc-h2" href="#sec-11-参考来源">参考来源</a></li>
+<li><a class="toc-h2" href="#sec-footnotes">注释</a></li></ul>
+        </div>
+
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../../index.html">主站总览</a>
+          <span class="crumb-sep">/</span>
+          <a href="../../index.html#exp-60">神经系统与综合实验</a>
+          <span class="crumb-sep">/</span>
+          <span>实验六十</span>
+        </nav>
+
+        <div class="article-eyebrow">
+          <span class="eyebrow-chip" style="color:#3d5a99;background:color-mix(in srgb, #3d5a99 12%, transparent);">实验六十 · 神经系统与综合</span>
+          <span class="eyebrow-ref">原书第十二章 · 实验六十 · P.123–125</span>
+          <span class="meta-tag stars" title="难度 5/5">★★★★★</span>
+        </div>
+
+        <h1 class="article-title">离体海马诱发场电位</h1>
+
+        <dl class="meta-card">
+          <div class="meta-item"><dt>原书溯源</dt><dd>原书第十二章 · 实验六十 · P.123–125</dd></div>
+          <div class="meta-item"><dt>实验对象 / 标本</dt><dd>大鼠</dd></div>
+          <div class="meta-item"><dt>麻醉与固定要点</dt><dd>清醒断头或乙醚麻醉后断头（离体急性脑片制备）</dd></div>
+          <div class="meta-item"><dt>核心仪器</dt><dd>微电极放大器、前置放大器、阴极射线示波器、脑片切片机、刺激器、同芯圆刺激电极、D-951 微机化实验教学系统、解剖显微镜、脑片浴槽、玻璃微电极（1～2μm，10～20MΩ）、哺乳类手术器械、咬骨钳</dd></div>
+          <div class="meta-item"><dt>关键试剂与生理溶液</dt><dd>人工脑脊液（ASCF，标准常写 ACSF）1 000ml、2% 膀胺天蓝的 5% NaCl 溶液、95% O₂ + 5% CO₂ 混合气体、生理盐水、乙醚、20% 氨基甲酸乙酯（原书器材列载）</dd></div>
+          <div class="meta-item"><dt>建议预习与实验耗时</dt><dd>约 4 学时</dd></div>
+        </dl>
+
+        <div class="reader-status-row">
+          <span><strong>学习状态追踪</strong>（自动同步至主站进度条）：</span>
+          <div class="status-toggle" role="group" aria-label="切换本实验学习状态">
+            <button type="button" class="st-btn" data-st="todo">未学</button>
+            <button type="button" class="st-btn" data-st="reading">精读中</button>
+            <button type="button" class="st-btn" data-st="mastered">已掌握</button>
+          </div>
+        </div>
+
+        <article class="prose">
+          <h2 id="sec-1-实验核心导读">实验核心导读</h2>
+<p>本实验是全书最具现代神经科学代表性的离体电生理技术——<strong>急性海马脑片技术</strong>。相比在体动物实验，离体海马脑片彻底摆脱了麻醉药、呼吸、血压与神经体液反射的干扰，能在解剖显微镜直视下精确把<button type="button" class="term-chip" data-term="microelectrode" data-def="玻璃微电极：内充导电盐溶液（本实验为含 2% 膀胺天蓝 的 5% NaCl）、尖端 1～2μm 的高阻细胞外记录电极。主站词卡 · P.121、P.123。">玻璃微电极</button><sup class="fnref" id="fnref-1"><a href="#fn-1">[1]</a></sup>送入 <strong>CA1 区锥体细胞层</strong>。按原书流程切取约 <code>500μm</code> 厚脑片并在 <code>37℃</code> 充氧（<code>95% O₂ + 5% CO₂</code>）人工脑脊液中孵育 <code>1h</code> 后，用同芯圆刺激电极分别激活传入纤维 <strong>Schaffer 侧支</strong>与传出轴突，即可清晰观察到经典的<button type="button" class="term-chip" data-term="field-potential" data-def="海马诱发场电位：在离体海马脑片 CA1 区经刺激传入或传出纤维引导到的神经元群同步综合电活动。主站词卡 · P.123–125。">海马诱发场电位</button><sup class="fnref" id="fnref-2"><a href="#fn-2">[2]</a></sup>三联波形：<strong>突触前纤维放电（PV）</strong>、<strong>场兴奋性突触后电位（f-EPSP）</strong>与<strong>群体峰电位（PS，原书称群体后电位）</strong>。</p>
+<figure class="hero-figure"><img src="assets/hero.jpg" alt="实验六十 · 洁净人工脑脊液玻璃灌流盒与弧形石英导光棒（教学氛围插画）" loading="lazy"><figcaption>实验六十 · 洁净人工脑脊液玻璃灌流盒与弧形石英导光棒（教学氛围插画），非写实解剖图</figcaption></figure>
+<h2 id="sec-2-引言与临床-生理意义">引言与临床/生理意义</h2>
+<p>海马是哺乳动物学习、记忆与情绪调控的关键脑区，也是阿尔茨海默病与颞叶癫痫最常受累的脆弱结构。为什么神经科学家几十年来偏爱海马脑片？因为它独特的<strong>层状三突触回路</strong>（齿状回 → CA3 → Schaffer 侧支 → CA1）几乎在同一横切平面内规则排布，只要切片角度得当，一张半毫米厚的薄片就能完整保留 <code>2</code> 级或 <code>3</code> 级神经元之间的活体突触联系！1973 年 Bliss 与 Lømo 正是借助海马通路揭示了学习记忆的细胞基石——<strong>长时程增强（LTP）</strong>。掌握离体海马灌流浴槽与顺/逆向场电位分离技巧，相当于打开了突触可塑性与中枢药理筛选的大门。</p>
+<h2 id="sec-3-一-核心生理学原理">一、核心生理学原理</h2>
+<h3 id="sec-4-1-离体脑片技术的独特优势与-厚度悖论">1. 离体脑片技术的独特优势与“厚度悖论”</h3>
+<p>原书 P.123 精辟总结了离体脑片相对于在体实验的三大优势：<strong>完全排除麻醉药、循环、呼吸及神经体液等全身性干扰</strong>；<strong>无需立体定位仪</strong>，在解剖显微镜直视下即可把电极精准插入特定细胞层；<strong>高度利于控制微环境</strong>并分析单一药物或离子浓度因素。而制备成功的关键在于<strong>脑片厚度（约 <code>500μm</code>）</strong>与<strong>低温快速取材（切片在 <code>4℃ 左右</code>）</strong>：过厚则中心组织无法依赖扩散获得氧气与葡萄糖而发生缺氧坏死；过薄又会切断大量平行排列的树突与 Schaffer 侧支，令突触联系支离破碎。</p>
+<h3 id="sec-5-2-顺向诱发场电位三成分与逆向诱发场电位">2. 顺向诱发场电位三成分与逆向诱发场电位</h3>
+<blockquote><p><strong>生活类比</strong>：把海马 CA1 锥体细胞层想成一排整齐面向舞台就座的<strong>合唱团</strong>：你敲击上游乐队传入的琴弦（刺激 <strong>Schaffer 侧支</strong>），会先后听见三声层次分明的声音——先是电线刚通电时的微弱“咔哒”提示音（<strong>PV</strong>：突触前纤维动作电位到达），约 <code>2ms</code> 后合唱团齐声深吸一口气蓄力（<strong>f-EPSP</strong>：锥体细胞树突兴奋性突触后电位），最后整排演员一齐高声唱出主旋律（<strong>PS</strong>：大量锥体细胞同步爆发的动作电位）。如果你改从后台出口把信号倒推回来（刺激室床处的轴突），就没有“听见琴声吸气”的过程，只会瞬间蹦出一声齐鸣的短潜伏期回声（<strong>逆向群体峰电位</strong>）。</p></blockquote>
+<p><strong>回到标准突触与电生理机制</strong>（依据原书 P.125 及图 12-13）：</p>
+<ul><li><strong>顺向诱发场电位</strong>（刺激 CA2 区辐射层的<button type="button" class="term-chip" data-term="schaffer-collateral" data-def="Schaffer 侧支：由海马 CA3 区锥体细胞轴突发出、投射至 CA1 区锥体细胞树突（辐射层）的经典谷氨酸能传入纤维。主站词卡 · P.124。">Schaffer 侧支</button><sup class="fnref" id="fnref-3"><a href="#fn-3">[3]</a></sup>并在 CA1 锥体细胞层记录）依次包括三种电位：① <strong>突触前纤维放电（PV，presynaptic volley）</strong>：紧跟<button type="button" class="term-chip" data-term="stimulus-artifact" data-def="刺激伪迹：电刺激电流经灌流液或组织容积导体瞬间窜入记录电极所产生的窄尖干扰偏转。主站词卡 · P.44、P.125。">刺激伪迹</button><sup class="fnref" id="fnref-4"><a href="#fn-4">[4]</a></sup>出现的双相或三相小波，反映传入有髓/无髓纤维动作电位沿轴突齐步到达；② <strong>场兴奋性突触后电位（f-EPSP）</strong>：位于刺激伪迹后约 <code>2ms</code> 处，原书明确记为“<strong>一个缓慢的正向波</strong>”（因为微电极置于锥体细胞层记录，而兴奋性突触内流汇位于下方的辐射层树突，故胞体层成为被动外流源而记录到正向偏转；若改为在树突辐射层记录则呈经典负向坡！），本质是众多 CA1 锥体细胞树突突触后去极化的电场总和；③ <strong>群体后电位（PS）</strong>（原书中文称“群体后电位 (PS)”，现代神经生理学标准译名为“<strong>群体峰电位 / population spike</strong>”）：重叠在正向 f-EPSP 之上的较尖锐<strong>负波</strong>，代表大量锥体细胞胞体达到阈值后同步产生 <code>Na⁺</code> 内流<button type="button" class="term-chip" data-term="action-potential" data-def="动作电位：可兴奋细胞膜去极化达阈后产生的全或无扩布电位脉冲，海马 CA1 众多锥体细胞同步动作电位在胞外叠加即群体峰电位（PS）。主站词卡 · P.44、P.125。">动作电位</button><sup class="fnref" id="fnref-8"><a href="#fn-8">[8]</a></sup>。</li><li><strong>逆向诱发场电位</strong>（刺激室床近下角处激活 CA1 锥体细胞轴突）：绕过了化学突触传递环节，动作电位直接沿轴突逆向传导至胞体，因此记录到一个<strong>极短潜伏期、无 PV 与 f-EPSP 前驱</strong>的锐利群体峰电位（PS）。</li></ul>
+<figure class="figure-svg">
+<svg viewBox="0 0 680 245" width="100%" role="img" aria-label="海马脑片 CA1 记录示意图及顺向与逆向诱发场电位对比">
+  <rect x="0" y="0" width="680" height="245" rx="12" fill="var(--bg-subtle, #f1eee7)"/>
+  <text x="340" y="25" text-anchor="middle" font-size="14" font-weight="600" fill="var(--text-main, #242320)">海马脑片浴槽记录回路与顺向 / 逆向诱发场电位特征示意</text>
+  <!-- Left: hippocampus schematic -->
+  <g transform="translate(175,132)">
+    <rect x="-148" y="-92" width="296" height="184" rx="10" fill="#fcfbf8" stroke="#e4dfd5"/>
+    <text x="0" y="-72" text-anchor="middle" font-size="11.5" font-weight="600" fill="#242320">离体海马脑片层状回路（500μm）</text>
+    <!-- Arc representing CA3 -> CA2 -> CA1 -->
+    <path d="M-92,38 C-112,-28 -48,-52 38,-40 C86,-34 106,0 92,48" fill="none" stroke="#1a73e8" stroke-width="5" opacity="0.25"/>
+    <path d="M-78,24 C-88,-16 -38,-32 30,-22 C66,-16 80,6 70,38" fill="none" stroke="#1a73e8" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="-82" y="54" font-size="10.5" fill="#5e5a52">CA3</text>
+    <text x="-18" y="-42" font-size="10.5" fill="#1967d2">Schaffer 侧支（CA2 辐射层）</text>
+    <text x="86" y="-8" font-size="11" font-weight="600" fill="#1967d2">CA1</text>
+    <text x="16" y="42" font-size="10" fill="#5e5a52">齿状回（原书图标 AD）</text>
+    <path d="M-24,48 Q8,18 42,46" fill="none" stroke="#5e5a52" stroke-width="1.6" stroke-dasharray="2,3"/>
+    <!-- Stim electrode (orthodromic) -->
+    <line x1="-22" y1="-64" x2="-12" y2="-28" stroke="#e37400" stroke-width="2.2"/>
+    <circle cx="-12" cy="-28" r="3" fill="#e37400"/>
+    <text x="-76" y="-58" font-size="9.5" fill="#9a4d00">顺向刺激 (&lt;50μA)</text>
+    <!-- Stim electrode (antidromic alveus) -->
+    <line x1="112" y1="-52" x2="86" y2="-22" stroke="#d93025" stroke-width="2.2"/>
+    <circle cx="86" cy="-22" r="3" fill="#d93025"/>
+    <text x="98" y="-56" font-size="9.5" fill="#b3261e">逆向(室床)</text>
+    <!-- Recording electrode in CA1 pyramidal layer -->
+    <line x1="42" y1="78" x2="62" y2="-4" stroke="#188038" stroke-width="2.2"/>
+    <circle cx="62" cy="-4" r="3.5" fill="#188038"/>
+    <text x="0" y="78" text-anchor="middle" font-size="10" font-weight="600" fill="#137333">记录玻璃微电极（CA1 锥体细胞层）</text>
+  </g>
+  <!-- Right: traces -->
+  <g transform="translate(500,132)">
+    <rect x="-152" y="-92" width="304" height="184" rx="10" fill="#fcfbf8" stroke="#e4dfd5"/>
+    <!-- Orthodromic -->
+    <text x="-136" y="-68" font-size="11" font-weight="600" fill="#9a4d00">顺向诱发场电位（经突触传递）</text>
+    <path d="M-134,-30 L-108,-30 L-105,-54 L-102,-22 L-98,-30 L-88,-30 L-84,-38 L-80,-22 L-76,-30 L-62,-30 Q-48,-52 -32,-44 L-20,-10 L-8,-45 Q18,-36 52,-30 L132,-30" fill="none" stroke="#1a73e8" stroke-width="1.9"/>
+    <text x="-104" y="-6" font-size="9" text-anchor="middle" fill="#5e5a52">伪迹</text>
+    <text x="-82" y="-12" font-size="9" text-anchor="middle" fill="#5e5a52">PV</text>
+    <text x="-50" y="-54" font-size="9.5" text-anchor="middle" fill="#1967d2">f-EPSP (+)</text>
+    <text x="-20" y="2" font-size="9.5" text-anchor="middle" font-weight="600" fill="#b3261e">PS (-)</text>
+    <text x="64" y="-44" font-size="9" fill="#5e5a52">≈2ms 突触延搁</text>
+    <!-- Divider -->
+    <line x1="-136" y1="14" x2="136" y2="14" stroke="#e4dfd5" stroke-dasharray="3,3"/>
+    <!-- Antidromic -->
+    <text x="-136" y="34" font-size="11" font-weight="600" fill="#b3261e">逆向诱发场电位（轴突直传，短潜伏期）</text>
+    <path d="M-134,62 L-108,62 L-105,38 L-102,70 L-98,62 L-82,62 L-72,82 L-61,60 L-22,62 L132,62" fill="none" stroke="#d93025" stroke-width="1.9"/>
+    <text x="-104" y="80" font-size="9" text-anchor="middle" fill="#5e5a52">伪迹</text>
+    <text x="-71" y="89" font-size="9.5" text-anchor="middle" font-weight="600" fill="#b3261e">短潜伏期 PS (-)</text>
+    <text x="38" y="54" font-size="9.5" fill="#5e5a52">无 PV / f-EPSP 前驱慢波</text>
+  </g>
+</svg>
+<figcaption>教学示意结构与波形图：依据原书图 12-13（P.125）重绘，示意 CA1 锥体细胞层记录顺向与逆向场电位形态差异；具体幅值与时间轴以原书实测为准。</figcaption>
+</figure>
+<h2 id="sec-6-二-实验前准备-浴槽系统-溶液与电刺激参数">二、实验前准备：浴槽系统、溶液与电刺激参数</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>项目</th><th>原书明确规格（P.123–125）</th><th>核对与说明</th></tr></thead><tbody><tr><td>灌流液</td><td><code>人工脑脊液（ASCF）1 000ml</code></td><td><code>待核对原书</code>：原书误印缩写为 <code>ASCF</code>，标准英文缩写为 <strong><code>ACSF</code></strong>（Artificial Cerebrospinal Fluid）；原书本节未附详细离子克数配方，须按实验室标准配方核对配制</td></tr><tr><td>氧合与温度</td><td><code>37℃</code> 恒温持续灌流，通 <code>95% O₂ + 5% CO₂</code> 混合气，孵育 <code>1h</code></td><td>切片过程应在 <strong><code>4℃ 左右</code></strong> 冰冷充氧灌流液中进行以防缺氧损伤</td></tr><tr><td>脑片规格</td><td>沿海马槽平行方向切约 <strong><code>500μm</code></strong> 厚脑片</td><td>过厚中心缺氧，过薄切断突触联系</td></tr><tr><td>玻璃微电极</td><td>尖端 <code>1～2μm</code>，内充含 <code>2% 膀胺天蓝</code> 的 <code>5% NaCl</code> 溶液，阻抗 <code>10～20MΩ</code></td><td><code>待核对原书</code>：原书印作 <code>膀胺天蓝</code>（标准译名“磅胺天蓝/滂胺天蓝”）</td></tr><tr><td>刺激参数</td><td>同芯圆刺激电极，单个电刺激：波宽 <strong><code>0.2ms</code></strong>、电流小于 <strong><code>50μA</code></strong></td><td>顺向刺激 CA2 区辐射层 Schaffer 侧支；逆向刺激室床近下角处</td></tr></tbody></table></div>
+<blockquote><p>[!WARNING] 生物安全与取材伦理提示 断头快速取脑属于离体急性标本制备，务必提前确认操作人员熟练程度及乙醚麻醉防护，力求迅速、轻柔、无额外痛苦。原书“实验器材与药品”同时列出乙醚与 <code>20% 氨基甲酸乙酯</code>，实操仅按规程选一种（通常为清醒迅速断头或乙醚浅麻断头，避免乌拉坦残留影响脑片兴奋性）。<code>95% O₂ + 5% CO₂</code> 高压钢瓶须固定防倒并远离油污火源。</p></blockquote>
+<h2 id="sec-7-三-脑片制备与场电位记录全流程-交互式演练清单">三、脑片制备与场电位记录全流程（交互式演练清单）</h2>
+<div class="checklist-box"><div class="checklist-meta"><span class="chk-count">已完成 0 / 9 步</span><button type="button" class="checklist-reset">清空勾选</button></div><ul class="chk-list"><li><label class="chk-item"><input type="checkbox" data-chk="step-1"><span class="chk-text"><strong>1. 拉制与充灌玻璃微电极</strong>：取含同质毛细玻璃丝硬粗玻管拉制尖端 <code>1～2μm</code> 电极，注入含 <code>2% 膀胺天蓝</code>（<span class="tbd-badge">待核对原书</span>）的 <code>5% NaCl</code> 溶液，确认无气泡且直流阻抗 <code>10～20MΩ</code>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-2"><span class="chk-text"><strong>2. 连接放大与记录系统</strong>：按 <code>玻璃微电极 → 微电极放大器 → 前置放大器 → 阴极射线示波器 → 监听器/磁带记录仪</code> 或接入 <code>D-951</code> 微机系统，预先校验刺激器单脉冲输出（波宽 <code>0.2ms</code>、电流 <code>&lt;50μA</code>）。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-3"><span class="chk-text"><strong>3. 预热恒温脑片浴槽与充气</strong>：参照原书图 12-12 浴槽结构（外室蒸馏水加热丝控温、内室尼龙网托载脑片、底置光源与反光镜照明），将恒温 <code>ASCF</code>（ACSF）预热至 <strong><code>37℃</code></strong> 并持续通入 <strong><code>95% O₂ + 5% CO₂</code></strong> 混合气体，同时备好 <strong><code>4℃ 左右</code></strong> 冰冷充氧液供切片。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-4"><span class="chk-text"><strong>4. 快速取脑并分离海马</strong>：将清醒或乙醚麻醉的大鼠断头，用咬骨钳迅速咬开颅骨，轻柔取出全脑放入 <code>4℃</code> 充氧液中，精细游离出海马（整个操作须<strong>快速、轻柔</strong>以最大限度减少脑组织缺氧损伤）。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-5"><span class="chk-text"><strong>5. 制备 500μm 厚海马脑片</strong>：沿海马槽平行方向，用脑片切片机在 <code>4℃ 左右</code> 将海马切成约 <strong><code>500μm</code></strong> 厚的平整脑片。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-6"><span class="chk-text"><strong>6. 转移脑片并恒温孵育 1h</strong>：将海马脑片轻柔转移至脑片浴槽内室的尼龙网上，保持 <code>37℃</code> 恒温 <code>ASCF</code>（ACSF）持续灌流并通入 <code>95% O₂ + 5% CO₂</code>，<strong>静置孵育 <code>1h</code></strong> 使切片从创伤应激中恢复电活动。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-7"><span class="chk-text"><strong>7. 直视下插入微电极至 CA1 锥体细胞层</strong>：借助底部光源反光镜与解剖显微镜直视（清晰辨认规则排列的弧形细胞层），用微电极操纵器将玻璃微电极缓慢推进至 <strong>CA1 区锥体细胞层</strong>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-8"><span class="chk-text"><strong>8. 记录顺向诱发场电位</strong>：将同芯圆刺激电极轻置于 <strong>CA2 区辐射层</strong>（激活 Schaffer 侧支），施加单电刺激（<code>0.2ms</code>、<code>&lt;50μA</code>）；由小到大逐步增加刺激强度，观察并记录 PV、f-EPSP 与 PS 三种成分的幅度增长规律。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-9"><span class="chk-text"><strong>9. 记录逆向诱发场电位</strong>：将同芯圆刺激电极改置于<strong>室床近下角处</strong>（激活 CA1 区锥体细胞轴突），施加单刺激并逐渐增强电流，对比逆向群体峰电位与顺向场电位在潜伏期、波形组成上的差异。</span></label></li></ul></div>
+<div class="callout callout-safety"><div class="callout-title">离体脑片存活四大防雷红线</div><ol><li><strong>取脑速度决定脑片生死</strong>：哺乳类脑组织极其不耐缺氧，断头后若数分钟才把海马浸入 <code>4℃</code> 充氧液，CA1 锥体细胞将不可逆坏死，孵育再久也引不出 PS。</li><li><strong>绝不可遗漏 1h 孵育恢复期</strong>：刚切好的脑片处于去极化阻滞与机械水肿状态，未满 <code>1h</code> 匆忙插电极往往只能记录到极微弱甚至完全消失的场电位。</li><li><strong>严防气体断流与 pH 漂移</strong>：<code>95% O₂ + 5% CO₂</code> 同时负责<strong>供氧</strong>和维持碳酸氢盐缓冲液的生理 <strong>pH（约 7.4）</strong>，气泡停断几分钟便会导致缺氧酸中毒。</li><li><strong>控制刺激电流 <code>&lt;50μA</code></strong>：过强刺激不仅烧灼微电极周边神经元，还会让庞大的<button type="button" class="term-chip" data-term="stimulus-artifact">刺激伪迹</button>彻底淹没紧随其后的 <code>PV</code> 与短潜伏期逆向 <code>PS</code>。</li></ol></div>
+<h2 id="sec-8-四-观察项目-预期波形与机制逐项解读">四、观察项目、预期波形与机制逐项解读</h2>
+<ol><li><strong>顺向诱发场电位随刺激强度的梯度变化</strong>：在弱刺激下，最先显现紧随伪迹之后的双相/三相小波 <strong>PV</strong> 与约 <code>2ms</code> 处缓慢正向的 <strong>f-EPSP</strong>；随着刺激电流逐步提高（仍保持 <code>&lt;50μA</code> 内），募集的 Schaffer 侧支增多、正向 f-EPSP 幅度与斜率逐渐加大，直至越过锥体细胞群放电阈值后，正向 f-EPSP 峰上“切入”一个锐利的负向 <strong>PS</strong> 峰（群体峰电位），且其潜伏期随刺激增强而略微提前、幅值急剧升高。</li><li><strong>逆向诱发场电位</strong>：刺激室床近下角处的 CA1 锥体细胞轴突时，跳过化学突触延搁（约 <code>1～2ms</code>），直接在刺激伪迹后极短潜伏期处呈现一个干净尖锐的负向 <strong>PS</strong>；逐渐加大刺激强度，同步逆向激活的轴突增多，PS 幅度随之递增，但始终不会出现典型缓慢正向 f-EPSP 前驱波。</li><li><strong>顺/逆向核心鉴别对比</strong>：</li></ol>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>对比特征</th><th>顺向诱发场电位</th><th>逆向诱发场电位</th></tr></thead><tbody><tr><td>刺激部位</td><td>CA2 区辐射层（Schaffer 侧支传入纤维）</td><td>室床近下角处（CA1 锥体细胞轴突）</td></tr><tr><td>是否经化学突触</td><td><strong>是</strong>（谷氨酸能突触传递）</td><td><strong>否</strong>（动作电位沿轴突逆传）</td></tr><tr><td>典型潜伏期</td><td>相对较长（f-EPSP 约始于伪迹后 <code>2ms</code>）</td><td><strong>极短</strong>（无突触延搁）</td></tr><tr><td>波形组成</td><td><strong>PV + 正向 f-EPSP + 负向 PS</strong></td><td>单一锐利<strong>负向 PS</strong></td></tr></tbody></table></div>
+<div class="callout callout-expected"><div class="callout-title">活力优良海马脑片判定标准</div><p>在 <code>0.2ms</code>、<code>&lt;50μA</code> 刺激下能够稳定引出清晰的 PV、平滑饱满的正向 f-EPSP 与陡峭叠加的负向 PS；改变刺激频率或轻微调节强度时电位具备良好可重复性与梯度反应，无持续自发衰变。</p></div>
+<h2 id="sec-9-五-常见实验失败现象与排错对照">五、常见实验失败现象与排错对照</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>异常现象</th><th>常见原因</th><th>补救与预防措施</th></tr></thead><tbody><tr><td>孵育 <code>1h</code> 后刺激 CA2 辐射层全无反应</td><td>切片过程缺氧超时、脑片过厚中心坏死或过薄切断 Schaffer 侧支</td><td>缩短断头至冰浴时间；确认切片在 <code>4℃</code> 下切出平整 <code>500μm</code> 厚片</td></tr><tr><td>有刺激伪迹和微弱 PV，但始终无 f-EPSP 与 PS</td><td>脑片突触活性衰竭（温度偏离 <code>37℃</code> 或未持续通 <code>95% O₂ + 5% CO₂</code>）、或电极未落入 CA1 锥体细胞层</td><td>核对水浴温度与气路冒泡速率；在解剖镜下重新微调电极至致密光亮的锥体细胞带</td></tr><tr><td>正向 f-EPSP 正常但刺激伪迹太大挡住 PV</td><td>同芯圆电极双极绝缘老化、灌流液盐桥漏电或电流远超 <code>50μA</code></td><td>降回 <code>&lt;50μA</code> 并检查电极尖端绝缘；尽量缩短刺激电极与记录电极间的液体短路</td></tr><tr><td>波形突然极性反转（f-EPSP 变负向坡）</td><td>微电极推进过深离开锥体细胞层进入辐射层树突区</td><td>正常物理现象（汇-源反转）；若按原书观察正向 f-EPSP，请退回 CA1 锥体细胞层</td></tr><tr><td>逆向刺激反而同时引出了缓慢正向波</td><td>刺激位置偏离室床误刺激了传入纤维，或电流过大产生扩散</td><td>下调电流并精确把同芯圆电极移回室床近下角处</td></tr></tbody></table></div>
+<h2 id="sec-10-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</h2>
+<p>注：原书实验六十（P.123–125）未单列课后思考题，以下为 4 道高频核心机制自测题。</p>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 1：为什么离体海马脑片的厚度必须“适中”（约 500μm），过厚或过薄各有什么致命缺点？<span class="recall-hint">提示：从“气体营养物理扩散”和“平面突触回路完整性”两方面回答。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：离体脑片没有毛细血管血液循环，深部细胞只能靠 <code>ASCF</code>（ACSF）中溶解的氧气与葡萄糖向中心被动扩散维生。如果脑片过厚（如超过 <code>600～800μm</code>），中心区域会严重缺氧并发生不可逆坏死；如果切得过薄（如仅 <code>100～200μm</code>），大量平行延伸的树突与 Schaffer 侧支会被切刀截断，神经元之间的级联突触联系丧失，无法引出完整的顺向场电位。</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 2：如何在波形上快速鉴别海马 CA1 区的“顺向诱发场电位”与“逆向诱发场电位”？<span class="recall-hint">提示：比较有无突触延搁、PV 波和 f-EPSP 慢波。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：顺向刺激激活 Schaffer 侧支，冲动须先沿传入纤维传导并跨过化学突触，因此刺激伪迹后先见双/三相 <strong>PV</strong>，约 <code>2ms</code> 后出现缓慢正向 <strong>f-EPSP</strong>，其上再叠加锐利的负向 <strong>PS</strong>；逆向刺激直接兴奋 CA1 锥体细胞轴突，动作电位无须经化学突触直接倒传回胞体，故潜伏期极短，只记录到单个锐利负向 <strong>PS</strong>，没有 PV 和 f-EPSP。</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 3：为什么在 CA1 锥体细胞层记录时 f-EPSP 是“正向缓慢波”，而重叠其上的 PS 却是“较尖锐的负波”？<span class="recall-hint">提示：从“电流汇（sink）”与“电流源（source）”在<button type="button" class="term-chip" data-term="volume-conductor" data-def="容积导体：具有导电特性的脑组织及灌流液空间，细胞局部离子内流汇与外流源在其中建立正负不同的细胞外场电位。主站词卡 · P.64–66。">容积导体</button><sup class="fnref" id="fnref-5"><a href="#fn-5">[5]</a></sup>中的空间分布解释。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：Schaffer 侧支主要与 CA1 锥体细胞<strong>树突</strong>（位于辐射层）形成兴奋性突触。当 f-EPSP 发生时，<code>Na⁺</code> 等正离子在树突处内流（辐射层为电流汇），对应的被动外流补偿主要发生在胞体（锥体细胞层为电流源），因此微电极位于锥体细胞层时会记录到一个正向慢波。而当胞体阈值到达、大量神经元集中产生动作电位（PS）时，<code>Na⁺</code> 涌入转而剧烈发生在<strong>胞体层</strong>本身，此时胞体层变为强电流汇，所以 PS 呈现陡峭锐利的负波！</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>主动回忆 4：制备脑片时强调在 4℃ 左右进行，而记录前却要放在 37℃ 浴槽中孵育 1h，这是否矛盾？<span class="recall-hint">提示：分别思考切片机械/缺氧应激期与突触电生理稳态期的代谢需求。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：完全不矛盾。取脑与切割时脑组织被迫短暂脱离供氧且承受机械牵拉，<code>4℃</code> 低温能急剧降低脑组织耗氧速率与兴奋毒性酶反应，如同给脑细胞披上“保鲜保护衣”减少急性死亡；而切片转移入持续供氧（<code>95% O₂ + 5% CO₂</code>）的浴槽后，需要恢复正常的<button type="button" class="term-chip" data-term="ion-pump" data-def="离子泵：如 Na⁺-K⁺-ATP 酶，依赖氧气与 ATP 消耗维持跨膜离子浓度梯度与正常静息电位。主站词卡 · P.123–125。">离子泵</button><sup class="fnref" id="fnref-6"><a href="#fn-6">[6]</a></sup>（<code>Na⁺-K⁺</code> 泵）活性、膜电位与突触囊泡循环功能，因此在 <code>37℃</code> 生理体温下孵育 <code>1h</code> 才能迎来最佳的<button type="button" class="term-chip" data-term="synaptic-transmission" data-def="突触传递：动作电位到达突触前末梢触发递质释放，跨越突触间隙引起突触后膜产生 f-EPSP 的电—化学—电过程。主站词卡 · P.125。">突触传递</button><sup class="fnref" id="fnref-7"><a href="#fn-7">[7]</a></sup>状态。</p></div></details>
+<h2 id="sec-11-参考来源">参考来源</h2>
+<ul><li>刘少金、胡祁生 主编：《生理学实验指导》，武汉大学出版社，2001 年 9 月第 1 版第 1 次印刷：第十二章 实验六十《离体海马诱发场电位》（P.123–125，撰稿：胡祁生、王勇）。</li><li>关联章节：第十二章实验五十八《神经元放电活动观察》（P.120–122）。</li><li><strong><span class="tbd-badge">待核对原书</span>项</strong>：P.123–124 原书将人工脑脊液缩写印作 <strong><code>ASCF</code></strong>（标准英文缩写应为 <code>ACSF</code>），且未在本节给出各无机盐详细克数配方；P.123 染料印作 <code>膀胺天蓝</code>（标准译名“磅胺天蓝/滂胺天蓝”）；P.125 原书将 <code>PS</code> 中文写作“群体后电位”，现代标准常译“群体峰电位”（population spike）；原书图 12-13 中齿状回部位标作 <strong><code>AD</code></strong>（标准英文多作 <code>DG</code>，疑为旧标法或印刷误排）。</li></ul>
+          <section class="footnotes-section"><h2 id="sec-footnotes">注释</h2><ol class="footnotes-list"><li id="fn-1"><strong>玻璃微电极</strong>：内充导电盐溶液（本实验为含 <code>2% 膀胺天蓝</code> 的 <code>5% NaCl</code>）、尖端 <code>1～2μm</code> 的高阻细胞外记录电极。<a href="../../index.html#term-glass-microelectrode">主站词卡</a> · P.121、P.123。 <a class="fn-back" href="#fnref-1" title="返回正文">↩</a></li><li id="fn-2"><strong>海马诱发场电位</strong>：在离体海马脑片 CA1 区经刺激传入或传出纤维引导到的神经元群同步综合电活动。<a href="../../index.html#term-hippocampal-fp">主站词卡</a> · P.123–125。 <a class="fn-back" href="#fnref-2" title="返回正文">↩</a></li><li id="fn-3"><strong>Schaffer 侧支</strong>：由海马 CA3 区锥体细胞轴突发出、投射至 CA1 区锥体细胞树突（辐射层）的经典谷氨酸能传入纤维。<a href="../../index.html#term-schaffer-collateral">主站词卡</a> · P.124。 <a class="fn-back" href="#fnref-3" title="返回正文">↩</a></li><li id="fn-4"><strong>刺激伪迹</strong>：电刺激电流经灌流液或组织容积导体瞬间窜入记录电极所产生的窄尖干扰偏转。<a href="../../index.html#term-stimulus-artifact">主站词卡</a> · P.44、P.125。 <a class="fn-back" href="#fnref-4" title="返回正文">↩</a></li><li id="fn-5"><strong>容积导体</strong>：具有导电特性的脑组织及灌流液空间，细胞局部离子内流汇与外流源在其中建立正负不同的细胞外场电位。<a href="../../index.html#term-volume-conductor">主站词卡</a> · P.64–66。 <a class="fn-back" href="#fnref-5" title="返回正文">↩</a></li><li id="fn-6"><strong>离子泵</strong>：如 <code>Na⁺-K⁺-ATP</code> 酶，依赖氧气与 ATP 消耗维持跨膜离子浓度梯度与正常静息电位。<a href="../../index.html#term-ion-pump">主站词卡</a> · P.123–125。 <a class="fn-back" href="#fnref-6" title="返回正文">↩</a></li><li id="fn-7"><strong>突触传递</strong>：动作电位到达突触前末梢触发递质释放，跨越突触间隙引起突触后膜产生 f-EPSP 的电—化学—电过程。<a href="../../index.html#term-synaptic-transmission">主站词卡</a> · P.125。 <a class="fn-back" href="#fnref-7" title="返回正文">↩</a></li><li id="fn-8"><strong>动作电位</strong>：可兴奋细胞膜去极化达阈后产生的全或无扩布电位脉冲，海马 CA1 众多锥体细胞同步动作电位在胞外叠加即群体峰电位（PS）。<a href="../../index.html#term-action-potential">主站词卡</a> · P.44、P.125。 <a class="fn-back" href="#fnref-8" title="返回正文">↩</a></li></ol></section>
+        </article>
+
+        <nav class="article-nav" aria-label="实验顺序导航">
+          <a class="nav-card prev" href="../exp59-ecog-epileptiform/index.html"><span class="nav-label">← 上一个实验</span><span class="nav-title">实验五十九 皮层脑电及痫样放电的动物模型</span></a>
+          <a class="nav-card next" href="../exp61-autonomic-neurotransmitter/index.html"><span class="nav-label">下一个实验 →</span><span class="nav-title">实验六十一 自主神经递质的释放</span></a>
+          <a class="nav-back-home" href="../../index.html#exp-60">← 返回主站原位置（实验六十）</a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <!-- Term Drawer -->
+  <aside id="term-drawer" class="term-drawer" role="dialog" aria-modal="false" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <div>
+        <span id="drawer-cat" class="term-cat-badge term-cat-mechanism">生理机制与反射</span>
+        <h3 id="drawer-title" class="drawer-title">术语</h3>
+      </div>
+      <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭术语卡片">×</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <span class="exp-page-ref">按 Esc 关闭</span>
+      <a id="drawer-jump" class="enter-link" href="../../index.html#glossary-section">跳转主站术语卡片 →</a>
+    </div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div id="fig-lightbox" class="fig-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="配图放大预览">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="关闭预览">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div id="lightbox-cap" class="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <script>window.EXP_PAGE = {"id": "exp-60", "slug": "exp60-hippocampal-field-potential", "zhNo": "实验六十", "title": "离体海马诱发场电位"};</script>
+  <script src="../../data.js"></script>
+  <script src="../../subsite.js"></script>
+</body>
+</html>

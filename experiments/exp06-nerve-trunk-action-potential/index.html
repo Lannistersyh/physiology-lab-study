@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-font="16">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>实验六 神经干的动作电位 · 《生理学实验指导》精读</title>
+  <meta name="description" content="原书第四章 · 实验六 · P.44–45 · 神经干的动作电位 深度精读讲义，含核心原理、交互式操作清单、预期曲线与主动回忆思考题。">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../subsite.css">
+</head>
+<body>
+  <div class="read-progress-track" aria-hidden="true"><div id="read-progress-fill" class="read-progress-fill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#exp-06">
+        <span class="brand-mark">生</span>
+        <span>
+          实验六 · 精读页
+          <span class="brand-sub">原书第四章 · 实验六 · P.44–45</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="子站导航">
+        <a href="../../index.html#exp-06">← 返回主站原位置</a>
+        <a href="../../index.html#quick-ref-section">配方速查</a>
+        <a href="../../index.html#glossary-section">术语词典</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="seg-btn" data-focus-toggle style="border:1px solid var(--border);background:var(--surface-2);">专注模式</button>
+        <div class="seg-group" role="group" aria-label="护眼主题切换">
+          <button type="button" class="seg-btn active" data-theme-btn="paper">纸感</button>
+          <button type="button" class="seg-btn" data-theme-btn="light">纯白</button>
+          <button type="button" class="seg-btn" data-theme-btn="dark">暗色</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="字号切换">
+          <button type="button" class="seg-btn active" data-font-btn="16">16</button>
+          <button type="button" class="seg-btn" data-font-btn="18">18</button>
+          <button type="button" class="seg-btn" data-font-btn="20">20</button>
+        </div>
+        <div class="progress-pill">
+          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="subsite-shell">
+    <aside class="subsite-toc" aria-label="本页目录">
+      <div class="toc-title"><span>本页目录</span></div>
+      <ul class="toc-list">
+        <li><a class="toc-h2" href="#sec-1-实验核心导读">实验核心导读</a></li>
+<li><a class="toc-h2" href="#sec-2-引言-从双相波形到神经电生理诊断">引言：从双相波形到神经电生理诊断</a></li>
+<li><a class="toc-h2" href="#sec-3-一-核心生理学原理">一、核心生理学原理</a></li>
+<li><a class="toc-h3" href="#sec-4-1-细胞外引导-兴奋区负电位与双相-单相波形">1. 细胞外引导：兴奋区负电位与双相、单相波形</a></li>
+<li><a class="toc-h3" href="#sec-5-2-单纤维-全或无-与神经干-分级幅值">2. 单纤维“全或无”与神经干“分级幅值”</a></li>
+<li><a class="toc-h3" href="#sec-6-3-夹伤阻滞与极性约定说明">3. 夹伤阻滞与极性约定说明</a></li>
+<li><a class="toc-h2" href="#sec-7-二-实验前准备-器材与-d-951-参数">二、实验前准备：器材与 D-951 参数</a></li>
+<li><a class="toc-h2" href="#sec-8-三-手术与操作全流程拆解">三、手术与操作全流程拆解</a></li>
+<li><a class="toc-h2" href="#sec-9-四-观察项目-预期曲线与机制解读">四、观察项目、预期曲线与机制解读</a></li>
+<li><a class="toc-h2" href="#sec-10-五-常见失败现象与排错对照">五、常见失败现象与排错对照</a></li>
+<li><a class="toc-h2" href="#sec-11-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</a></li>
+<li><a class="toc-h2" href="#sec-12-参考来源">参考来源</a></li>
+<li><a class="toc-h2" href="#sec-footnotes">注释</a></li>
+      </ul>
+      <div class="toc-footer-actions">
+        <button type="button" class="toc-action-btn" data-focus-toggle>切换专注模式</button>
+        <button type="button" class="toc-action-btn" onclick="window.print()">打印实验预习单</button>
+        <a class="toc-action-btn" href="../../index.html#exp-06">← 返回主站目录</a>
+      </div>
+    </aside>
+
+    <main class="reader-card">
+      <div class="reader-inner">
+        <button type="button" id="mobile-toc-btn" class="toc-action-btn mobile-toc-toggle">☰ 展开本页目录</button>
+        <div id="mobile-toc-panel" class="mobile-toc-panel">
+          <ul class="toc-list"><li><a class="toc-h2" href="#sec-1-实验核心导读">实验核心导读</a></li>
+<li><a class="toc-h2" href="#sec-2-引言-从双相波形到神经电生理诊断">引言：从双相波形到神经电生理诊断</a></li>
+<li><a class="toc-h2" href="#sec-3-一-核心生理学原理">一、核心生理学原理</a></li>
+<li><a class="toc-h3" href="#sec-4-1-细胞外引导-兴奋区负电位与双相-单相波形">1. 细胞外引导：兴奋区负电位与双相、单相波形</a></li>
+<li><a class="toc-h3" href="#sec-5-2-单纤维-全或无-与神经干-分级幅值">2. 单纤维“全或无”与神经干“分级幅值”</a></li>
+<li><a class="toc-h3" href="#sec-6-3-夹伤阻滞与极性约定说明">3. 夹伤阻滞与极性约定说明</a></li>
+<li><a class="toc-h2" href="#sec-7-二-实验前准备-器材与-d-951-参数">二、实验前准备：器材与 D-951 参数</a></li>
+<li><a class="toc-h2" href="#sec-8-三-手术与操作全流程拆解">三、手术与操作全流程拆解</a></li>
+<li><a class="toc-h2" href="#sec-9-四-观察项目-预期曲线与机制解读">四、观察项目、预期曲线与机制解读</a></li>
+<li><a class="toc-h2" href="#sec-10-五-常见失败现象与排错对照">五、常见失败现象与排错对照</a></li>
+<li><a class="toc-h2" href="#sec-11-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</a></li>
+<li><a class="toc-h2" href="#sec-12-参考来源">参考来源</a></li>
+<li><a class="toc-h2" href="#sec-footnotes">注释</a></li></ul>
+        </div>
+
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../../index.html">主站总览</a>
+          <span class="crumb-sep">/</span>
+          <a href="../../index.html#exp-06">神经与肌肉生理</a>
+          <span class="crumb-sep">/</span>
+          <span>实验六</span>
+        </nav>
+
+        <div class="article-eyebrow">
+          <span class="eyebrow-chip" style="color:#1a73e8;background:color-mix(in srgb, #1a73e8 12%, transparent);">实验六 · 神经肌肉</span>
+          <span class="eyebrow-ref">原书第四章 · 实验六 · P.44–45</span>
+          <span class="meta-tag stars" title="难度 3/5">★★★☆☆</span>
+        </div>
+
+        <h1 class="article-title">神经干的动作电位</h1>
+
+        <dl class="meta-card">
+          <div class="meta-item"><dt>原书溯源</dt><dd>原书第四章 · 实验六 · P.44–45</dd></div>
+          <div class="meta-item"><dt>实验对象 / 标本</dt><dd>蟾蜍或蛙（两栖类）</dd></div>
+          <div class="meta-item"><dt>麻醉与固定要点</dt><dd>俯位经枕骨大孔捣毁脑脊髓（双毁髓）</dd></div>
+          <div class="meta-item"><dt>核心仪器</dt><dd>蛙类手术器械一套（含粗剪刀、镊子等）、神经标本盒（屏蔽盒）、电子刺激器、D-951 微机化实验教学系统、培养皿、玻璃分针、刺蛙针、蛙板、大头针、烧杯、结扎线、棉球、滤纸片</dd></div>
+          <div class="meta-item"><dt>关键试剂与生理溶液</dt><dd>任氏液（NaCl 6.5g、KCl 0.14g、CaCl₂ 0.12g、NaHCO₃ 0.2g、NaH₂PO₄ 0.01g，蒸馏水至 1000ml；另可加葡萄糖 2.0g）</dd></div>
+          <div class="meta-item"><dt>建议预习与实验耗时</dt><dd>约 2 学时</dd></div>
+        </dl>
+
+        <div class="reader-status-row">
+          <span><strong>学习状态追踪</strong>（自动同步至主站进度条）：</span>
+          <div class="status-toggle" role="group" aria-label="切换本实验学习状态">
+            <button type="button" class="st-btn" data-st="todo">未学</button>
+            <button type="button" class="st-btn" data-st="reading">精读中</button>
+            <button type="button" class="st-btn" data-st="mastered">已掌握</button>
+          </div>
+        </div>
+
+        <article class="prose">
+          <h2 id="sec-1-实验核心导读">实验核心导读</h2>
+<p>本实验是从宏观肌肉收缩迈向细胞外电生理记录的关键跃迁。核心任务是无创分离蟾蜍或蛙的坐骨神经干，平搭于神经标本屏蔽盒电极上，用 D-951 微机化实验教学系统引导双相复合动作电位；继而夹伤两引导电极间神经干，观察第二相消失并转为单相动作电位；最后梯度增强刺激强度，记录幅值变化规律。所得波形直观呈现神经兴奋传导的客观电标志，并为实验七测定传导速度及后续诱发电位实验奠定基础。</p>
+<figure class="hero-figure"><img src="assets/hero.jpg" alt="实验六 · 暗室神经屏蔽玻璃箱与柔和发光的示波玻璃荧光屏（教学氛围插画）" loading="lazy"><figcaption>实验六 · 暗室神经屏蔽玻璃箱与柔和发光的示波玻璃荧光屏（教学氛围插画），非写实解剖图</figcaption></figure>
+<h2 id="sec-2-引言-从双相波形到神经电生理诊断">引言：从双相波形到神经电生理诊断</h2>
+<p>20 世纪 20 年代，厄兰格（Erlanger）与加瑟（Gasser）用阴极射线示波器在离体蛙坐骨神经干上首次记录到多峰复合动作电位，揭示不同直径与髓鞘厚度神经纤维（如粗有髓与细无髓成分）在兴奋阈值和传导速度上的显著差异，于 1944 年共享诺贝尔生理学或医学奖。这一技术至今仍是临床神经传导速度测定与神经电图的原型：临床上脱髓鞘病变常表现为潜伏期延长与传导减慢，轴索损伤则多表现为复合电位幅值降低，可辅助诊断腕管综合征、糖尿病周围神经病变及吉兰-巴雷综合征。本实验引导的<button type="button" class="term-chip" data-term="compound-ap" data-def="神经干动作电位：混合神经干受阈上刺激产生的复合动作电位。参见 神经干动作电位词卡 · 原书 P.44。">神经干动作电位</button><sup class="fnref" id="fnref-1"><a href="#fn-1">[1]</a></sup>，正是上述现代诊断方法的经典教学模型。</p>
+<h2 id="sec-3-一-核心生理学原理">一、核心生理学原理</h2>
+<h3 id="sec-4-1-细胞外引导-兴奋区负电位与双相-单相波形">1. 细胞外引导：兴奋区负电位与双相、单相波形</h3>
+<blockquote><p><strong>生活类比</strong>：把坐骨神经干想成体育场的一条观众席通道，引导电极 <code>R₁</code> 和 <code>R₂</code> 是前后两台“差分计票机”，显示“前排起立人数减后排起立人数”。人浪自左向右涌过时，先掀翻 <code>R₁</code> 令指针正向偏转；离开 <code>R₁</code> 归零后又抵达 <code>R₂</code>，指针反向偏转。若提前封闭通道中段，人浪到不了 <code>R₂</code>，仪表便只剩一次单向偏转。</p></blockquote>
+<p><strong>回到标准生理学机制</strong>：神经纤维兴奋部位相对未兴奋部位呈负电位（原书 P.44）。刺激达阈引发 <code>Na⁺</code> 内流去极化后，兴奋区细胞外带负电，借表面薄层<button type="button" class="term-chip" data-term="ringer-solution" data-def="任氏液：两栖类等渗缓冲盐液（NaCl 6.5g、KCl 0.14g、CaCl₂ 0.12g、NaHCO₃ 0.2g、NaH₂PO₄ 0.01g，水至 1000ml）。参见 任氏液词卡 · 原书 P.22–23。">任氏液</button><sup class="fnref" id="fnref-2"><a href="#fn-2">[2]</a></sup>构成微型<button type="button" class="term-chip" data-term="volume-conductor" data-def="容积导体：可传导电流的湿润组织或电解质液膜介质。参见 容积导体词卡 · 原书 P.44。">容积导体</button><sup class="fnref" id="fnref-3"><a href="#fn-3">[3]</a></sup>与局部电流环路。兴奋波以一定<button type="button" class="term-chip" data-term="conduction-velocity" data-def="兴奋传导速度：动作电位沿神经纤维单位时间传导的距离。参见 兴奋传导速度词卡 · 原书 P.46。">兴奋传导速度</button><sup class="fnref" id="fnref-4"><a href="#fn-4">[4]</a></sup>先后经过 <code>R₁</code> 与 <code>R₂</code>，差分放大器即检出方向相反的双相复合动作电位；已兴奋膜区随即进入<button type="button" class="term-chip" data-term="effective-refractory-period" data-def="有效不应期：兴奋后不能再次产生动作电位的时期，保障单向传导。参见 有效不应期词卡。">有效不应期</button><sup class="fnref" id="fnref-5"><a href="#fn-5">[5]</a></sup>，避免逆向折返。若在 <code>R₁</code>、<code>R₂</code> 间用镊子夹伤神经干，受损处形成传导阻滞，兴奋无法传至 <code>R₂</code>，第二相消失而呈现<strong>单相动作电位</strong>。</p>
+<figure class="svg-figure">
+  <div class="svg-stage">
+    <svg viewBox="0 0 680 240" width="680" height="240" role="img" aria-label="神经标本屏蔽盒双极引导电极布置与双相单相动作电位波形对比示意图">
+      <rect x="0" y="0" width="680" height="240" rx="12" fill="var(--surface-2)"/>
+      <rect x="18" y="16" width="318" height="208" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.2"/>
+      <text x="34" y="38" font-size="12.5" fill="var(--text)" font-weight="700">神经标本屏蔽盒：细胞外引导布置</text>
+      <rect x="52" y="54" width="66" height="20" rx="4" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.2"/>
+      <text x="61" y="68" font-size="10.5" fill="var(--amber-text)" font-weight="600">刺激输出</text>
+      <line x1="72" y1="74" x2="72" y2="122" stroke="var(--text-muted)" stroke-width="2"/>
+      <line x1="100" y1="74" x2="100" y2="122" stroke="var(--amber)" stroke-width="2"/>
+      <text x="56" y="96" font-size="10.5" fill="var(--text-muted)" font-weight="600">S⁺</text>
+      <text x="105" y="96" font-size="10.5" fill="var(--amber-text)" font-weight="600">S⁻</text>
+      <rect x="206" y="54" width="62" height="20" rx="4" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.2"/>
+      <text x="218" y="68" font-size="10.5" fill="var(--blue-text)" font-weight="600">1 通道</text>
+      <line x1="198" y1="64" x2="206" y2="64" stroke="var(--blue)" stroke-width="2"/>
+      <line x1="268" y1="64" x2="276" y2="64" stroke="var(--blue)" stroke-width="2"/>
+      <line x1="198" y1="64" x2="198" y2="122" stroke="var(--blue)" stroke-width="2"/>
+      <line x1="276" y1="64" x2="276" y2="122" stroke="var(--blue)" stroke-width="2"/>
+      <text x="180" y="96" font-size="10.5" fill="var(--blue-text)" font-weight="700">R₁</text>
+      <text x="282" y="96" font-size="10.5" fill="var(--blue-text)" font-weight="700">R₂</text>
+      <line x1="118" y1="110" x2="180" y2="110" stroke="var(--amber)" stroke-width="2" marker-end="url(#apArrAmber)"/>
+      <text x="124" y="103" font-size="10" fill="var(--amber-text)" font-weight="600">兴奋传导</text>
+      <rect x="44" y="122" width="268" height="18" rx="9" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.5"/>
+      <rect x="184" y="122" width="28" height="18" rx="4" fill="var(--blue)" fill-opacity="0.28"/>
+      <text x="195" y="135" font-size="13" fill="var(--blue-text)" font-weight="700">−</text>
+      <text x="271" y="135" font-size="12" fill="var(--text-muted)" font-weight="700">+</text>
+      <line x1="237" y1="117" x2="237" y2="146" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <path d="M 231 125 L 243 137 M 243 125 L 231 137" stroke="var(--red)" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="206" y="160" font-size="10" fill="var(--red-text)" font-weight="600">镊子夹伤阻滞处</text>
+      <text x="36" y="182" font-size="10.5" fill="var(--text)">坐骨神经干（表层薄液膜构成容积导体）</text>
+      <text x="36" y="204" font-size="10" fill="var(--text-muted)">兴奋区(−) 相对未兴奋区(+) 呈负电位差</text>
+      <rect x="352" y="16" width="310" height="208" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.2"/>
+      <text x="368" y="38" font-size="12.5" fill="var(--text)" font-weight="700">示波波形：双相与夹伤单相</text>
+      <line x1="382" y1="54" x2="382" y2="192" stroke="var(--text-muted)" stroke-width="1.2"/>
+      <line x1="382" y1="128" x2="646" y2="128" stroke="var(--border-strong)" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="390" y="61" font-size="10" fill="var(--text-muted)">R₁负向上</text>
+      <text x="588" y="210" font-size="10" fill="var(--text-muted)">时间 (ms)</text>
+      <line x1="566" y1="56" x2="590" y2="56" stroke="var(--blue)" stroke-width="2.5"/>
+      <text x="596" y="60" font-size="10" fill="var(--blue-text)" font-weight="600">双相 AP</text>
+      <line x1="566" y1="73" x2="590" y2="73" stroke="var(--red)" stroke-width="2.2" stroke-dasharray="5,3"/>
+      <text x="596" y="77" font-size="10" fill="var(--red-text)" font-weight="600">单相 AP</text>
+      <path d="M 382 128 L 402 128 L 405 98 L 408 144 L 411 128" fill="none" stroke="var(--amber)" stroke-width="2"/>
+      <text x="391" y="159" font-size="10" fill="var(--amber-text)" font-weight="600">伪迹</text>
+      <line x1="408" y1="172" x2="446" y2="172" stroke="var(--text-muted)" stroke-width="1.2" marker-end="url(#apArrMuted)"/>
+      <text x="411" y="187" font-size="10" fill="var(--text-muted)">潜伏期</text>
+      <path d="M 411 128 L 446 128 C 460 128 468 68 482 68 C 496 68 504 108 518 128 C 534 150 546 168 564 168 C 584 168 598 134 620 128 L 644 128" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 446 128 C 460 128 468 74 482 74 C 496 74 506 116 524 128 L 644 128" fill="none" stroke="var(--red)" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+      <text x="466" y="57" font-size="10.5" fill="var(--blue-text)" font-weight="600">第一相</text>
+      <text x="524" y="186" font-size="10" fill="var(--blue-text)" font-weight="600">第二相（幅略小）</text>
+      <text x="536" y="114" font-size="10" fill="var(--red-text)" font-weight="600">夹伤后第二相消失</text>
+      <defs>
+        <marker id="apArrAmber" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+          <path d="M0,1 L6,3.5 L0,6 Z" fill="var(--amber)"/>
+        </marker>
+        <marker id="apArrMuted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+          <path d="M0,1 L5,3 L0,5 Z" fill="var(--text-muted)"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+  <figcaption>图 6-1：双极引导布置与双相、夹伤单相复合动作电位对比（教学示意曲线/结构图，纵轴按 R₁ 负电位向上绘制，实测值以原书为准）。</figcaption>
+</figure>
+<h3 id="sec-5-2-单纤维-全或无-与神经干-分级幅值">2. 单纤维“全或无”与神经干“分级幅值”</h3>
+<blockquote><p><strong>生活类比</strong>：合唱团每名团员只有“闭嘴”和“全音量唱出”两档；但指挥手势由轻到重时，门槛低的团员先开口，其余陆续加入，整体响度便随强度攀升直至全员齐唱。</p></blockquote>
+<p><strong>回到标准生理学机制</strong>：坐骨神经干含阈值各异的多种纤维（原书 P.44），通常粗有髓纤维兴奋阈值较低、传导较快，细纤维及无髓纤维阈值较高、传导较慢。单根神经纤维动作电位确遵循“全或无”定律，但细胞外复合电位反映群体电活动总和：低于<button type="button" class="term-chip" data-term="threshold-stimulus" data-def="阈刺激：刚能引起最易兴奋纤维产生兴奋的最小刺激强度。参见 阈刺激词卡 · 原书 P.35。">阈刺激</button><sup class="fnref" id="fnref-6"><a href="#fn-6">[6]</a></sup>无波形；刚达阈时少数低阈值纤维率先放电出现小波；随<button type="button" class="term-chip" data-term="suprathreshold-stimulus" data-def="阈上刺激：强于阈刺激但低于最大刺激、可募集更多纤维放电的刺激。参见 阈上刺激词卡。">阈上刺激</button><sup class="fnref" id="fnref-7"><a href="#fn-7">[7]</a></sup>增强，被募集的纤维增多，幅值逐步增大；达<button type="button" class="term-chip" data-term="maximal-stimulus" data-def="最大刺激：使神经干全部可兴奋纤维同时兴奋的最小刺激强度。参见 最大刺激词卡。">最大刺激</button><sup class="fnref" id="fnref-8"><a href="#fn-8">[8]</a></sup>后全部可兴奋纤维均同步兴奋，此后继续增加刺激强度，幅值进入平台期不再升高。</p>
+<h3 id="sec-6-3-夹伤阻滞与极性约定说明">3. 夹伤阻滞与极性约定说明</h3>
+<p>两极引导记录中，第一相与第二相的“向上”或“向下”取决于放大器正负输入端接线与软件极性约定，并非固定不变；原书 P.44 仅强调“兴奋部位相对未兴奋部位呈负电位”，故 <code>图 6-1</code> 显式标明 <code>R₁负向上</code> 仅作教学示意。此外，在 <code>R₁</code> 与 <code>R₂</code> 之间夹伤神经干会破坏细胞膜完整性并造成局部去极化传导阻滞，阻断兴奋波向 <code>R₂</code> 扩布，因而第二相消失而保留第一相；这与直接将电极接反或仅轻压外膜有着本质区别。</p>
+<figure class="svg-figure">
+  <div class="svg-stage">
+    <svg viewBox="0 0 680 210" width="680" height="210" role="img" aria-label="刺激强度与坐骨神经干复合动作电位幅值关系示意图">
+      <rect x="0" y="0" width="680" height="210" rx="12" fill="var(--surface-2)"/>
+      <rect x="24" y="16" width="632" height="178" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.2"/>
+      <rect x="92" y="34" width="96" height="122" fill="var(--surface-2)" fill-opacity="0.7"/>
+      <rect x="448" y="34" width="164" height="122" fill="var(--green-soft)" fill-opacity="0.45"/>
+      <line x1="92" y1="30" x2="92" y2="156" stroke="var(--text-muted)" stroke-width="1.4"/>
+      <line x1="92" y1="156" x2="616" y2="156" stroke="var(--text-muted)" stroke-width="1.4"/>
+      <text x="38" y="42" font-size="10.5" fill="var(--text-muted)">幅值</text>
+      <text x="536" y="182" font-size="10.5" fill="var(--text-muted)">刺激强度递增 →</text>
+      <line x1="188" y1="34" x2="188" y2="156" stroke="var(--green)" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <line x1="448" y1="34" x2="448" y2="156" stroke="var(--amber)" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="114" y="146" font-size="10" fill="var(--text-muted)">阈下无反应</text>
+      <text x="166" y="176" font-size="10.5" fill="var(--green-text)" font-weight="600">阈刺激</text>
+      <text x="278" y="176" font-size="10.5" fill="var(--blue-text)" font-weight="600">阈上刺激募集区</text>
+      <text x="424" y="176" font-size="10.5" fill="var(--amber-text)" font-weight="600">最大刺激</text>
+      <text x="498" y="49" font-size="10" fill="var(--green-text)" font-weight="600">全部纤维兴奋平台</text>
+      <path d="M 92 156 L 188 156 C 218 156 236 132 276 106 C 322 76 376 58 448 58 L 608 58" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 92 156 L 266 156 L 266 108 L 608 108" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="6,4"/>
+      <text x="342" y="51" font-size="10.5" fill="var(--blue-text)" font-weight="600">神经干复合 AP（分级增大）</text>
+      <text x="366" y="125" font-size="10.5" fill="var(--red-text)" font-weight="600">单根纤维（“全或无”跃变示意）</text>
+    </svg>
+  </div>
+  <figcaption>图 6-2：刺激强度与复合动作电位幅值关系示意，虚线对照单纤维“全或无”跃变（教学示意曲线）。</figcaption>
+</figure>
+<h2 id="sec-7-二-实验前准备-器材与-d-951-参数">二、实验前准备：器材与 D-951 参数</h2>
+<p>据原书 P.44–45 并对照总论（P.11–13、P.22–23），清点器材与程控参数如下：</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>类别</th><th>原书器材 / 试剂</th><th>用途与要点</th></tr></thead><tbody><tr><td>对象</td><td>蟾蜍或蛙</td><td>健康活跃；避开耳后腺</td></tr><tr><td>解剖</td><td>蛙类手术器械（含粗剪刀、镊子）、刺蛙针、蛙板、大头针、结扎线、<button type="button" class="term-chip" data-term="glass-dissecting-needle" data-def="玻璃分针：圆钝绝缘玻璃棒，专用于无创分离神经。参见 玻璃分针词卡 · 原书 P.20。">玻璃分针</button><sup class="fnref" id="fnref-9"><a href="#fn-9">[9]</a></sup></td><td>毁髓、剥皮与钝性分离；暴露神经禁用金属夹持</td></tr><tr><td>仪器</td><td>神经标本盒（屏蔽盒）、电子刺激器、D-951 微机化实验教学系统</td><td>电极多为同种金属或<button type="button" class="term-chip" data-term="ag-agcl-electrode" data-def="氯化银电极：低极化稳定记录电极，须配对使用同种金属。参见 氯化银电极词卡 · 原书 P.11–12。">氯化银电极</button><sup class="fnref" id="fnref-10"><a href="#fn-10">[10]</a></sup>（原书未注明材质）</td></tr><tr><td>耗材</td><td>任氏液（配方见表 2-2 P.22–23）、培养皿、烧杯、棉球、滤纸片</td><td>保湿与擦电极；多余液膜须吸除防短路</td></tr></tbody></table></div>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>D-951 参数</th><th>实验六正文（P.45）</th><th>表 2-1 速查（P.11–13）</th><th>核对提示</th></tr></thead><tbody><tr><td>模块图标</td><td><code>“神经干 AP 记”</code>（<span class="tbd-badge">待核对原书</span>）</td><td>—</td><td>疑为“AP 记录”简称</td></tr><tr><td>接线</td><td>记录电极 → <code>1 通道</code>；刺激电极 → <code>刺激输出</code></td><td>配对电极须同种金属</td><td>主机外壳接地防干扰</td></tr><tr><td>增益 / 滤波</td><td><code>200</code> / <code>10kHz</code></td><td><code>200</code> / <code>10kHz</code></td><td>两处一致</td></tr><tr><td>时间常数</td><td><code>0.05s</code></td><td><code>0.001s</code>（<span class="tbd-badge">待核对原书</span>）</td><td>两处有差异，以现场默认核定</td></tr><tr><td>采样频率/周期</td><td><code>20 000～50 000</code>（未印单位，<span class="tbd-badge">待核对原书</span>）</td><td>周期 <code>0.03ms</code>（≈<code>33.3kHz</code>）</td><td>常规单位为 <code>Hz</code></td></tr><tr><td>控制热键</td><td><code>t</code> 触发、<code>Enter</code> 刺激扫描、<code>空格键</code> 退出</td><td>—</td><td>测量与打印按屏显菜单</td></tr></tbody></table></div>
+<p><strong>任氏液配制提示（原书表 2-2 P.22–23）</strong>：每 <code>1000ml</code> 蒸馏水含 <code>NaCl 6.5g</code>、<code>KCl 0.14g</code>、<code>CaCl₂ 0.12g</code>、<code>NaHCO₃ 0.2g</code>、<code>NaH₂PO₄ 0.01g</code>（可加葡萄糖 <code>2.0g</code>）。由浓缩基础液稀释时，<code>CaCl₂</code> 须在其他成分混匀加水后边搅拌边逐滴加入，以免析出钙盐沉淀；含葡萄糖的任氏液须临用现配，不宜久置。</p>
+<h2 id="sec-8-三-手术与操作全流程拆解">三、手术与操作全流程拆解</h2>
+<p>按原书 P.44–45 拆解为 9 个微步骤：</p>
+<div class="checklist-box"><div class="checklist-meta"><span class="chk-count">已完成 0 / 9 步</span><button type="button" class="checklist-reset">清空勾选</button></div><ul class="chk-list"><li><label class="chk-item"><input type="checkbox" data-chk="step-1"><span class="chk-text"><strong>俯位捣毁脑脊髓（图 4-12）</strong>：左手持蛙使腹面朝掌心，食指轻压鼻尖迫头前屈。右手持刺蛙针自枕骨大孔刺入颅腔搅动毁脑；退回枕骨大孔不拔出，针尖转 <code>180°</code> 插入椎管（有逐格推进感）毁脊髓。标志：四肢肌紧张消失并常伴尿失禁；若仍乱动需补毁。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-2"><span class="chk-text"><strong>剪除上部躯干及内脏</strong>：在骶髂关节水平以上 <code>0.5～1cm</code> 用粗剪刀剪断脊柱。左手捏脊柱下断端（护住腹侧坐骨神经），使头和内脏下垂，粗剪刀剔除内脏与头脑部。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-3"><span class="chk-text"><strong>剥皮、分半与清洗</strong>：环剪肛周皮肤，向下拉掉全部后肢皮肤。沿耻骨联合正中线剪为两半（避开坐骨神经），浸入任氏液烧杯；<strong>洗净用过器械并洗手</strong>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-4"><span class="chk-text"><strong>游离腹侧近端</strong>：半肢腹侧向上固定于蛙板，沿脊柱两侧用玻璃分针分离坐骨神经，靠脊柱处穿线、结扎并剪断，轻提结扎线剪去分支。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-5"><span class="chk-text"><strong>游离大腿段至腘窝（图 4-13）</strong>：背侧向上固定，玻璃分针划开梨状肌及结缔组织，循坐骨神经沟钩出神经干（原书图 4-13 示脊柱旁经股三头肌、股二头肌与半膜肌间下行至腓肠肌上方），执线剪断所有分支至腘窝。若坐骨神经干较短或实验要求更长，可继续分离腓神经或胫神经，于靠足部结扎。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-6"><span class="chk-text"><strong>浸泡平衡与铺电极</strong>：将制备好的神经浸泡任氏液数分钟待兴奋性稳定。用浸润任氏液的棉球擦拭神经标本屏蔽盒上全部电极，平搭标本，再用滤纸片吸去标本上过多的任氏液（原书同页注意事项 2 亦写作棉球吸除）。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-7"><span class="chk-text"><strong>连接系统设参数</strong>：记录电极接 <code>1 通道</code>、刺激电极接<code>刺激输出</code>。进 <code>“神经干 AP 记”</code>，设增益 <code>200</code>、滤波 <code>10kHz</code>、时间常数 <code>0.05s</code>、采样频率 <code>20 000～50 000</code>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-8"><span class="chk-text"><strong>采集双相与单相电位</strong>：按 <code>“t”</code> 进入等待，按 <code>“Enter”</code> 刺激扫描；调参数获双相波后，用镊子夹伤两引导电极间神经干，同法获单相波；按空格键退出并测量打印。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-9"><span class="chk-text"><strong>测试强度-幅值关系</strong>：调整刺激器输出，<strong>由弱渐强</strong>记录幅值变化，连续刺激时间不宜过久。</span></label></li></ul></div>
+<div class="callout callout-safety"><div class="callout-title">安全、伦理与避坑红线（原书 P.44–45）</div><ol><li><strong>双毁髓与防毒</strong>：彻底捣毁脑脊髓符合动物伦理；抓握避开耳后腺，剥皮后洗净双手器械以防毒液污染标本或入眼。</li><li><strong>只拨不扯</strong>：钝性分离干净，严禁撕扯或误夹主干；仅记录单相波时夹伤 <code>R₁</code>、<code>R₂</code> 间神经干。</li><li><strong>保湿防短路</strong>：勤滴任氏液维持兴奋性，同时吸去多余液体（正文写滤纸片、注意事项写棉球）防短路；刺激强度渐增避免神经疲劳。</li></ol></div>
+<h2 id="sec-9-四-观察项目-预期曲线与机制解读">四、观察项目、预期曲线与机制解读</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>观察项目与干预</th><th>预期曲线变化</th><th>底层机制</th></tr></thead><tbody><tr><td>1. 双相动作电位（<code>t</code> → <code>Enter</code>）</td><td><button type="button" class="term-chip" data-term="stimulus-artifact" data-def="刺激伪迹：刺激电流瞬时耦合至记录端形成的尖锐偏转。参见 刺激伪迹词卡 · 原书 P.45。">刺激伪迹</button><sup class="fnref" id="fnref-11"><a href="#fn-11">[11]</a></sup>后数毫秒现方向相反、略不对称两相波</td><td>兴奋波依次通过 <code>R₁</code>、<code>R₂</code>，形成反向电位差</td></tr><tr><td>2. 单相动作电位（夹伤 <code>R₁</code>、<code>R₂</code> 间）</td><td>第二相消失，仅剩第一相回基线</td><td>夹伤致传导阻滞，兴奋无法到达 <code>R₂</code></td></tr><tr><td>3. 强度渐增（调刺激器输出）</td><td>阈下无波 → 达阈现小波 → 幅值渐增至平台</td><td>阈值各异的纤维陆续募集，直至全部兴奋</td></tr></tbody></table></div>
+<div class="callout callout-expected"><div class="callout-title">正常波形与四大观测指标</div><p>基线平直无明显 <code>50Hz</code> 交流毛刺，左端先现尖锐短暂的刺激伪迹，数毫秒后出现光滑稳定的双相复合电位；夹伤电极间神经干后第二相须彻底消失。结合原书 P.44 目的要求，建议按下列定义记录四项指标：</p>
+<ul><li><strong>波形</strong>：分辨双相或单相，观察高强度下是否出现快慢纤维分离的次峰；</li><li><strong>潜伏期</strong>：刺激伪迹起点至动作电位起点的时间，主要反映兴奋自刺激点传至 <code>R₁</code> 的耗时；</li><li><strong>幅值</strong>：基线至波峰的电位高度，反映同期兴奋的神经纤维总量；</li><li><strong>时程</strong>：动作电位起点至恢复基线的持续时间，反映群体纤维放电的同步程度。</li></ul></div>
+<h2 id="sec-10-五-常见失败现象与排错对照">五、常见失败现象与排错对照</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>异常现象</th><th>常见原因</th><th>补救与预防</th></tr></thead><tbody><tr><td>仅见伪迹、无动作电位</td><td>刺激未达阈；主干受损或干燥；接线反了</td><td>渐增强度并核对接线；复润或换对侧标本</td></tr><tr><td>幅值骤降、波形平贴基线</td><td>表面或电极架任氏液过多致短路</td><td>用滤纸片或棉球吸除多余液膜，微润即可</td></tr><tr><td>基线叠加工频 <code>50Hz</code> 杂波</td><td>屏蔽盒未盖严、未接地、电极接触差</td><td>合紧盒盖、接地线并确认同种金属电极</td></tr><tr><td>伪迹过宽吞没第一相</td><td>刺激与记录电极过近、脉宽大或液膜漏电</td><td>拉开刺激与 <code>R₁</code> 间距、缩脉宽并吸干积液</td></tr><tr><td>未夹伤即呈单相或第二相极小</td><td><code>R₁</code>–<code>R₂</code> 间误伤，或未贴合 <code>R₂</code></td><td>调整搭接点避开伤处，必要时重制标本</td></tr><tr><td>夹伤后第二相仍残留</td><td>夹伤未透或积液桥连绕过伤处</td><td>再次用力夹扁同一点并吸干周围液膜</td></tr><tr><td>连续刺激后幅值渐降、潜伏期延长</td><td>刺激过强/过久致代谢疲劳，或标本暴露干燥</td><td>暂停刺激并滴加新鲜任氏液静置恢复数分钟</td></tr></tbody></table></div>
+<h2 id="sec-11-六-原书思考题与主动回忆自测">六、原书思考题与主动回忆自测</h2>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>原书思考题 1：双相动作电位的第一相与第二相为何在波形、幅值上不对称？<span class="recall-hint">提示：从速度离散、纤维衰减、相对不应期重叠、电极阻抗及放大器衰减等角度作答。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：</p>
+<ol><li><strong>传导速度离散</strong>：坐骨神经干由粗细不同、传导速度各异的快慢纤维组成。兴奋波由 <code>R₁</code> 向 <code>R₂</code> 推进时，快纤维愈发领先、慢纤维愈发滞后，抵达 <code>R₂</code> 时同步性变差，因而第二相常表现为波宽展宽而峰幅略低。</li><li><strong>局部衰减与部分阻滞</strong>：若 <code>R₁</code>–<code>R₂</code> 间存在轻度牵拉伤、缺液或代谢下降，部分纤维不能顺利传至 <code>R₂</code>，第二相叠加的纤维总数少于第一相。</li><li><strong>后电位与不应期重叠</strong>：两引导电极间距不大时，第一相尚未完全复原而第二相已提前开始，二者发生代数抵消并受复极后电位干扰，破坏左右对称。</li><li><strong>电极阻抗与液膜分流差异</strong>：<code>R₁</code>、<code>R₂</code> 处接触面积与液膜厚度未必一致，且程控放大器时间常数对较缓慢波动会产生衰减，使两相波形与幅值进一步分化。</li></ol></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>原书思考题 2：神经干动作电位的产生符合“全或无”的规律吗？为什么？<span class="recall-hint">提示：务必区分“单根神经纤维”与“混合神经干群体记录”两个层次。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：<strong>不符合</strong>严格意义上的“全或无”规律。组成神经干的<strong>每一根单神经纤维</strong>在受阈上刺激时确实遵循“全或无”——一旦达阈即爆发出幅度固定、不随刺激增强而再增大的动作电位。然而坐骨神经干是大量粗细、髓鞘厚度和兴奋阈值各异的纤维捆绑而成的混合神经干，实验记录到的是群体细胞外电位总和（复合动作电位）。因此在阈强度至最大刺激之间，刺激越强、被募集兴奋的纤维越多，总幅值就越大；直至全部纤维均被激活，幅值才进入平台期不再增加。</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>延伸自测 3：为何既要滴加任氏液保湿，又要用滤纸片/棉球吸去多余液体？<span class="recall-hint">提示：比较离子稳态需求与电极间并联短路电阻这两个相反效应。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：离体神经干外径细小，一旦干燥即发生渗透压失衡与离子浓度紊乱，兴奋性迅速下降乃至失活。但若神经表面形成连续积水膜甚至在盒内积液，高导电的任氏液便会在 <code>R₁</code>、<code>R₂</code>（及刺激电极与记录电极）间构成低阻并联短路通道，大量局部电流直接经液膜分流而绕过放大器输入端，引起幅值骤降、刺激伪迹放大，甚至在夹伤后仍检出漏电波形。因此最佳状态是“微润不滴水”。</p></div></details>
+<details class="recall-card"><summary><span class="recall-q-wrap"><span class="recall-tag">主动回忆</span>延伸自测 4：拉大刺激电极与 <code>R₁</code> 间距时，刺激伪迹与潜伏期如何变化？<span class="recall-hint">提示：比较电场耦合速度与轴突传导速度相差多少数量级。</span></span><span class="recall-caret"></span></summary><div class="recall-body"><p><strong>解析与推理链</strong>：刺激伪迹系刺激电流经容积导体与空间分布电容瞬时耦合至记录端，传播速度近乎光速，故横轴起始位置基本不变（漏电减弱时幅值可略小）。而动作电位依赖局部电流沿轴突逐段扩布，两栖类坐骨神经纤维传导速度通常仅为每秒数十米，因此间距拉大后兴奋抵达 <code>R₁</code> 的耗时增加，表现为<strong>潜伏期延长</strong>、动作电位整体右移并更易与伪迹分离；测出不同距离下的潜伏期差（<code>Δs / Δt</code>），正是实验七测定兴奋传导速度的核心方法。</p></div></details>
+<h2 id="sec-12-参考来源">参考来源</h2>
+<ul><li>刘少金、胡祁生 主编：《生理学实验指导》，武汉大学出版社，2001 年 9 月第 1 版第 1 次印刷：第四章 实验六《神经干的动作电位》（原书 P.44–45，撰稿：董峰）。</li><li>关联总论：第二章表 2-1（P.11–13）、表 2-2（P.22–23）。</li><li><strong><code>待核对原书</code> 备注</strong>：① P.45 印作 <code>“神经干 AP 记”</code>（疑简称“记录”）；② P.45 <code>时间常数：0.05s</code> 与表 2-1 <code>0.001s</code> 不一致；③ P.45 <code>采样频率：20 000～50 000</code> 未印单位（常规为 <code>Hz</code>）；④ 正文写“滤纸片”吸水而注意事项写“棉球”；⑤ 原书未注明电极材质，氯化银电极系常规补充。</li></ul>
+          <section class="footnotes-section"><h2 id="sec-footnotes">注释</h2><ol class="footnotes-list"><li id="fn-1"><strong>神经干动作电位</strong>：混合神经干受阈上刺激产生的复合动作电位。参见 <a href="../../index.html#term-compound-ap">神经干动作电位词卡</a> · 原书 P.44。 <a class="fn-back" href="#fnref-1" title="返回正文">↩</a></li><li id="fn-2"><strong>任氏液</strong>：两栖类等渗缓冲盐液（NaCl 6.5g、KCl 0.14g、CaCl₂ 0.12g、NaHCO₃ 0.2g、NaH₂PO₄ 0.01g，水至 1000ml）。参见 <a href="../../index.html#term-ringer-solution">任氏液词卡</a> · 原书 P.22–23。 <a class="fn-back" href="#fnref-2" title="返回正文">↩</a></li><li id="fn-3"><strong>容积导体</strong>：可传导电流的湿润组织或电解质液膜介质。参见 <a href="../../index.html#term-volume-conductor">容积导体词卡</a> · 原书 P.44。 <a class="fn-back" href="#fnref-3" title="返回正文">↩</a></li><li id="fn-4"><strong>兴奋传导速度</strong>：动作电位沿神经纤维单位时间传导的距离。参见 <a href="../../index.html#term-conduction-velocity">兴奋传导速度词卡</a> · 原书 P.46。 <a class="fn-back" href="#fnref-4" title="返回正文">↩</a></li><li id="fn-5"><strong>有效不应期</strong>：兴奋后不能再次产生动作电位的时期，保障单向传导。参见 <a href="../../index.html#term-effective-refractory-period">有效不应期词卡</a>。 <a class="fn-back" href="#fnref-5" title="返回正文">↩</a></li><li id="fn-6"><strong>阈刺激</strong>：刚能引起最易兴奋纤维产生兴奋的最小刺激强度。参见 <a href="../../index.html#term-threshold-stimulus">阈刺激词卡</a> · 原书 P.35。 <a class="fn-back" href="#fnref-6" title="返回正文">↩</a></li><li id="fn-7"><strong>阈上刺激</strong>：强于阈刺激但低于最大刺激、可募集更多纤维放电的刺激。参见 <a href="../../index.html#term-suprathreshold-stimulus">阈上刺激词卡</a>。 <a class="fn-back" href="#fnref-7" title="返回正文">↩</a></li><li id="fn-8"><strong>最大刺激</strong>：使神经干全部可兴奋纤维同时兴奋的最小刺激强度。参见 <a href="../../index.html#term-maximal-stimulus">最大刺激词卡</a>。 <a class="fn-back" href="#fnref-8" title="返回正文">↩</a></li><li id="fn-9"><strong>玻璃分针</strong>：圆钝绝缘玻璃棒，专用于无创分离神经。参见 <a href="../../index.html#term-glass-dissecting-needle">玻璃分针词卡</a> · 原书 P.20。 <a class="fn-back" href="#fnref-9" title="返回正文">↩</a></li><li id="fn-10"><strong>氯化银电极</strong>：低极化稳定记录电极，须配对使用同种金属。参见 <a href="../../index.html#term-ag-agcl-electrode">氯化银电极词卡</a> · 原书 P.11–12。 <a class="fn-back" href="#fnref-10" title="返回正文">↩</a></li><li id="fn-11"><strong>刺激伪迹</strong>：刺激电流瞬时耦合至记录端形成的尖锐偏转。参见 <a href="../../index.html#term-stimulus-artifact">刺激伪迹词卡</a> · 原书 P.45。 <a class="fn-back" href="#fnref-11" title="返回正文">↩</a></li></ol></section>
+        </article>
+
+        <nav class="article-nav" aria-label="实验顺序导航">
+          <a class="nav-card prev" href="../exp05-passive-tension-spindle/index.html"><span class="nav-label">← 上一个实验</span><span class="nav-title">实验五 骨骼肌的被动张力变化与肌梭放电的同步记录</span></a>
+          <a class="nav-card next" href="../exp07-nerve-conduction-velocity/index.html"><span class="nav-label">下一个实验 →</span><span class="nav-title">实验七 神经干兴奋传导速度的测定</span></a>
+          <a class="nav-back-home" href="../../index.html#exp-06">← 返回主站原位置（实验六）</a>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <!-- Term Drawer -->
+  <aside id="term-drawer" class="term-drawer" role="dialog" aria-modal="false" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <div>
+        <span id="drawer-cat" class="term-cat-badge term-cat-mechanism">生理机制与反射</span>
+        <h3 id="drawer-title" class="drawer-title">术语</h3>
+      </div>
+      <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭术语卡片">×</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <span class="exp-page-ref">按 Esc 关闭</span>
+      <a id="drawer-jump" class="enter-link" href="../../index.html#glossary-section">跳转主站术语卡片 →</a>
+    </div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div id="fig-lightbox" class="fig-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="配图放大预览">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="关闭预览">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div id="lightbox-cap" class="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <script>window.EXP_PAGE = {"id": "exp-06", "slug": "exp06-nerve-trunk-action-potential", "zhNo": "实验六", "title": "神经干的动作电位"};</script>
+  <script src="../../data.js"></script>
+  <script src="../../subsite.js"></script>
+</body>
+</html>
