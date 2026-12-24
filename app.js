@@ -23,7 +23,13 @@
     catch (_) { return null; }
   }
   function setJSON(key, val) {
-    try { localStorage.setItem(key, JSON.stringify(val)); } catch (_) {}
+    try {
+      const raw = JSON.stringify(val);
+      localStorage.setItem(key, raw);
+      return localStorage.getItem(key) === raw;
+    } catch (_) {
+      return false;
+    }
   }
 
   /* ---------------- Theme & Font Sync ---------------- */
@@ -113,15 +119,37 @@
   }
 
   function setStatus(expId, st) {
+    statusMap = getJSON(LS.status, statusMap || {});
     if (st === "todo") delete statusMap[expId];
     else statusMap[expId] = st;
-    setJSON(LS.status, statusMap);
+    const saved = setJSON(LS.status, statusMap);
+    if (!saved) {
+      alert("当前浏览器限制了本地存储（常见于无痕模式或微信/App 内置浏览器），进度无法持久化保存。请用 Safari / Chrome 正常窗口打开，或点击进度区备份进度。");
+    }
     updateProgressUI();
     document.querySelectorAll(`.exp-card[data-exp-id="${expId}"] .st-btn`).forEach(btn => {
       btn.classList.toggle("active", btn.dataset.st === st);
     });
     if (activeStatus !== "all") renderExperiments();
   }
+
+  function reloadFromStorage() {
+    statusMap = getJSON(LS.status, {});
+    applyTheme(safeGet(LS.theme) || "paper");
+    applyFont(safeGet(LS.font) || "16");
+    updateProgressUI();
+    renderExperiments();
+  }
+
+  window.addEventListener("pageshow", () => reloadFromStorage());
+  window.addEventListener("storage", (ev) => {
+    if (!ev.key || ev.key === LS.status || ev.key === LS.theme || ev.key === LS.font || ev.key === LS.lastRead) {
+      reloadFromStorage();
+    }
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") reloadFromStorage();
+  });
 
   /* ---------------- Progress & Hero ---------------- */
   function updateProgressUI() {
@@ -478,6 +506,29 @@
     }
     if (e.target.closest("#drawer-close")) {
       closeTermDrawer();
+      return;
+    }
+    if (e.target.closest("#btn-export-progress")) {
+      const payload = {
+        v: 1,
+        exportedAt: new Date().toISOString(),
+        status: getJSON(LS.status, {}),
+        lastRead: safeGet(LS.lastRead) || ""
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "physiology-lab-progress.json";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      return;
+    }
+    if (e.target.closest("#btn-import-progress")) {
+      document.getElementById("input-import-progress")?.click();
+      return;
     }
   });
 

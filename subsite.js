@@ -27,7 +27,13 @@
     catch (_) { return null; }
   }
   function setJSON(key, val) {
-    try { localStorage.setItem(key, JSON.stringify(val)); } catch (_) {}
+    try {
+      const raw = JSON.stringify(val);
+      localStorage.setItem(key, raw);
+      return localStorage.getItem(key) === raw;
+    } catch (_) {
+      return false;
+    }
   }
 
   /* Record last-read experiment */
@@ -234,7 +240,10 @@
       const map = getJSON(LS.status, {});
       if (stBtn.dataset.st === "todo") delete map[expId];
       else map[expId] = stBtn.dataset.st;
-      setJSON(LS.status, map);
+      const saved = setJSON(LS.status, map);
+      if (!saved) {
+        alert("当前浏览器限制了本地存储（常见于无痕模式或内置浏览器），进度无法持久化保存。请用 Safari / Chrome 正常窗口打开。");
+      }
       syncStatusUI();
       return;
     }
@@ -272,5 +281,21 @@
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") { closeTermDrawer(); closeLightbox(); }
+  });
+
+  window.addEventListener("pageshow", () => {
+    applyTheme(safeGet(LS.theme) || "paper");
+    applyFont(safeGet(LS.font) || "16");
+    syncStatusUI();
+  });
+  window.addEventListener("storage", (ev) => {
+    if (!ev.key || ev.key === LS.status || ev.key === LS.theme || ev.key === LS.font) {
+      applyTheme(safeGet(LS.theme) || "paper");
+      applyFont(safeGet(LS.font) || "16");
+      syncStatusUI();
+    }
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") syncStatusUI();
   });
 })();
