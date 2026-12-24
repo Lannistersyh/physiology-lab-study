@@ -40,7 +40,7 @@
           <button type="button" class="seg-btn" data-font-btn="20">20</button>
         </div>
         <div class="progress-pill">
-          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span id="header-progress-text">已掌握 0 / 71</span>
           <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
         </div>
       </div>
@@ -95,6 +95,7 @@
 
         <div class="article-eyebrow">
           <span class="eyebrow-chip" style="color:#b3261e;background:color-mix(in srgb, #b3261e 12%, transparent);">实验二十二 · 循环</span>
+          <span class="prio-badge prio-extended" title="心脏收缩与心电图时相关系，机制清晰、实操选修">📎 拓展选修</span>
           <span class="eyebrow-ref">原书第六章 · 实验二十二 · P.70–71</span>
           <span class="meta-tag stars" title="难度 3/5">★★★☆☆</span>
         </div>
@@ -162,7 +163,7 @@
 <h2 id="sec-4-二-实验前准备-双通道参数配置">二、实验前准备：双通道参数配置</h2>
 <p>严格依据原书 P.70 正文参数配置两通道（注意：原书 P.70 与表 2-1 P.13 参数侧重略有差异，实际以 D-951 现场预置与原书 P.70 实操要求对照调谐）：</p>
 <div class="data-table-wrap"><table class="data-table"><thead><tr><th>通道 / 项目</th><th>原书 P.70 规定参数</th><th>连接与准备要点</th></tr></thead><tbody><tr><td>心电图通道</td><td>灵敏度 <code>1mV/cm</code>，<button type="button" class="term-chip" data-term="book-218188" data-def="时间常数：放大器低频滤波程度指标（DC 表示交直流同时放大，无低频衰减），用于防止缓慢张力波形畸变。原书 P.3。">时间常数</button><sup class="fnref" id="fnref-9"><a href="#fn-9">[9]</a></sup> <code>2s</code>，高频滤波 <code>100Hz</code></td><td>三个心电电极模拟标准 II 导联，分别插入右前肢、左后肢和右后肢皮下（<strong>右后肢接地</strong>）</td></tr><tr><td>心脏收缩通道</td><td>灵敏度 <code>1mV/cm</code>，时间常数 <code>DC</code>（直流），滤波 <code>10Hz</code></td><td>肌张力传感器以双凹夹固定于铁支架；连线连于蛙心夹与弹簧片，<strong>采样频率与心电严格同步</strong></td></tr><tr><td>换能器预热与标定</td><td>张力传感器通电预热 <code>10min</code>（原书 P.15）</td><td>过负荷不超过满量程 <code>20%</code>，严禁液体灌入传感器内部</td></tr><tr><td>实验对象与液体</td><td>蟾蜍或青蛙、<button type="button" class="term-chip" data-term="ringer-solution" data-def="任氏液：两栖类离体或暴露组织保湿用等渗缓冲生理盐溶液。参见主站 任氏液词卡 · 原书 P.22。">任氏液</button><sup class="fnref" id="fnref-5"><a href="#fn-5">[5]</a></sup></td><td>毁髓彻底，实验全程勤滴任氏液保湿防干燥</td></tr><tr><td>其他器械</td><td>蛙板、蛙类手术器械、<button type="button" class="term-chip" data-term="book-251d9a" data-def="蛙心夹：用于夹住蛙心心尖并经细棉线连接机械-电换能器的专用小夹，操作时应在舒张期轻夹防穿孔。原书 P.21、P.70。">蛙心夹</button><sup class="fnref" id="fnref-6"><a href="#fn-6">[6]</a></sup></td><td>夹住心尖务必在<strong>心舒张期</strong>轻柔操作</td></tr></tbody></table></div>
-<div class="callout callout-safety"><div class="callout-title">防干扰与器官保护红线（原书 P.70–71）</div><p>① 蟾蜍脑和脊髓破坏必须完全，若残存下颌活动或反射，肌电信号将严重污染心电基线；② 蛙板和实验台面保持干燥以防漏电干扰；③ 蛙心夹只在心舒张期夹持心尖少许心肌组织，严禁夹破心室壁大出血或损伤房室沟/<button type="button" class="term-chip" data-term="pacemaker" data-def="正常起搏点：两栖类心脏为静脉窦，哺乳类为窦房结，首先发放节律性冲动主导全心激动顺序。参见主站 正常起搏点词卡 · 原书 P.57、P.70。">静脉窦</button><sup class="fnref" id="fnref-4"><a href="#fn-4">[4]</a></sup>。</p></div>
+<div class="callout callout-safety"><div class="callout-title">防干扰与器官保护红线（原书 P.70–71）</div><p>① 蟾蜍脑和脊髓破坏必须完全，若残存下颌活动或反射，肌电信号将严重污染心电基线；② 蛙板和实验台面保持干燥以防漏电干扰；③ 蛙心夹只在心舒张期夹持心尖少许心肌组织，严禁夹破心室壁大出血或损伤房室沟/<button type="button" class="term-chip" data-term="pacemaker" data-def="正常起搏点：两栖类心脏为静脉窦，哺乳类为窦房结，首先发放节律性冲动主导全心激动顺序。参见主站 正常起搏点词卡 · 原书 P.57、P.70。">静脉窦</button><sup class="fnref"><a href="#fn-4">[4]</a></sup>。</p></div>
 <h2 id="sec-5-三-手术与操作全流程拆解-交互式预习清单">三、手术与操作全流程拆解（交互式预习清单）</h2>
 <div class="checklist-box"><div class="checklist-meta"><span class="chk-count">已完成 0 / 7 步</span><button type="button" class="checklist-reset">清空勾选</button></div><ul class="chk-list"><li><label class="chk-item"><input type="checkbox" data-chk="step-1"><span class="chk-text"><strong>双毁髓与背位固定</strong>：经枕骨大孔彻底破坏蟾蜍脑和脊髓，确认呼吸运动与自主活动消失后，背位仰卧固定于干燥蛙板上。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-2"><span class="chk-text"><strong>开胸暴露心脏</strong>：剪开胸壁皮肤及胸骨暴露心脏，小心剪去心包膜，滴加任氏液保持湿润。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-3"><span class="chk-text"><strong>于心舒张期夹持心尖</strong>：趁心脏处于松弛的舒张期，用带细棉线的蛙心夹轻夹心尖部位。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-4"><span class="chk-text"><strong>插入<button type="button" class="term-chip" data-term="book-8540b1" data-def="模拟 II 导联：将心电电极分别置于蛙右前肢（负）、左后肢（正）、右后肢（地），对应人体标准 II 导联心电记录方向。原书 P.70。">模拟 II 导联</button><sup class="fnref" id="fnref-10"><a href="#fn-10">[10]</a></sup>电极</strong>：将三枚心电电极分别插入蟾蜍右前肢、左后肢和右后肢皮下，导线接入 D-951 心电通道，<strong>确认右后肢电极接地良好</strong>。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-5"><span class="chk-text"><strong>安装张力传感器并调节连线松紧</strong>：将肌张力传感器用双凹夹稳固夹持于铁支架，调节蛙心夹与传感器弹簧片之间的连线——<strong>松紧务必适度</strong>（过松记录不到收缩曲线，过紧牵拉心脏导致心电不易记录甚至心律异常），传感器插头接微机另一通道。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-6"><span class="chk-text"><strong>同步设置两通道参数并启动记录</strong>：心电通道设定灵敏度 <code>1mV/cm</code>、时间常数 <code>2s</code>、高频滤波 <code>100Hz</code>；收缩通道设定灵敏度 <code>1mV/cm</code>、时间常数 <code>DC</code>、滤波 <code>10Hz</code>，两者采样频率保持同步。</span></label></li><li><label class="chk-item"><input type="checkbox" data-chk="step-7"><span class="chk-text"><strong>调换采样频率并光标测时差</strong>：稳定记录数个完整心动周期后停止，调出测量光标分别测定：① P 波起点至心房收缩起点时差；② QRS 波群起点至心室收缩起点时差；③ T 波位置与心室舒张起点的对应关系。尝试切换不同采样频率对比波形清晰度。</span></label></li></ul></div>
 <h2 id="sec-6-四-观察项目-预期波形与机制逐项解读">四、观察项目、预期波形与机制逐项解读</h2>
@@ -182,8 +183,8 @@
         </article>
 
         <nav class="article-nav" aria-label="实验顺序导航">
-          <a class="nav-card prev" href="../exp21-human-ecg/index.html"><span class="nav-label">← 上一个实验</span><span class="nav-title">实验二十一 人体心电图描记</span></a>
-          <a class="nav-card next" href="../exp23-mesenteric-microcirculation/index.html"><span class="nav-label">下一个实验 →</span><span class="nav-title">实验二十三 肠系膜微循环观察</span></a>
+          <a class="nav-card prev" href="../exp21-human-ecg/index.html"><span class="nav-label">← 上一篇</span><span class="nav-title">实验二十一 人体心电图描记</span></a>
+          <a class="nav-card next" href="../exp23-mesenteric-microcirculation/index.html"><span class="nav-label">下一篇 →</span><span class="nav-title">实验二十三 肠系膜微循环观察</span></a>
           <a class="nav-back-home" href="../../index.html#exp-22">← 返回主站原位置（实验二十二）</a>
         </nav>
       </div>

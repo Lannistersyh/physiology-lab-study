@@ -1,5 +1,13 @@
 [
   {
+    "id": "foundations",
+    "name": "总论与实验基础",
+    "shortName": "总论与基础",
+    "chapterLabel": "第 1–3 章 · 3 篇",
+    "color": "#2b6cb0",
+    "desc": "绪论与实验报告规范、D-951 仪器与传感器电极、常用生理盐溶液配制及动物麻醉手术插管基本功。"
+  },
+  {
     "id": "nerve-muscle",
     "name": "神经与肌肉生理",
     "shortName": "神经肌肉",

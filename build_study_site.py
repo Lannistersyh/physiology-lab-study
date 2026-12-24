@@ -63,11 +63,108 @@ def parse_frontmatter(text: str) -> Tuple[Dict[str, object], str]:
 def slugify_heading(text: str, idx: int) -> str:
     clean = re.sub(r"<[^>]+>", "", text)
     clean = re.sub(r"==(.+?)==", r"\1", clean)
+    clean = re.sub(r"`([^`]+)`", r"\1", clean)
     clean = re.sub(r"\[\^[^\]]+\]", "", clean).strip()
     ascii_part = re.sub(r"[^a-zA-Z0-9\u4e00-\u9fff]+", "-", clean).strip("-").lower()
     if not ascii_part:
         return f"sec-{idx}"
     return f"sec-{idx}-{ascii_part[:28]}"
+
+
+def _read_braced(text: str, pos: int) -> Tuple[str, int] | None:
+    if pos >= len(text) or text[pos] != "{":
+        return None
+    depth = 0
+    for j in range(pos, len(text)):
+        ch = text[j]
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0:
+                return text[pos + 1 : j], j + 1
+    return None
+
+
+def _replace_frac(text: str) -> str:
+    out: List[str] = []
+    i = 0
+    while i < len(text):
+        for cmd in (r"\dfrac", r"\frac"):
+            if text.startswith(cmd, i):
+                after = i + len(cmd)
+                a = _read_braced(text, after)
+                if a:
+                    b = _read_braced(text, a[1])
+                    if b:
+                        out.append(f"({_replace_frac(a[0])}) / ({_replace_frac(b[0])})")
+                        i = b[1]
+                        break
+        else:
+            out.append(text[i])
+            i += 1
+            continue
+    return "".join(out)
+
+
+def render_latex_math(expr: str, display: bool = False) -> str:
+    # Escape HTML metacharacters first so <, >, & in formulas never break markup or allow injection
+    s = html.escape(expr.strip(), quote=False)
+
+    def unwrap_cmd(text: str, cmd: str, tag: str = "") -> str:
+        pat = re.compile(r"\\" + cmd + r"\{([^{}]*)\}")
+        while True:
+            new_text = pat.sub((lambda m: f"<{tag}>{m.group(1)}</{tag}>") if tag else r"\1", text)
+            if new_text == text:
+                break
+            text = new_text
+        return text
+
+    s = unwrap_cmd(s, "text")
+    s = unwrap_cmd(s, "mathrm")
+    s = unwrap_cmd(s, "mathbf", "strong")
+    s = re.sub(r"\\bar\{([^{}]*)\}", r"\1̄", s)
+
+    s = _replace_frac(s)
+
+    s = re.sub(r"\\sqrt\[([^\]]+)\]\{([^{}]+)\}", r"<sup>\1</sup>√(\2)", s)
+    sqrt_pat = re.compile(r"\\sqrt\{([^{}]+)\}")
+    for _ in range(3):
+        ns = sqrt_pat.sub(lambda m: f"√({m.group(1)})", s)
+        if ns == s:
+            break
+        s = ns
+
+    sym_map = [
+        (r"\approx", "≈"), (r"\equiv", "≡"), (r"\propto", "∝"),
+        (r"\times", "×"), (r"\div", "÷"), (r"\pm", "±"), (r"\neq", "≠"),
+        (r"\cdot", "·"), (r"\Delta", "Δ"),
+        (r"\alpha", "α"), (r"\beta", "β"), (r"\gamma", "γ"),
+        (r"\delta", "δ"), (r"\theta", "θ"), (r"\mu", "μ"),
+        (r"\le", "≤"), (r"\ge", "≥"), (r"\to", "→"),
+        (r"\max", "max"), (r"\log", "log"), (r"\lg", "lg"),
+        (r"\%", "%"), (r"\,", "\u2009"), (r"\;", " "), (r"\ ", " "),
+    ]
+    for k, v in sym_map:
+        s = s.replace(k, v)
+
+    s = re.sub(r"_\{([^{}]+)\}", r"<sub>\1</sub>", s)
+    s = re.sub(r"\^\{([^{}]+)\}", r"<sup>\1</sup>", s)
+    s = re.sub(r"_([A-Za-z0-9\u4e00-\u9fff+-])", r"<sub>\1</sub>", s)
+    s = re.sub(r"\^([A-Za-z0-9+-])", r"<sup>\1</sup>", s)
+    s = s.replace("{", "").replace("}", "")
+    cls = "math-block" if display else "math-inline"
+    tag = "div" if display else "span"
+    return f'<{tag} class="{cls}">{s}</{tag}>'
+
+
+def strip_latex_plain(text: str) -> str:
+    def _to_plain(expr: str) -> str:
+        rendered = render_latex_math(expr, display=False)
+        return html.unescape(re.sub(r"<[^>]+>", "", rendered)).strip()
+    text = re.sub(r"\$\$([\s\S]+?)\$\$", lambda m: _to_plain(m.group(1)), text)
+    text = re.sub(r"(?<!\\)\$([^$\n]+?)\$", lambda m: _to_plain(m.group(1)), text)
+    return text
 
 
 class MdRenderer:
@@ -76,9 +173,20 @@ class MdRenderer:
         self.footnote_defs = footnote_defs
         self.toc: List[Dict[str, object]] = []
         self.used_terms: List[str] = []
+        self.used_term_ids: List[str] = []
         self.fn_refs: List[str] = []
+        self.fn_ref_seen: set[str] = set()
         self.chk_counter = 0
         self.sec_counter = 0
+
+    def _fnref_sup(self, fn_id: str) -> str:
+        esc_id = self.esc_attr(fn_id)
+        if fn_id not in self.fn_ref_seen:
+            self.fn_ref_seen.add(fn_id)
+            id_attr = f' id="fnref-{esc_id}"'
+        else:
+            id_attr = ""
+        return f'<sup class="fnref"{id_attr}><a href="#fn-{esc_id}">[{html.escape(fn_id)}]</a></sup>'
 
     def esc_attr(self, s: str) -> str:
         return html.escape(s, quote=True)
@@ -96,13 +204,43 @@ class MdRenderer:
 
         # Protect raw inline HTML like <sub>, <sup>, <br>, <span class="tbd-badge">...</span>
         html_tokens: List[str] = []
+        token_raw: Dict[int, str] = {}
+        token_plain: Dict[int, str] = {}
 
         def save_html(m: re.Match[str]) -> str:
             idx = len(html_tokens)
             html_tokens.append(m.group(0))
+            token_raw[idx] = m.group(0)
+            token_plain[idx] = ""
             return f"\x00HTML{idx}\x00"
 
         s = re.sub(r"</?(?:sub|sup|br|em|strong|span|mark)(?:\s+[^>]*)?>", save_html, s)
+
+        # Render LaTeX math ($$...$$ and $...$) into clean HTML/Unicode tokens
+        def save_display_math(m: re.Match[str]) -> str:
+            idx = len(html_tokens)
+            rendered = render_latex_math(m.group(1), display=True)
+            html_tokens.append(rendered)
+            token_raw[idx] = m.group(0)
+            token_plain[idx] = html.unescape(re.sub(r"<[^>]+>", "", rendered)).strip()
+            return f"\x00HTML{idx}\x00"
+
+        def save_inline_math(m: re.Match[str]) -> str:
+            idx = len(html_tokens)
+            rendered = render_latex_math(m.group(1), display=False)
+            html_tokens.append(rendered)
+            token_raw[idx] = m.group(0)
+            token_plain[idx] = html.unescape(re.sub(r"<[^>]+>", "", rendered)).strip()
+            return f"\x00HTML{idx}\x00"
+
+        def resolve_tok_raw(txt: str) -> str:
+            return re.sub(r"\x00HTML(\d+)\x00", lambda k: token_raw.get(int(k.group(1)), k.group(0)), txt)
+
+        def resolve_tok_plain(txt: str) -> str:
+            return re.sub(r"\x00HTML(\d+)\x00", lambda k: token_plain.get(int(k.group(1)), k.group(0)), txt)
+
+        s = re.sub(r"\$\$([^$]+?)\$\$", save_display_math, s)
+        s = re.sub(r"(?<!\\)\$([^$\n]+?)\$", save_inline_math, s)
 
         # Escape remaining text
         s = html.escape(s, quote=False)
@@ -114,24 +252,29 @@ class MdRenderer:
             p = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", p)
             p = re.sub(r"==([^=]+?)==", r"\1", p)
             p = re.sub(r"`([^`]+)`", r"\1", p)
+            p = strip_latex_plain(p)
             p = re.sub(r"<[^>]+>", "", p)
             return p.strip()
 
         def repl_term_fn(m: re.Match[str]) -> str:
-            raw_term = html.unescape(m.group(1)).strip()
+            display_html = m.group(1).strip()
+            lookup_term = html.unescape(resolve_tok_raw(display_html)).strip()
+            plain_term = html.unescape(resolve_tok_plain(display_html)).strip()
             fn_id = m.group(2).strip()
-            if raw_term not in self.used_terms:
-                self.used_terms.append(raw_term)
+            if plain_term not in self.used_terms:
+                self.used_terms.append(plain_term)
             if fn_id not in self.fn_refs:
                 self.fn_refs.append(fn_id)
-            t = self.term_lookup.get(raw_term)
-            data_key = str(t["id"]) if t else raw_term
+            t = self.term_lookup.get(lookup_term) or self.term_lookup.get(plain_term)
+            if t and str(t["id"]) not in self.used_term_ids:
+                self.used_term_ids.append(str(t["id"]))
+            data_key = str(t["id"]) if t else plain_term
             fallback_plain = clean_plain(self.footnote_defs.get(fn_id, ""))
             idx = len(html_tokens)
             html_tokens.append(
                 f'<button type="button" class="term-chip" data-term="{self.esc_attr(data_key)}" '
-                f'data-def="{self.esc_attr(fallback_plain)}">{html.escape(raw_term)}</button>'
-                f'<sup class="fnref" id="fnref-{self.esc_attr(fn_id)}"><a href="#fn-{self.esc_attr(fn_id)}">[{html.escape(fn_id)}]</a></sup>'
+                f'data-def="{self.esc_attr(fallback_plain)}">{display_html}</button>'
+                f'{self._fnref_sup(fn_id)}'
             )
             return f"\x00HTML{idx}\x00"
 
@@ -139,14 +282,18 @@ class MdRenderer:
 
         # Highlighted term without footnote: ==术语==
         def repl_term(m: re.Match[str]) -> str:
-            raw_term = html.unescape(m.group(1)).strip()
-            if raw_term not in self.used_terms:
-                self.used_terms.append(raw_term)
-            t = self.term_lookup.get(raw_term)
-            data_key = str(t["id"]) if t else raw_term
+            display_html = m.group(1).strip()
+            lookup_term = html.unescape(resolve_tok_raw(display_html)).strip()
+            plain_term = html.unescape(resolve_tok_plain(display_html)).strip()
+            if plain_term not in self.used_terms:
+                self.used_terms.append(plain_term)
+            t = self.term_lookup.get(lookup_term) or self.term_lookup.get(plain_term)
+            if t and str(t["id"]) not in self.used_term_ids:
+                self.used_term_ids.append(str(t["id"]))
+            data_key = str(t["id"]) if t else plain_term
             idx = len(html_tokens)
             html_tokens.append(
-                f'<button type="button" class="term-chip" data-term="{self.esc_attr(data_key)}">{html.escape(raw_term)}</button>'
+                f'<button type="button" class="term-chip" data-term="{self.esc_attr(data_key)}">{display_html}</button>'
             )
             return f"\x00HTML{idx}\x00"
 
@@ -158,9 +305,7 @@ class MdRenderer:
             if fn_id not in self.fn_refs:
                 self.fn_refs.append(fn_id)
             idx = len(html_tokens)
-            html_tokens.append(
-                f'<sup class="fnref" id="fnref-{self.esc_attr(fn_id)}"><a href="#fn-{self.esc_attr(fn_id)}">[{html.escape(fn_id)}]</a></sup>'
-            )
+            html_tokens.append(self._fnref_sup(fn_id))
             return f"\x00HTML{idx}\x00"
 
         s = re.sub(r"\[\^([^\]]+)\]", repl_fn, s)
@@ -213,7 +358,14 @@ class MdRenderer:
                 while i < n and "</figure>" not in buf[-1].lower():
                     buf.append(lines[i])
                     i += 1
-                out.append("\n".join(buf))
+                fig_html = "\n".join(buf)
+                fig_html = re.sub(
+                    r"<figcaption>(.*?)</figcaption>",
+                    lambda m: f"<figcaption>{self.render_inline(m.group(1))}</figcaption>",
+                    fig_html,
+                    flags=re.S,
+                )
+                out.append(fig_html)
                 continue
 
             if re.match(r"^<svg\b", stripped, re.I):
@@ -251,6 +403,25 @@ class MdRenderer:
                 )
                 continue
 
+            # Standalone display math block $$...$$ (avoid nesting <div> inside <p>)
+            if stripped.startswith("$$"):
+                if stripped.endswith("$$") and len(stripped) > 4:
+                    out.append(render_latex_math(stripped[2:-2], display=True))
+                    i += 1
+                    continue
+                buf = [stripped[2:]]
+                i += 1
+                while i < n and not lines[i].strip().endswith("$$"):
+                    buf.append(lines[i])
+                    i += 1
+                if i < n:
+                    end_line = lines[i].strip()[:-2]
+                    if end_line:
+                        buf.append(end_line)
+                    i += 1
+                out.append(render_latex_math("\n".join(buf), display=True))
+                continue
+
             # Fenced code block
             if stripped.startswith("```"):
                 lang = stripped[3:].strip()
@@ -282,6 +453,8 @@ class MdRenderer:
                 self.sec_counter += 1
                 hid = slugify_heading(raw_h, self.sec_counter)
                 plain_h = re.sub(r"==(.+?)==", r"\1", raw_h)
+                plain_h = re.sub(r"`([^`]+)`", r"\1", plain_h)
+                plain_h = strip_latex_plain(plain_h)
                 plain_h = re.sub(r"\[\^[^\]]+\]", "", plain_h).strip()
                 if level in (2, 3):
                     self.toc.append({"level": level, "id": hid, "text": plain_h})
@@ -412,7 +585,7 @@ class MdRenderer:
             i += 1
             while i < n:
                 nxt = lines[i].strip()
-                if (not nxt or nxt.startswith(("#", ">", "```", ":::recall", "![", "<figure", "<svg", "- ", "* "))
+                if (not nxt or nxt.startswith(("#", ">", "```", "$$", ":::recall", "![", "<figure", "<svg", "- ", "* "))
                         or re.match(r"^\d+[.、]\s+", nxt)
                         or re.match(r"^---+$", nxt)
                         or ("|" in nxt and i + 1 < n and re.match(r"^\s*\|?[\s:\-|]+\|", lines[i + 1]))):
@@ -442,6 +615,8 @@ def extract_summary(body: str) -> str:
         b = re.sub(r"==([^=]+?)==", r"\1", b)
         b = re.sub(r"\[\^[^\]]+\]", "", b)
         b = re.sub(r"\*\*([^*]+?)\*\*", r"\1", b)
+        b = re.sub(r"`([^`]+)`", r"\1", b)
+        b = strip_latex_plain(b)
         b = re.sub(r"\s+", " ", b)
         if len(b) >= 40:
             return b[:135] + ("…" if len(b) > 135 else "")
@@ -453,7 +628,9 @@ def extract_preview(body: str) -> Tuple[List[str], str]:
     for m in re.finditer(r"^- \[[ xX]\]\s+(.+)$", body, re.M):
         s = re.sub(r"==([^=]+?)==", r"\1", m.group(1))
         s = re.sub(r"\[\^[^\]]+\]", "", s)
-        s = re.sub(r"\*\*([^*]+?)\*\*", r"\1", s).strip()
+        s = re.sub(r"\*\*([^*]+?)\*\*", r"\1", s)
+        s = re.sub(r"`([^`]+)`", r"\1", s)
+        s = strip_latex_plain(s).strip()
         steps.append(s[:60] + ("…" if len(s) > 60 else ""))
         if len(steps) >= 4:
             break
@@ -463,6 +640,9 @@ def extract_preview(body: str) -> Tuple[List[str], str]:
         raw = re.sub(r"^>\s?", "", m_exp.group(1), flags=re.M).strip()
         raw = re.sub(r"==([^=]+?)==", r"\1", raw)
         raw = re.sub(r"\[\^[^\]]+\]", "", raw)
+        raw = re.sub(r"\*\*([^*]+?)\*\*", r"\1", raw)
+        raw = re.sub(r"`([^`]+)`", r"\1", raw)
+        raw = strip_latex_plain(raw)
         raw = re.sub(r"\s+", " ", raw)
         exp_text = raw[:120] + ("…" if len(raw) > 120 else "")
     return steps, exp_text
@@ -498,20 +678,26 @@ def render_page_html(
 
     prev_html = (
         f'<a class="nav-card prev" href="../{prev_m["slug"]}/index.html">'
-        f'<span class="nav-label">← 上一个实验</span>'
+        f'<span class="nav-label">← 上一篇</span>'
         f'<span class="nav-title">{html.escape(str(prev_m["zh_no"]))} {html.escape(str(prev_m["title"]))}</span></a>'
         if prev_m else
-        f'<span class="nav-card prev" style="opacity:.45;"><span class="nav-label">← 已是全书第一个实验</span><span class="nav-title">从实验一开始精读</span></span>'
+        f'<span class="nav-card prev" style="opacity:.45;"><span class="nav-label">← 已是全书第一篇</span><span class="nav-title">从第一章总论开始精读</span></span>'
     )
     next_html = (
         f'<a class="nav-card next" href="../{next_m["slug"]}/index.html">'
-        f'<span class="nav-label">下一个实验 →</span>'
+        f'<span class="nav-label">下一篇 →</span>'
         f'<span class="nav-title">{html.escape(str(next_m["zh_no"]))} {html.escape(str(next_m["title"]))}</span></a>'
         if next_m else
-        f'<span class="nav-card next" style="opacity:.45;"><span class="nav-label">已是全书最后一个实验 →</span><span class="nav-title">全书 68 个实验已完结</span></span>'
+        f'<span class="nav-card next" style="opacity:.45;"><span class="nav-label">已是全书最后一篇 →</span><span class="nav-title">全书 71 篇精读（3 章总论 + 68 个实验）已完结</span></span>'
     )
 
     page_payload = json.dumps({"id": exp_id, "slug": slug, "zhNo": zh_no, "title": title}, ensure_ascii=False)
+
+    prio = str(m.get("priority", "important"))
+    prio_reason = str(m.get("priority_reason", ""))
+    prio_labels = {"core": "⭐ 核心必做", "important": "📘 重要进阶", "extended": "📎 拓展选修"}
+    prio_label = prio_labels.get(prio, "📘 重要进阶")
+    prio_badge_html = f'<span class="prio-badge prio-{html.escape(prio)}" title="{html.escape(prio_reason, quote=True)}">{html.escape(prio_label)}</span>'
 
     return f"""<!DOCTYPE html>
 <html lang="zh-CN" data-theme="paper" data-font="16">
@@ -555,7 +741,7 @@ def render_page_html(
           <button type="button" class="seg-btn" data-font-btn="20">20</button>
         </div>
         <div class="progress-pill">
-          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span id="header-progress-text">已掌握 0 / 71</span>
           <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
         </div>
       </div>
@@ -592,6 +778,7 @@ def render_page_html(
 
         <div class="article-eyebrow">
           <span class="eyebrow-chip" style="color:{html.escape(str(sys_info.get("color", "var(--blue)")))};background:color-mix(in srgb, {html.escape(str(sys_info.get("color", "var(--blue)")))} 12%, transparent);">{html.escape(zh_no)} · {html.escape(str(sys_info.get("shortName", "")))}</span>
+          {prio_badge_html}
           <span class="eyebrow-ref">{html.escape(book_ref)}</span>
           <span class="meta-tag stars" title="难度 {difficulty}/5">{stars}</span>
         </div>
@@ -698,6 +885,8 @@ def build() -> None:
                 "system": m["system"],
                 "slug": slug,
                 "bookRef": m["book_ref"],
+                "priority": m.get("priority", "important"),
+                "priorityReason": m.get("priority_reason", ""),
                 "animal": "",
                 "keyReagents": "",
                 "instruments": "",
@@ -739,12 +928,10 @@ def build() -> None:
             fn_items_html = f'<section class="footnotes-section"><h2 id="{fn_hid}">注释</h2><ol class="footnotes-list">{"".join(li_parts)}</ol></section>'
 
         # Register glossary term backlinks
-        for raw_term in renderer.used_terms:
-            t = term_lookup.get(raw_term)
-            if t:
-                lst = glossary_exp_map.setdefault(str(t["id"]), [])
-                if exp_id not in lst:
-                    lst.append(exp_id)
+        for tid in renderer.used_term_ids:
+            lst = glossary_exp_map.setdefault(tid, [])
+            if exp_id not in lst:
+                lst.append(exp_id)
 
         prev_m = manifest[idx - 1] if idx > 0 else None
         next_m = manifest[idx + 1] if idx < len(manifest) - 1 else None
@@ -757,6 +944,7 @@ def build() -> None:
         built_count += 1
 
         summary = str(meta.get("summary") or extract_summary(body))
+        summary = re.sub(r"`([^`]+)`", r"\1", strip_latex_plain(summary))
         psteps, pexp = extract_preview(body)
         data_exps.append({
             "id": exp_id,
@@ -767,6 +955,8 @@ def build() -> None:
             "system": m["system"],
             "slug": slug,
             "bookRef": str(meta.get("book_ref") or m["book_ref"]),
+            "priority": m.get("priority", "important"),
+            "priorityReason": m.get("priority_reason", ""),
             "animal": str(meta.get("animal") or ""),
             "keyReagents": str(meta.get("key_reagents") or ""),
             "instruments": str(meta.get("instruments") or ""),

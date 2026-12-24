@@ -18,6 +18,10 @@
     try { return JSON.parse(localStorage.getItem(key) || "") || fallback; }
     catch (_) { return fallback; }
   }
+  function safeGet(key) {
+    try { return localStorage.getItem(key); }
+    catch (_) { return null; }
+  }
   function setJSON(key, val) {
     try { localStorage.setItem(key, JSON.stringify(val)); } catch (_) {}
   }
@@ -41,8 +45,8 @@
       btn.setAttribute("aria-pressed", String(btn.dataset.fontBtn === valid));
     });
   }
-  applyTheme(localStorage.getItem(LS.theme) || "paper");
-  applyFont(localStorage.getItem(LS.font) || "16");
+  applyTheme(safeGet(LS.theme) || "paper");
+  applyFont(safeGet(LS.font) || "16");
 
   document.addEventListener("click", (e) => {
     const tb = e.target.closest("[data-theme-btn]");
@@ -55,6 +59,7 @@
   let statusMap = getJSON(LS.status, {});
   let activeSystem = "all";
   let activeStatus = "all";
+  let activePriority = "all";
   let searchQuery = "";
   let termCat = "all";
   let termQuery = "";
@@ -77,19 +82,29 @@
   function highlightInlineTerms(text) {
     const safe = esc(text);
     if (!DATA.glossary || !DATA.glossary.length) return safe;
-    // Link up to 3 recognized glossary terms inside one-sentence summary
-    let count = 0;
-    let out = safe;
-    const sorted = [...DATA.glossary].sort((a, b) => b.name.length - a.name.length);
-    for (const t of sorted) {
-      if (count >= 3) break;
+    // Link up to 3 recognized glossary terms in a single longest-first pass (prevents nested <button>)
+    const names = [];
+    const byName = new Map();
+    for (const t of DATA.glossary) {
       const n = esc(t.name);
-      if (n.length >= 2 && out.includes(n) && !out.includes(`data-term="${n}"`)) {
-        out = out.replace(n, `<button type="button" class="term-inline" data-term="${esc(t.id)}">${n}</button>`);
-        count++;
+      if (n.length >= 2 && !byName.has(n)) {
+        byName.set(n, t);
+        names.push(n);
       }
     }
-    return out;
+    if (!names.length) return safe;
+    names.sort((a, b) => b.length - a.length);
+    const pattern = new RegExp(names.map(s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "g");
+    let count = 0;
+    const seen = new Set();
+    return safe.replace(pattern, (match) => {
+      if (count >= 3 || seen.has(match)) return match;
+      const t = byName.get(match);
+      if (!t) return match;
+      seen.add(match);
+      count++;
+      return `<button type="button" class="term-inline" data-term="${esc(t.id)}">${match}</button>`;
+    });
   }
 
   function getStatus(expId) {
@@ -141,7 +156,7 @@
     // Continue reading link
     const contBtn = document.getElementById("btn-continue-read");
     if (contBtn) {
-      const last = localStorage.getItem(LS.lastRead);
+      const last = safeGet(LS.lastRead);
       const found = last ? DATA.experiments.find(e => e.slug === last) : null;
       if (found) {
         contBtn.href = `experiments/${found.slug}/index.html`;
@@ -199,9 +214,10 @@
       if (activeSystem !== "all" && e.system !== activeSystem) return false;
       const st = getStatus(e.id);
       if (activeStatus !== "all" && st !== activeStatus) return false;
+      if (activePriority !== "all" && (e.priority || "important") !== activePriority) return false;
       if (q) {
         const hay = [
-          e.zhNo, e.title, e.chapter, e.bookRef, e.animal,
+          e.zhNo, e.title, e.chapter, e.bookRef, e.animal, e.priorityReason,
           e.keyReagents, e.instruments, e.summary,
           (e.terms || []).join(" "), (e.previewSteps || []).join(" ")
         ].join(" ").toLowerCase();
@@ -211,7 +227,7 @@
     });
 
     const sumEl = document.getElementById("filter-summary");
-    if (sumEl) sumEl.textContent = `当前显示 ${list.length} / ${DATA.experiments.length} 个实验`;
+    if (sumEl) sumEl.textContent = `当前显示 ${list.length} / ${DATA.experiments.length} 篇`;
 
     if (!list.length) {
       grid.innerHTML = `<div class="empty-state">未找到匹配的实验，请尝试缩短关键词或重置筛选条件。</div>`;
@@ -236,6 +252,11 @@
               <div class="exp-badges">
                 <span class="exp-no-badge" style="color:${esc(sys.color)};background:color-mix(in srgb, ${esc(sys.color)} 12%, transparent);">${esc(e.zhNo)}</span>
                 <span class="exp-sys-badge">${esc(sys.shortName || sys.name)}</span>
+                ${(() => {
+                  const p = e.priority || "important";
+                  const lbl = p === "core" ? "⭐ 核心必做" : (p === "extended" ? "📎 拓展选修" : "📘 重要进阶");
+                  return `<span class="prio-badge prio-${esc(p)}" title="${esc(e.priorityReason || "")}">${lbl}</span>`;
+                })()}
                 <span class="exp-page-ref">${esc(e.bookRef)}</span>
               </div>
               <h3 class="exp-title">
@@ -431,6 +452,13 @@
       renderExperiments();
       return;
     }
+    const prioBtn = e.target.closest("[data-priority-filter]");
+    if (prioBtn) {
+      activePriority = prioBtn.dataset.priorityFilter;
+      document.querySelectorAll("[data-priority-filter]").forEach(b => b.classList.toggle("active", b.dataset.priorityFilter === activePriority));
+      renderExperiments();
+      return;
+    }
     const stBtn = e.target.closest(".st-btn[data-id]");
     if (stBtn) {
       setStatus(stBtn.dataset.id, stBtn.dataset.st);
@@ -490,8 +518,10 @@
   function handleHash() {
     const h = window.location.hash.slice(1);
     if (!h) return;
-    if (h.startsWith("exp-")) {
-      activeSystem = "all"; activeStatus = "all"; searchQuery = "";
+    if (h.startsWith("exp-") || h.startsWith("ch-")) {
+      activeSystem = "all"; activeStatus = "all"; activePriority = "all"; searchQuery = "";
+      document.querySelectorAll("[data-priority-filter]").forEach(b => b.classList.toggle("active", b.dataset.priorityFilter === "all"));
+      document.querySelectorAll("[data-status-filter]").forEach(b => b.classList.toggle("active", b.dataset.statusFilter === "all"));
       const inp = document.getElementById("exp-search"); if (inp) inp.value = "";
       renderSystems(); renderExperiments(); updateProgressUI();
       const el = document.getElementById(h);

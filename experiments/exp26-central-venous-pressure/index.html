@@ -40,7 +40,7 @@
           <button type="button" class="seg-btn" data-font-btn="20">20</button>
         </div>
         <div class="progress-pill">
-          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span id="header-progress-text">已掌握 0 / 71</span>
           <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
         </div>
       </div>
@@ -97,6 +97,7 @@
 
         <div class="article-eyebrow">
           <span class="eyebrow-chip" style="color:#b3261e;background:color-mix(in srgb, #b3261e 12%, transparent);">实验二十六 · 循环</span>
+          <span class="prio-badge prio-important" title="中心静脉压（CVP）临床补液评估意义，重要进阶">📘 重要进阶</span>
           <span class="eyebrow-ref">原书第六章 · 实验二十六 · P.74–75</span>
           <span class="meta-tag stars" title="难度 3/5">★★★☆☆</span>
         </div>
@@ -129,7 +130,7 @@
 <p>动脉血压看的是水泵<strong>出口</strong>的压力，而 CVP 测的是右心房与胸腔内大静脉——也就是水泵<strong>入口蓄水池</strong>的压力。单看动脉血压偏低，医生无法区分是“池子里水太少（失血/脱水）”还是“水泵没力气抽水（心衰）”；一旦把 CVP 水柱与动脉血压并排观察，答案便一目了然：低血压 + 低 CVP 往往提示血容量不足、需要补液；低血压 + 高 CVP 则警惕右心泵衰或输液过快过量。</p>
 <h2 id="sec-3-一-核心生理学原理">一、核心生理学原理</h2>
 <blockquote><p><strong>生活类比</strong>：把右心房想象成一栋楼底水泵房的蓄水箱，全身静脉回血是源源不断的进水管，右心室泵血是水泵往外抽水，测压管就是插在水箱壁上透明的液位玻璃尺。如果进水管瞬间猛灌一桶水（快速输液），水位立刻陡涨；如果水泵突然开足马力猛抽（异丙肾上腺素强心），水位反而略微下降；如果远端管壁突然收紧把水都挤回水箱、同时外周阻力骤增使出口变难推（去甲肾上腺素），水位就会显著上升！</p></blockquote>
-<p><strong>回到标准生理学表述</strong>：<button type="button" class="term-chip" data-term="cvp" data-def="中心静脉压（CVP）：右心房与胸腔内大静脉的血压，综合反映血容量、心肌泵功能与静脉血管张力。参见主站 中心静脉压词卡 · 原书 P.74。">中心静脉压</button><sup class="fnref" id="fnref-1"><a href="#fn-1">[1]</a></sup>取决于两大核心平衡因素：<strong>静脉回心血量</strong>（受有效循环血量、输液速度、静脉平滑肌张力与胸膜腔负压调节）与<strong>心脏射血能力</strong>（受心肌收缩力、心率与后负荷调节）。</p>
+<p><strong>回到标准生理学表述</strong>：<button type="button" class="term-chip" data-term="cvp" data-def="中心静脉压（CVP）：右心房与胸腔内大静脉的血压，综合反映血容量、心肌泵功能与静脉血管张力。参见主站 中心静脉压词卡 · 原书 P.74。">中心静脉压</button><sup class="fnref"><a href="#fn-1">[1]</a></sup>取决于两大核心平衡因素：<strong>静脉回心血量</strong>（受有效循环血量、输液速度、静脉平滑肌张力与胸膜腔负压调节）与<strong>心脏射血能力</strong>（受心肌收缩力、心率与后负荷调节）。</p>
 <ul><li><strong>慢速 vs 快速输液</strong>：慢速（<code>3～5min</code>）静脉注入 <code>10ml</code> 生理盐水，静脉系统顺应性大且压力感受性反射与心脏异长自身调节足以平滑吸纳，CVP 变化平缓甚至不显；快速（<code>1～2s</code>）推注 <code>10ml</code>，短时间大量血液涌入右房超过心肌即刻排空代偿，CVP <strong>显著陡升</strong>后随分布代偿逐渐回落。</li><li><strong>异丙肾上腺素</strong>（纯 <code>β</code> 受体激动剂）：激动 <code>β₁</code> 增强心肌收缩力、加快心率，显著提升心泵抽空能力，同时激动 <code>β₂</code> 轻度扩张阻力血管降低后负荷，综合导致 <strong>CVP 明显下降</strong>。</li><li><strong>去甲肾上腺素</strong>（强 <code>α</code>、弱 <code>β₁</code> 激动剂）：一方面强烈收缩静脉容量血管把外周贮血挤向中心大静脉（增加回心血量），另一方面猛烈收缩微动脉大幅升高外周阻力与左室后负荷，加之减压反射性心率减慢，心室射血负荷加重、排空相对减少，综合导致动脉血压飙升同时 <strong>CVP 升高</strong>。</li></ul>
 <figure class="svg-figure">
   <div class="svg-stage">
@@ -195,8 +196,8 @@
         </article>
 
         <nav class="article-nav" aria-label="实验顺序导航">
-          <a class="nav-card prev" href="../exp25-human-blood-pressure/index.html"><span class="nav-label">← 上一个实验</span><span class="nav-title">实验二十五 人体动脉血压的测量</span></a>
-          <a class="nav-card next" href="../exp27-cardiovascular-regulation/index.html"><span class="nav-label">下一个实验 →</span><span class="nav-title">实验二十七 心血管活动的神经体液调节</span></a>
+          <a class="nav-card prev" href="../exp25-human-blood-pressure/index.html"><span class="nav-label">← 上一篇</span><span class="nav-title">实验二十五 人体动脉血压的测量</span></a>
+          <a class="nav-card next" href="../exp27-cardiovascular-regulation/index.html"><span class="nav-label">下一篇 →</span><span class="nav-title">实验二十七 心血管活动的神经体液调节</span></a>
           <a class="nav-back-home" href="../../index.html#exp-26">← 返回主站原位置（实验二十六）</a>
         </nav>
       </div>

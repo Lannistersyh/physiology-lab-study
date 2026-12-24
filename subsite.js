@@ -22,6 +22,10 @@
     try { return JSON.parse(localStorage.getItem(key) || "") || fallback; }
     catch (_) { return fallback; }
   }
+  function safeGet(key) {
+    try { return localStorage.getItem(key); }
+    catch (_) { return null; }
+  }
   function setJSON(key, val) {
     try { localStorage.setItem(key, JSON.stringify(val)); } catch (_) {}
   }
@@ -50,8 +54,8 @@
       btn.setAttribute("aria-pressed", String(btn.dataset.fontBtn === valid));
     });
   }
-  applyTheme(localStorage.getItem(LS.theme) || "paper");
-  applyFont(localStorage.getItem(LS.font) || "16");
+  applyTheme(safeGet(LS.theme) || "paper");
+  applyFont(safeGet(LS.font) || "16");
 
   /* Focus Mode */
   function applyFocus(on) {
@@ -62,7 +66,7 @@
       btn.classList.toggle("active", !!on);
     });
   }
-  applyFocus(localStorage.getItem(LS.focus) === "1");
+  applyFocus(safeGet(LS.focus) === "1");
 
   /* Mastery Status Sync */
   function syncStatusUI() {

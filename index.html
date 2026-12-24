@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>《生理学实验指导》深度学习站 · 原书权威精读与复习控制台</title>
-  <meta name="description" content="基于刘少金、胡祁生主编《生理学实验指导》（武汉大学出版社 2001 年第 1 版）的纯静态护眼深度学习网站，完整覆盖全部 68 个实验、总论配方速查、术语词典与主动回忆练习。">
+  <meta name="description" content="基于刘少金、胡祁生主编《生理学实验指导》（武汉大学出版社 2001 年第 1 版）的纯静态护眼深度学习网站，完整覆盖第 1–3 章总论基础与第 4–14 章全部 68 个实验（共 71 篇精读）、总论配方速查、术语词典与主动回忆练习。">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -37,7 +37,7 @@
           <button type="button" class="seg-btn" data-font-btn="20" title="大字 20px">20</button>
         </div>
         <div class="progress-pill" aria-live="polite">
-          <span id="header-progress-text">已掌握 0 / 68</span>
+          <span id="header-progress-text">已掌握 0 / 71</span>
           <span class="progress-pill-bar"><span id="header-progress-fill" class="progress-pill-fill"></span></span>
         </div>
       </div>
@@ -51,23 +51,23 @@
         <div class="hero-eyebrow">武汉大学出版社 · 2001 年 9 月第 1 版 · ISBN 7-307-03305-4/Q·72</div>
         <h1>《生理学实验指导》深度学习站</h1>
         <p class="hero-lead">
-          以原书第四章至第十四章全部 <strong>68 个经典实验</strong>与第二、三章仪器、生理盐溶液、动物正常值及麻醉技术总论为唯一权威底座。纯静态零构建、默认温润纸感护眼排版，支持离线双击即读、预习步骤打勾演练、悬浮术语快查与主动回忆思考题。
+          完整收录原书第一章至第三章<strong>基础总论（3 篇）</strong>与第四章至第十四章全部 <strong>68 个经典实验</strong>（共 71 篇精读），100% 忠于原书 P.1–139。纯静态零构建、默认温润纸感护眼排版，支持离线双击即读、预习步骤打勾演练、悬浮术语快查与主动回忆思考题。
         </p>
         <div class="hero-actions">
-          <a id="btn-continue-read" class="btn-primary" href="experiments/exp01-sciatic-gastrocnemius/index.html">开始精读：实验一 坐骨神经腓肠肌标本的制备</a>
+          <a id="btn-continue-read" class="btn-primary" href="experiments/ch01-introduction/index.html">开始精读：第一章 绪论：生理学实验课要求、结果处理与报告规范</a>
           <a class="btn-secondary" href="#quick-ref-section">进入常用生理溶液与仪器速查</a>
           <a class="btn-secondary" href="#glossary-section">查阅生理术语卡片</a>
         </div>
         <div class="metrics-strip">
           <div class="metric-box">
-            <div class="metric-label">原书总实验数</div>
-            <div class="metric-value" id="metric-total-exp">68</div>
-            <div class="metric-sub">覆盖第 4–14 章 · 100% 就绪</div>
+            <div class="metric-label">全书精读篇数</div>
+            <div class="metric-value" id="metric-total-exp">71</div>
+            <div class="metric-sub">覆盖第 1–14 章 · 100% 就绪</div>
           </div>
           <div class="metric-box">
             <div class="metric-label">生理系统模块</div>
-            <div class="metric-value" id="metric-total-sys">8</div>
-            <div class="metric-sub">含神经肌肉、循环、呼吸等</div>
+            <div class="metric-value" id="metric-total-sys">9</div>
+            <div class="metric-sub">含总论基础、神经肌肉、循环等</div>
           </div>
           <div class="metric-box">
             <div class="metric-label">核心术语与词卡</div>
@@ -76,7 +76,7 @@
           </div>
           <div class="metric-box">
             <div class="metric-label">当前掌握进度</div>
-            <div class="metric-value" id="metric-mastered">0 / 68</div>
+            <div class="metric-value" id="metric-mastered">0 / 71</div>
             <div class="metric-sub" id="metric-mastered-sub">完成度 0% · 精读中 0 个</div>
           </div>
         </div>
@@ -88,7 +88,7 @@
       <div class="section-head">
         <div>
           <h2>生理系统分类总览</h2>
-          <p>按原书章节结构映射为 8 大模块，点击卡片即可联动筛选下方实验列表（再次点击恢复全部）。</p>
+          <p>按原书章节结构映射为 9 大模块，点击卡片即可联动筛选下方实验列表（再次点击恢复全部）。</p>
         </div>
       </div>
       <div class="system-grid" id="system-grid"></div>
@@ -115,7 +115,13 @@
             <button type="button" class="filter-chip" data-status-filter="reading">精读中</button>
             <button type="button" class="filter-chip" data-status-filter="mastered">已掌握</button>
           </div>
-          <span class="filter-summary" id="filter-summary">当前显示 68 / 68 个实验</span>
+          <span class="filter-summary" id="filter-summary">当前显示 71 / 71 篇</span>
+        </div>
+        <div class="chip-row" id="priority-tabs" role="group" aria-label="重点程度筛选">
+          <button type="button" class="filter-chip active" data-priority-filter="all">全部重点 (71)</button>
+          <button type="button" class="filter-chip prio-chip-core" data-priority-filter="core">⭐ 核心必做 (23)</button>
+          <button type="button" class="filter-chip prio-chip-important" data-priority-filter="important">📘 重要进阶 (22)</button>
+          <button type="button" class="filter-chip prio-chip-extended" data-priority-filter="extended">📎 拓展选修 (26)</button>
         </div>
         <div class="chip-row" id="system-tabs" role="group" aria-label="生理系统筛选"></div>
       </div>

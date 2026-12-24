@@ -1,5 +1,53 @@
 [
   {
+    "id": "ch-01",
+    "no": -2,
+    "zh_no": "第一章",
+    "title": "绪论：生理学实验的目的、要求与实验报告撰写",
+    "chapter": "第一章",
+    "system": "foundations",
+    "slug": "ch01-introduction",
+    "book_start_page": 1,
+    "book_end_page": 2,
+    "pdf_start_page": 9,
+    "pdf_end_page": 10,
+    "book_ref": "原书第一章 · 绪论 · P.1–2",
+    "priority": "important",
+    "priority_reason": "实验课规范与实验报告标准格式，快速通读即可"
+  },
+  {
+    "id": "ch-02",
+    "no": -1,
+    "zh_no": "第二章",
+    "title": "生理学实验仪器、传感器电极、常用器械与生理盐溶液配制",
+    "chapter": "第二章",
+    "system": "foundations",
+    "slug": "ch02-instruments-solutions",
+    "book_start_page": 3,
+    "book_end_page": 24,
+    "pdf_start_page": 11,
+    "pdf_end_page": 32,
+    "book_ref": "原书第二章 · 仪器与试剂 · P.3–24",
+    "priority": "core",
+    "priority_reason": "全书仪器、传感器、电极与常用生理盐溶液配方总底座，进实验室前必看"
+  },
+  {
+    "id": "ch-03",
+    "no": 0,
+    "zh_no": "第三章",
+    "title": "动物实验的基本知识：生理正常值、麻醉、固定与基本手术插管技术",
+    "chapter": "第三章",
+    "system": "foundations",
+    "slug": "ch03-animal-techniques",
+    "book_start_page": 25,
+    "book_end_page": 32,
+    "pdf_start_page": 33,
+    "pdf_end_page": 40,
+    "book_ref": "原书第三章 · 动物实验技术 · P.25–32",
+    "priority": "core",
+    "priority_reason": "实验动物生理正常值、麻醉剂量与颈动脉/气管插管基本功，所有在体实验命门"
+  },
+  {
     "id": "exp-01",
     "no": 1,
     "zh_no": "实验一",
@@ -11,7 +59,9 @@
     "book_end_page": 35,
     "pdf_start_page": 41,
     "pdf_end_page": 43,
-    "book_ref": "原书第四章 · 实验一 · P.33–35"
+    "book_ref": "原书第四章 · 实验一 · P.33–35",
+    "priority": "core",
+    "priority_reason": "两栖类最经典标本制备基本功，是实验二至五的前提"
   },
   {
     "id": "exp-02",
@@ -25,7 +75,9 @@
     "book_end_page": 37,
     "pdf_start_page": 43,
     "pdf_end_page": 45,
-    "book_ref": "原书第四章 · 实验二 · P.35–37"
+    "book_ref": "原书第四章 · 实验二 · P.35–37",
+    "priority": "core",
+    "priority_reason": "阈刺激、最大刺激与运动单位募集，生理实验课与理论考试必考"
   },
   {
     "id": "exp-03",
@@ -39,7 +91,9 @@
     "book_end_page": 39,
     "pdf_start_page": 45,
     "pdf_end_page": 47,
-    "book_ref": "原书第四章 · 实验三 · P.37–39"
+    "book_ref": "原书第四章 · 实验三 · P.37–39",
+    "priority": "core",
+    "priority_reason": "单收缩、不完全与完全强直收缩机制，必做必考核心实验"
   },
   {
     "id": "exp-04",
@@ -53,7 +107,9 @@
     "book_end_page": 42,
     "pdf_start_page": 47,
     "pdf_end_page": 50,
-    "book_ref": "原书第四章 · 实验四 · P.39–42"
+    "book_ref": "原书第四章 · 实验四 · P.39–42",
+    "priority": "important",
+    "priority_reason": "箭毒/筒箭毒碱阻滞 N2 受体，机制常考，建议重点理解"
   },
   {
     "id": "exp-05",
@@ -67,7 +123,9 @@
     "book_end_page": 44,
     "pdf_start_page": 50,
     "pdf_end_page": 52,
-    "book_ref": "原书第四章 · 实验五 · P.42–44"
+    "book_ref": "原书第四章 · 实验五 · P.42–44",
+    "priority": "extended",
+    "priority_reason": "肌梭放电与被动张力同步记录，偏电生理拓展"
   },
   {
     "id": "exp-06",
@@ -81,7 +139,9 @@
     "book_end_page": 45,
     "pdf_start_page": 52,
     "pdf_end_page": 53,
-    "book_ref": "原书第四章 · 实验六 · P.44–45"
+    "book_ref": "原书第四章 · 实验六 · P.44–45",
+    "priority": "core",
+    "priority_reason": "双相/单相复合动作电位与全或无定律，电生理必考核心"
   },
   {
     "id": "exp-07",
@@ -95,7 +155,9 @@
     "book_end_page": 47,
     "pdf_start_page": 54,
     "pdf_end_page": 55,
-    "book_ref": "原书第四章 · 实验七 · P.46–47"
+    "book_ref": "原书第四章 · 实验七 · P.46–47",
+    "priority": "important",
+    "priority_reason": "神经干兴奋传导速度测算与神经纤维分类，重要进阶"
   },
   {
     "id": "exp-08",
@@ -109,7 +171,9 @@
     "book_end_page": 49,
     "pdf_start_page": 56,
     "pdf_end_page": 57,
-    "book_ref": "原书第五章 · 实验八 · P.48–49"
+    "book_ref": "原书第五章 · 实验八 · P.48–49",
+    "priority": "important",
+    "priority_reason": "红细胞比容（Hct）临床检验常规，重要进阶"
   },
   {
     "id": "exp-09",
@@ -123,7 +187,9 @@
     "book_end_page": 50,
     "pdf_start_page": 57,
     "pdf_end_page": 58,
-    "book_ref": "原书第五章 · 实验九 · P.49–50"
+    "book_ref": "原书第五章 · 实验九 · P.49–50",
+    "priority": "important",
+    "priority_reason": "红细胞渗透脆性与等渗/低渗溶血机制，理论常考"
   },
   {
     "id": "exp-10",
@@ -137,7 +203,9 @@
     "book_end_page": 51,
     "pdf_start_page": 58,
     "pdf_end_page": 59,
-    "book_ref": "原书第五章 · 实验十 · P.50–51"
+    "book_ref": "原书第五章 · 实验十 · P.50–51",
+    "priority": "important",
+    "priority_reason": "血沉（ESR）影响因素与临床意义，重要进阶"
   },
   {
     "id": "exp-11",
@@ -151,7 +219,9 @@
     "book_end_page": 53,
     "pdf_start_page": 59,
     "pdf_end_page": 61,
-    "book_ref": "原书第五章 · 实验十一 · P.51–53"
+    "book_ref": "原书第五章 · 实验十一 · P.51–53",
+    "priority": "core",
+    "priority_reason": "ABO 血型正反定型与交叉配血原则，临床与考试绝对必考"
   },
   {
     "id": "exp-12",
@@ -165,7 +235,9 @@
     "book_end_page": 54,
     "pdf_start_page": 61,
     "pdf_end_page": 62,
-    "book_ref": "原书第五章 · 实验十二 · P.53–54"
+    "book_ref": "原书第五章 · 实验十二 · P.53–54",
+    "priority": "extended",
+    "priority_reason": "出血时间测定，临床多已被更精确检查替代，拓展了解"
   },
   {
     "id": "exp-13",
@@ -179,7 +251,9 @@
     "book_end_page": 55,
     "pdf_start_page": 62,
     "pdf_end_page": 63,
-    "book_ref": "原书第五章 · 实验十三 · P.54–55"
+    "book_ref": "原书第五章 · 实验十三 · P.54–55",
+    "priority": "extended",
+    "priority_reason": "玻片/毛细管法凝血时间测定，与实验十四合并理解即可"
   },
   {
     "id": "exp-14",
@@ -193,7 +267,9 @@
     "book_end_page": 56,
     "pdf_start_page": 63,
     "pdf_end_page": 64,
-    "book_ref": "原书第五章 · 实验十四 · P.55–56"
+    "book_ref": "原书第五章 · 实验十四 · P.55–56",
+    "priority": "core",
+    "priority_reason": "内/外源凝血途径、Ca²⁺/肝素/草酸钾/粗糙面影响，必考大题"
   },
   {
     "id": "exp-15",
@@ -207,7 +283,9 @@
     "book_end_page": 59,
     "pdf_start_page": 65,
     "pdf_end_page": 67,
-    "book_ref": "原书第六章 · 实验十五 · P.57–59"
+    "book_ref": "原书第六章 · 实验十五 · P.57–59",
+    "priority": "core",
+    "priority_reason": "斯氏结扎法验证静脉窦为正常起搏点，必做必考经典"
   },
   {
     "id": "exp-16",
@@ -221,7 +299,9 @@
     "book_end_page": 61,
     "pdf_start_page": 67,
     "pdf_end_page": 69,
-    "book_ref": "原书第六章 · 实验十六 · P.59–61"
+    "book_ref": "原书第六章 · 实验十六 · P.59–61",
+    "priority": "core",
+    "priority_reason": "期前收缩与代偿间歇、心肌有效不应期长不发生强直收缩，超高频必考"
   },
   {
     "id": "exp-17",
@@ -235,7 +315,9 @@
     "book_end_page": 62,
     "pdf_start_page": 69,
     "pdf_end_page": 70,
-    "book_ref": "原书第六章 · 实验十七 · P.61–62"
+    "book_ref": "原书第六章 · 实验十七 · P.61–62",
+    "priority": "extended",
+    "priority_reason": "心肌兴奋性与不应期定量测定，可作为实验十六的延伸"
   },
   {
     "id": "exp-18",
@@ -249,7 +331,9 @@
     "book_end_page": 65,
     "pdf_start_page": 70,
     "pdf_end_page": 73,
-    "book_ref": "原书第六章 · 实验十八 · P.62–65"
+    "book_ref": "原书第六章 · 实验十八 · P.62–65",
+    "priority": "core",
+    "priority_reason": "斯氏蛙心灌流：Na⁺/K⁺/Ca²⁺、Ach、肾上腺素、阿托品对离体心脏影响，必考大实验"
   },
   {
     "id": "exp-19",
@@ -263,7 +347,9 @@
     "book_end_page": 66,
     "pdf_start_page": 73,
     "pdf_end_page": 74,
-    "book_ref": "原书第六章 · 实验十九 · P.65–66"
+    "book_ref": "原书第六章 · 实验十九 · P.65–66",
+    "priority": "extended",
+    "priority_reason": "Langendorff 离体心脏冠脉流量测定，偏药理/科研进阶"
   },
   {
     "id": "exp-20",
@@ -277,7 +363,9 @@
     "book_end_page": 67,
     "pdf_start_page": 74,
     "pdf_end_page": 75,
-    "book_ref": "原书第六章 · 实验二十 · P.66–67"
+    "book_ref": "原书第六章 · 实验二十 · P.66–67",
+    "priority": "extended",
+    "priority_reason": "容积导体导电规律，偏物理电学原理演示，拓展了解"
   },
   {
     "id": "exp-21",
@@ -291,7 +379,9 @@
     "book_end_page": 70,
     "pdf_start_page": 75,
     "pdf_end_page": 78,
-    "book_ref": "原书第六章 · 实验二十一 · P.67–70"
+    "book_ref": "原书第六章 · 实验二十一 · P.67–70",
+    "priority": "core",
+    "priority_reason": "人体心电图描记与各波段生理意义，临床绝对核心"
   },
   {
     "id": "exp-22",
@@ -305,7 +395,9 @@
     "book_end_page": 71,
     "pdf_start_page": 78,
     "pdf_end_page": 79,
-    "book_ref": "原书第六章 · 实验二十二 · P.70–71"
+    "book_ref": "原书第六章 · 实验二十二 · P.70–71",
+    "priority": "extended",
+    "priority_reason": "心脏收缩与心电图时相关系，机制清晰、实操选修"
   },
   {
     "id": "exp-23",
@@ -319,7 +411,9 @@
     "book_end_page": 72,
     "pdf_start_page": 79,
     "pdf_end_page": 80,
-    "book_ref": "原书第六章 · 实验二十三 · P.71–72"
+    "book_ref": "原书第六章 · 实验二十三 · P.71–72",
+    "priority": "important",
+    "priority_reason": "肠系膜微循环通路与血管活性物质观察，经典演示/进阶"
   },
   {
     "id": "exp-24",
@@ -333,7 +427,9 @@
     "book_end_page": 73,
     "pdf_start_page": 80,
     "pdf_end_page": 81,
-    "book_ref": "原书第六章 · 实验二十四 · P.72–73"
+    "book_ref": "原书第六章 · 实验二十四 · P.72–73",
+    "priority": "important",
+    "priority_reason": "第一、第二心音产生机理与听诊区，临床诊断学基础"
   },
   {
     "id": "exp-25",
@@ -347,7 +443,9 @@
     "book_end_page": 74,
     "pdf_start_page": 81,
     "pdf_end_page": 82,
-    "book_ref": "原书第六章 · 实验二十五 · P.73–74"
+    "book_ref": "原书第六章 · 实验二十五 · P.73–74",
+    "priority": "core",
+    "priority_reason": "听诊法测人体动脉血压与柯氏音原理，临床与实验课必做"
   },
   {
     "id": "exp-26",
@@ -361,7 +459,9 @@
     "book_end_page": 75,
     "pdf_start_page": 82,
     "pdf_end_page": 83,
-    "book_ref": "原书第六章 · 实验二十六 · P.74–75"
+    "book_ref": "原书第六章 · 实验二十六 · P.74–75",
+    "priority": "important",
+    "priority_reason": "中心静脉压（CVP）临床补液评估意义，重要进阶"
   },
   {
     "id": "exp-27",
@@ -375,7 +475,9 @@
     "book_end_page": 78,
     "pdf_start_page": 83,
     "pdf_end_page": 86,
-    "book_ref": "原书第六章 · 实验二十七 · P.75–78"
+    "book_ref": "原书第六章 · 实验二十七 · P.75–78",
+    "priority": "core",
+    "priority_reason": "家兔心血管活动神经体液调节（减压/迷走神经、颈动脉夹闭、NE/E/Ach），循环头号必考大实验"
   },
   {
     "id": "exp-28",
@@ -389,7 +491,9 @@
     "book_end_page": 80,
     "pdf_start_page": 86,
     "pdf_end_page": 88,
-    "book_ref": "原书第六章 · 实验二十八 · P.78–80"
+    "book_ref": "原书第六章 · 实验二十八 · P.78–80",
+    "priority": "important",
+    "priority_reason": "减压神经传入放电记录，深化压力感受性反射理解"
   },
   {
     "id": "exp-29",
@@ -403,7 +507,9 @@
     "book_end_page": 82,
     "pdf_start_page": 89,
     "pdf_end_page": 90,
-    "book_ref": "原书第七章 · 实验二十九 · P.81–82"
+    "book_ref": "原书第七章 · 实验二十九 · P.81–82",
+    "priority": "core",
+    "priority_reason": "肺活量、用力肺活量与 FEV1 测定，呼吸生理必做必考"
   },
   {
     "id": "exp-30",
@@ -417,7 +523,9 @@
     "book_end_page": 84,
     "pdf_start_page": 90,
     "pdf_end_page": 92,
-    "book_ref": "原书第七章 · 实验三十 · P.82–84"
+    "book_ref": "原书第七章 · 实验三十 · P.82–84",
+    "priority": "core",
+    "priority_reason": "CO₂、缺氧、H⁺、增加无效腔与迷走神经切断对呼吸的调节，呼吸头号必考大实验"
   },
   {
     "id": "exp-31",
@@ -431,7 +539,9 @@
     "book_end_page": 86,
     "pdf_start_page": 92,
     "pdf_end_page": 94,
-    "book_ref": "原书第七章 · 实验三十一 · P.84–86"
+    "book_ref": "原书第七章 · 实验三十一 · P.84–86",
+    "priority": "core",
+    "priority_reason": "胸膜腔负压形成原理与开放性气胸生理后果，必考经典"
   },
   {
     "id": "exp-32",
@@ -445,7 +555,9 @@
     "book_end_page": 88,
     "pdf_start_page": 94,
     "pdf_end_page": 96,
-    "book_ref": "原书第七章 · 实验三十二 · P.86–88"
+    "book_ref": "原书第七章 · 实验三十二 · P.86–88",
+    "priority": "important",
+    "priority_reason": "膈神经放电与呼吸中枢节律输出，电生理进阶"
   },
   {
     "id": "exp-33",
@@ -459,7 +571,9 @@
     "book_end_page": 89,
     "pdf_start_page": 96,
     "pdf_end_page": 97,
-    "book_ref": "原书第七章 · 实验三十三 · P.88–89"
+    "book_ref": "原书第七章 · 实验三十三 · P.88–89",
+    "priority": "extended",
+    "priority_reason": "离体肺顺应性与表面活性物质演示，偏拓展选修"
   },
   {
     "id": "exp-34",
@@ -473,7 +587,9 @@
     "book_end_page": 91,
     "pdf_start_page": 98,
     "pdf_end_page": 99,
-    "book_ref": "原书第八章 · 实验三十四 · P.90–91"
+    "book_ref": "原书第八章 · 实验三十四 · P.90–91",
+    "priority": "core",
+    "priority_reason": "离体小肠平滑肌自律性与温度/pH/Ach/阿托品/肾上腺素影响，消化必考大实验"
   },
   {
     "id": "exp-35",
@@ -487,7 +603,9 @@
     "book_end_page": 92,
     "pdf_start_page": 100,
     "pdf_end_page": 100,
-    "book_ref": "原书第八章 · 实验三十五 · P.92"
+    "book_ref": "原书第八章 · 实验三十五 · P.92",
+    "priority": "important",
+    "priority_reason": "在体胃肠运动观察，可与实验三十四互补学习"
   },
   {
     "id": "exp-36",
@@ -501,7 +619,9 @@
     "book_end_page": 93,
     "pdf_start_page": 100,
     "pdf_end_page": 101,
-    "book_ref": "原书第八章 · 实验三十六 · P.92–93"
+    "book_ref": "原书第八章 · 实验三十六 · P.92–93",
+    "priority": "important",
+    "priority_reason": "胆汁分泌神经体液调节与胃肠激素，重要进阶"
   },
   {
     "id": "exp-37",
@@ -515,7 +635,9 @@
     "book_end_page": 95,
     "pdf_start_page": 101,
     "pdf_end_page": 103,
-    "book_ref": "原书第八章 · 实验三十七 · P.93–95"
+    "book_ref": "原书第八章 · 实验三十七 · P.93–95",
+    "priority": "extended",
+    "priority_reason": "兔小肠慢波与动作电位记录，偏电生理拓展"
   },
   {
     "id": "exp-38",
@@ -529,7 +651,9 @@
     "book_end_page": 98,
     "pdf_start_page": 104,
     "pdf_end_page": 106,
-    "book_ref": "原书第九章 · 实验三十八 · P.96–98"
+    "book_ref": "原书第九章 · 实验三十八 · P.96–98",
+    "priority": "important",
+    "priority_reason": "基础代谢率（BMR）测定与甲状腺功能评估，重要进阶"
   },
   {
     "id": "exp-39",
@@ -543,7 +667,9 @@
     "book_end_page": 98,
     "pdf_start_page": 106,
     "pdf_end_page": 106,
-    "book_ref": "原书第九章 · 实验三十九 · P.98"
+    "book_ref": "原书第九章 · 实验三十九 · P.98",
+    "priority": "extended",
+    "priority_reason": "人体体温测量，操作简单、拓展速览即可"
   },
   {
     "id": "exp-40",
@@ -557,7 +683,9 @@
     "book_end_page": 100,
     "pdf_start_page": 107,
     "pdf_end_page": 108,
-    "book_ref": "原书第十章 · 实验四十 · P.99–100"
+    "book_ref": "原书第十章 · 实验四十 · P.99–100",
+    "priority": "core",
+    "priority_reason": "影响尿液生成的因素（生理盐水、20%葡萄糖渗透性利尿、速尿、ADH、NE），泌尿头号必考大实验"
   },
   {
     "id": "exp-41",
@@ -571,7 +699,9 @@
     "book_end_page": 102,
     "pdf_start_page": 109,
     "pdf_end_page": 110,
-    "book_ref": "原书第十一章 · 实验四十一 · P.101–102"
+    "book_ref": "原书第十一章 · 实验四十一 · P.101–102",
+    "priority": "extended",
+    "priority_reason": "视敏度测定，操作直观、拓展了解"
   },
   {
     "id": "exp-42",
@@ -585,7 +715,9 @@
     "book_end_page": 103,
     "pdf_start_page": 110,
     "pdf_end_page": 111,
-    "book_ref": "原书第十一章 · 实验四十二 · P.102–103"
+    "book_ref": "原书第十一章 · 实验四十二 · P.102–103",
+    "priority": "important",
+    "priority_reason": "视野测定与视路定位诊断，重要进阶"
   },
   {
     "id": "exp-43",
@@ -599,7 +731,9 @@
     "book_end_page": 104,
     "pdf_start_page": 111,
     "pdf_end_page": 112,
-    "book_ref": "原书第十一章 · 实验四十三 · P.103–104"
+    "book_ref": "原书第十一章 · 实验四十三 · P.103–104",
+    "priority": "extended",
+    "priority_reason": "视盘盲点测算，趣味验证型选修"
   },
   {
     "id": "exp-44",
@@ -613,7 +747,9 @@
     "book_end_page": 104,
     "pdf_start_page": 112,
     "pdf_end_page": 112,
-    "book_ref": "原书第十一章 · 实验四十四 · P.104"
+    "book_ref": "原书第十一章 · 实验四十四 · P.104",
+    "priority": "core",
+    "priority_reason": "视觉调节三联反应与瞳孔直接/间接对光反射，神经查体与生理必考"
   },
   {
     "id": "exp-45",
@@ -627,7 +763,9 @@
     "book_end_page": 105,
     "pdf_start_page": 113,
     "pdf_end_page": 113,
-    "book_ref": "原书第十一章 · 实验四十五 · P.105"
+    "book_ref": "原书第十一章 · 实验四十五 · P.105",
+    "priority": "important",
+    "priority_reason": "Rinne 与 Weber 音叉试验鉴别传导性/感音神经性耳聋，临床高频进阶"
   },
   {
     "id": "exp-46",
@@ -641,7 +779,9 @@
     "book_end_page": 106,
     "pdf_start_page": 113,
     "pdf_end_page": 114,
-    "book_ref": "原书第十一章 · 实验四十六 · P.105–106"
+    "book_ref": "原书第十一章 · 实验四十六 · P.105–106",
+    "priority": "important",
+    "priority_reason": "破坏一侧迷路效应与前庭平衡反射，重要进阶"
   },
   {
     "id": "exp-47",
@@ -655,7 +795,9 @@
     "book_end_page": 108,
     "pdf_start_page": 114,
     "pdf_end_page": 116,
-    "book_ref": "原书第十一章 · 实验四十七 · P.106–108"
+    "book_ref": "原书第十一章 · 实验四十七 · P.106–108",
+    "priority": "extended",
+    "priority_reason": "耳蜗微音器电位（CM），偏听觉电生理拓展"
   },
   {
     "id": "exp-48",
@@ -669,7 +811,9 @@
     "book_end_page": 109,
     "pdf_start_page": 116,
     "pdf_end_page": 117,
-    "book_ref": "原书第十一章 · 实验四十八 · P.108–109"
+    "book_ref": "原书第十一章 · 实验四十八 · P.108–109",
+    "priority": "extended",
+    "priority_reason": "视网膜电图（ERG），偏视觉电生理拓展"
   },
   {
     "id": "exp-49",
@@ -683,7 +827,9 @@
     "book_end_page": 111,
     "pdf_start_page": 118,
     "pdf_end_page": 119,
-    "book_ref": "原书第十二章 · 实验四十九 · P.110–111"
+    "book_ref": "原书第十二章 · 实验四十九 · P.110–111",
+    "priority": "important",
+    "priority_reason": "人体脑电图与 α 波阻断现象，重要进阶"
   },
   {
     "id": "exp-50",
@@ -697,7 +843,9 @@
     "book_end_page": 111,
     "pdf_start_page": 119,
     "pdf_end_page": 119,
-    "book_ref": "原书第十二章 · 实验五十 · P.111"
+    "book_ref": "原书第十二章 · 实验五十 · P.111",
+    "priority": "core",
+    "priority_reason": "脊蛙搔扒反射验证反射弧五个基本环节，神经系统必做必考"
   },
   {
     "id": "exp-51",
@@ -711,7 +859,9 @@
     "book_end_page": 112,
     "pdf_start_page": 120,
     "pdf_end_page": 120,
-    "book_ref": "原书第十二章 · 实验五十一 · P.112"
+    "book_ref": "原书第十二章 · 实验五十一 · P.112",
+    "priority": "extended",
+    "priority_reason": "反射时测定，作为实验五十的定量补充"
   },
   {
     "id": "exp-52",
@@ -725,7 +875,9 @@
     "book_end_page": 113,
     "pdf_start_page": 120,
     "pdf_end_page": 121,
-    "book_ref": "原书第十二章 · 实验五十二 · P.112–113"
+    "book_ref": "原书第十二章 · 实验五十二 · P.112–113",
+    "priority": "important",
+    "priority_reason": "脊髓休克、屈肌反射与对侧伸肌反射，重要进阶"
   },
   {
     "id": "exp-53",
@@ -739,7 +891,9 @@
     "book_end_page": 116,
     "pdf_start_page": 121,
     "pdf_end_page": 124,
-    "book_ref": "原书第十二章 · 实验五十三 · P.113–116"
+    "book_ref": "原书第十二章 · 实验五十三 · P.113–116",
+    "priority": "extended",
+    "priority_reason": "肌电图（EMG）记录，偏电生理拓展"
   },
   {
     "id": "exp-54",
@@ -753,7 +907,9 @@
     "book_end_page": 117,
     "pdf_start_page": 124,
     "pdf_end_page": 125,
-    "book_ref": "原书第十二章 · 实验五十四 · P.116–117"
+    "book_ref": "原书第十二章 · 实验五十四 · P.116–117",
+    "priority": "important",
+    "priority_reason": "大脑皮层运动区机能定位与交叉支配，重要进阶"
   },
   {
     "id": "exp-55",
@@ -767,7 +923,9 @@
     "book_end_page": 118,
     "pdf_start_page": 125,
     "pdf_end_page": 126,
-    "book_ref": "原书第十二章 · 实验五十五 · P.117–118"
+    "book_ref": "原书第十二章 · 实验五十五 · P.117–118",
+    "priority": "core",
+    "priority_reason": "中脑上下丘间横断致去大脑僵直与 γ 僵直机制，考研与期末高频大题"
   },
   {
     "id": "exp-56",
@@ -781,7 +939,9 @@
     "book_end_page": 119,
     "pdf_start_page": 126,
     "pdf_end_page": 127,
-    "book_ref": "原书第十二章 · 实验五十六 · P.118–119"
+    "book_ref": "原书第十二章 · 实验五十六 · P.118–119",
+    "priority": "extended",
+    "priority_reason": "大鼠躯体感觉诱发电位（SEP），偏神经科研选修"
   },
   {
     "id": "exp-57",
@@ -795,7 +955,9 @@
     "book_end_page": 120,
     "pdf_start_page": 127,
     "pdf_end_page": 128,
-    "book_ref": "原书第十二章 · 实验五十七 · P.119–120"
+    "book_ref": "原书第十二章 · 实验五十七 · P.119–120",
+    "priority": "important",
+    "priority_reason": "去小脑动物共济失调与肌张力减退，重要进阶"
   },
   {
     "id": "exp-58",
@@ -809,7 +971,9 @@
     "book_end_page": 122,
     "pdf_start_page": 128,
     "pdf_end_page": 130,
-    "book_ref": "原书第十二章 · 实验五十八 · P.120–122"
+    "book_ref": "原书第十二章 · 实验五十八 · P.120–122",
+    "priority": "extended",
+    "priority_reason": "玻璃微电极细胞外神经元放电记录，偏电生理科研"
   },
   {
     "id": "exp-59",
@@ -823,7 +987,9 @@
     "book_end_page": 123,
     "pdf_start_page": 130,
     "pdf_end_page": 131,
-    "book_ref": "原书第十二章 · 实验五十九 · P.122–123"
+    "book_ref": "原书第十二章 · 实验五十九 · P.122–123",
+    "priority": "extended",
+    "priority_reason": "青霉素皮层痫样放电模型，偏科研选修"
   },
   {
     "id": "exp-60",
@@ -837,7 +1003,9 @@
     "book_end_page": 125,
     "pdf_start_page": 131,
     "pdf_end_page": 133,
-    "book_ref": "原书第十二章 · 实验六十 · P.123–125"
+    "book_ref": "原书第十二章 · 实验六十 · P.123–125",
+    "priority": "extended",
+    "priority_reason": "离体海马脑片诱发场电位，偏神经科研选修"
   },
   {
     "id": "exp-61",
@@ -851,7 +1019,9 @@
     "book_end_page": 126,
     "pdf_start_page": 133,
     "pdf_end_page": 134,
-    "book_ref": "原书第十二章 · 实验六十一 · P.125–126"
+    "book_ref": "原书第十二章 · 实验六十一 · P.125–126",
+    "priority": "extended",
+    "priority_reason": "Loewi 经典自主神经递质释放验证，机制重要但实操选修"
   },
   {
     "id": "exp-62",
@@ -865,7 +1035,9 @@
     "book_end_page": 128,
     "pdf_start_page": 135,
     "pdf_end_page": 136,
-    "book_ref": "原书第十三章 · 实验六十二 · P.127–128"
+    "book_ref": "原书第十三章 · 实验六十二 · P.127–128",
+    "priority": "extended",
+    "priority_reason": "啮齿动物动情周期阴道涂片，偏生殖科研选修"
   },
   {
     "id": "exp-63",
@@ -879,7 +1051,9 @@
     "book_end_page": 129,
     "pdf_start_page": 136,
     "pdf_end_page": 137,
-    "book_ref": "原书第十三章 · 实验六十三 · P.128–129"
+    "book_ref": "原书第十三章 · 实验六十三 · P.128–129",
+    "priority": "extended",
+    "priority_reason": "肾上腺摘除动物慢性观察，周期长、拓展了解"
   },
   {
     "id": "exp-64",
@@ -893,7 +1067,9 @@
     "book_end_page": 130,
     "pdf_start_page": 137,
     "pdf_end_page": 138,
-    "book_ref": "原书第十三章 · 实验六十四 · P.129–130"
+    "book_ref": "原书第十三章 · 实验六十四 · P.129–130",
+    "priority": "important",
+    "priority_reason": "胰岛素过量致低血糖痉挛与高糖抢救，内分泌经典实验"
   },
   {
     "id": "exp-65",
@@ -907,7 +1083,9 @@
     "book_end_page": 131,
     "pdf_start_page": 138,
     "pdf_end_page": 139,
-    "book_ref": "原书第十三章 · 实验六十五 · P.130–131"
+    "book_ref": "原书第十三章 · 实验六十五 · P.130–131",
+    "priority": "extended",
+    "priority_reason": "免疫妊娠试验（hCG），拓展了解"
   },
   {
     "id": "exp-66",
@@ -921,7 +1099,9 @@
     "book_end_page": 134,
     "pdf_start_page": 140,
     "pdf_end_page": 142,
-    "book_ref": "原书第十四章 · 实验六十六 · P.132–134"
+    "book_ref": "原书第十四章 · 实验六十六 · P.132–134",
+    "priority": "core",
+    "priority_reason": "循环、呼吸、泌尿三大系统综合实验，融会贯通全书核心机制的终极大考"
   },
   {
     "id": "exp-67",
@@ -935,7 +1115,9 @@
     "book_end_page": 136,
     "pdf_start_page": 143,
     "pdf_end_page": 144,
-    "book_ref": "原书第十四章 · 实验六十七 · P.135–136"
+    "book_ref": "原书第十四章 · 实验六十七 · P.135–136",
+    "priority": "extended",
+    "priority_reason": "肌梭放电精细记录，与实验五同属电生理拓展"
   },
   {
     "id": "exp-68",
@@ -949,6 +1131,8 @@
     "book_end_page": 139,
     "pdf_start_page": 144,
     "pdf_end_page": 147,
-    "book_ref": "原书第十四章 · 实验六十八 · P.136–139"
+    "book_ref": "原书第十四章 · 实验六十八 · P.136–139",
+    "priority": "extended",
+    "priority_reason": "江湾Ⅰ型脑立体定位术，偏动物神经科研基本功"
   }
 ]

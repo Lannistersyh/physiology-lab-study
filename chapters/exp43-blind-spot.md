@@ -33,6 +33,8 @@ updated: 2026-12-22
 2. **相似三角形定量公式**：设眼简化==节点==[^3]至视网膜（盲点所在平面）的距离为 **`15mm`**，受试者眼球（近似节点）至白纸距离为 **`50cm`（即 `500mm`）**，则由对顶角相等的相似三角形对应边成比例关系严格推得：
    **`盲点直径（mm）= 盲点投射区直径（mm）× 15 / 500`**
 
+$$\text{盲点直径}\ (\text{mm}) = \text{盲点投射区的直径}\ (\text{mm}) \times \frac{\text{节点至视网膜的距离}\ (15\text{mm})}{\text{节点至白纸的距离}\ (500\text{mm})}$$
+
 <figure class="svg-figure">
   <div class="svg-stage">
     <svg viewBox="0 0 680 230" width="680" height="230" role="img" aria-label="生理盲点光学投射与15比500相似三角形计算示意图">
